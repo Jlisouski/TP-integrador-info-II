@@ -1,0 +1,1017 @@
+Archive member included to satisfy reference by file (symbol)
+
+d:/atmel/7.0/toolchain/avr8/avr8-gnu-toolchain/bin/../lib/gcc/avr/5.4.0/../../../../avr/lib/avr51\libm.a(divsf3.o)
+                              src/avr_api/avr_Timers.o (__divsf3)
+d:/atmel/7.0/toolchain/avr8/avr8-gnu-toolchain/bin/../lib/gcc/avr/5.4.0/../../../../avr/lib/avr51\libm.a(divsf3x.o)
+                              d:/atmel/7.0/toolchain/avr8/avr8-gnu-toolchain/bin/../lib/gcc/avr/5.4.0/../../../../avr/lib/avr51\libm.a(divsf3.o) (__divsf3x)
+d:/atmel/7.0/toolchain/avr8/avr8-gnu-toolchain/bin/../lib/gcc/avr/5.4.0/../../../../avr/lib/avr51\libm.a(fixunssfsi.o)
+                              src/avr_api/avr_Timers.o (__fixunssfsi)
+d:/atmel/7.0/toolchain/avr8/avr8-gnu-toolchain/bin/../lib/gcc/avr/5.4.0/../../../../avr/lib/avr51\libm.a(floatsisf.o)
+                              src/avr_api/avr_Timers.o (__floatunsisf)
+d:/atmel/7.0/toolchain/avr8/avr8-gnu-toolchain/bin/../lib/gcc/avr/5.4.0/../../../../avr/lib/avr51\libm.a(fp_inf.o)
+                              d:/atmel/7.0/toolchain/avr8/avr8-gnu-toolchain/bin/../lib/gcc/avr/5.4.0/../../../../avr/lib/avr51\libm.a(divsf3x.o) (__fp_inf)
+d:/atmel/7.0/toolchain/avr8/avr8-gnu-toolchain/bin/../lib/gcc/avr/5.4.0/../../../../avr/lib/avr51\libm.a(fp_nan.o)
+                              d:/atmel/7.0/toolchain/avr8/avr8-gnu-toolchain/bin/../lib/gcc/avr/5.4.0/../../../../avr/lib/avr51\libm.a(divsf3x.o) (__fp_nan)
+d:/atmel/7.0/toolchain/avr8/avr8-gnu-toolchain/bin/../lib/gcc/avr/5.4.0/../../../../avr/lib/avr51\libm.a(fp_pscA.o)
+                              d:/atmel/7.0/toolchain/avr8/avr8-gnu-toolchain/bin/../lib/gcc/avr/5.4.0/../../../../avr/lib/avr51\libm.a(divsf3x.o) (__fp_pscA)
+d:/atmel/7.0/toolchain/avr8/avr8-gnu-toolchain/bin/../lib/gcc/avr/5.4.0/../../../../avr/lib/avr51\libm.a(fp_pscB.o)
+                              d:/atmel/7.0/toolchain/avr8/avr8-gnu-toolchain/bin/../lib/gcc/avr/5.4.0/../../../../avr/lib/avr51\libm.a(divsf3x.o) (__fp_pscB)
+d:/atmel/7.0/toolchain/avr8/avr8-gnu-toolchain/bin/../lib/gcc/avr/5.4.0/../../../../avr/lib/avr51\libm.a(fp_round.o)
+                              d:/atmel/7.0/toolchain/avr8/avr8-gnu-toolchain/bin/../lib/gcc/avr/5.4.0/../../../../avr/lib/avr51\libm.a(divsf3.o) (__fp_round)
+d:/atmel/7.0/toolchain/avr8/avr8-gnu-toolchain/bin/../lib/gcc/avr/5.4.0/../../../../avr/lib/avr51\libm.a(fp_split3.o)
+                              d:/atmel/7.0/toolchain/avr8/avr8-gnu-toolchain/bin/../lib/gcc/avr/5.4.0/../../../../avr/lib/avr51\libm.a(divsf3x.o) (__fp_split3)
+d:/atmel/7.0/toolchain/avr8/avr8-gnu-toolchain/bin/../lib/gcc/avr/5.4.0/../../../../avr/lib/avr51\libm.a(fp_zero.o)
+                              d:/atmel/7.0/toolchain/avr8/avr8-gnu-toolchain/bin/../lib/gcc/avr/5.4.0/../../../../avr/lib/avr51\libm.a(fixunssfsi.o) (__fp_zero)
+d:/atmel/7.0/toolchain/avr8/avr8-gnu-toolchain/bin/../lib/gcc/avr/5.4.0/avr51\libgcc.a(_mulsi3.o)
+                              src/avr_api/avr_Timers.o (__mulsi3)
+d:/atmel/7.0/toolchain/avr8/avr8-gnu-toolchain/bin/../lib/gcc/avr/5.4.0/avr51\libgcc.a(_udivmodsi4.o)
+                              src/avr_api/avr_Timers.o (__udivmodsi4)
+d:/atmel/7.0/toolchain/avr8/avr8-gnu-toolchain/bin/../lib/gcc/avr/5.4.0/avr51\libgcc.a(_exit.o)
+                              D:/Atmel/7.0/Packs/atmel/ATmega_DFP/1.3.300/gcc/dev/atmega128/avr51/crtatmega128.o (exit)
+d:/atmel/7.0/toolchain/avr8/avr8-gnu-toolchain/bin/../lib/gcc/avr/5.4.0/avr51\libgcc.a(_tablejump2.o)
+                              src/avr_api/avr_Extint.o (__tablejump2__)
+d:/atmel/7.0/toolchain/avr8/avr8-gnu-toolchain/bin/../lib/gcc/avr/5.4.0/avr51\libgcc.a(_copy_data.o)
+                              src/avr_api/avr_Adc.o (__do_copy_data)
+d:/atmel/7.0/toolchain/avr8/avr8-gnu-toolchain/bin/../lib/gcc/avr/5.4.0/avr51\libgcc.a(_clear_bss.o)
+                              src/avr_api/avr_Adc.o (__do_clear_bss)
+d:/atmel/7.0/toolchain/avr8/avr8-gnu-toolchain/bin/../lib/gcc/avr/5.4.0/avr51\libgcc.a(_muluhisi3.o)
+                              d:/atmel/7.0/toolchain/avr8/avr8-gnu-toolchain/bin/../lib/gcc/avr/5.4.0/avr51\libgcc.a(_mulsi3.o) (__muluhisi3)
+d:/atmel/7.0/toolchain/avr8/avr8-gnu-toolchain/bin/../lib/gcc/avr/5.4.0/avr51\libgcc.a(_umulhisi3.o)
+                              d:/atmel/7.0/toolchain/avr8/avr8-gnu-toolchain/bin/../lib/gcc/avr/5.4.0/avr51\libgcc.a(_muluhisi3.o) (__umulhisi3)
+D:/Atmel/7.0/Packs/atmel/ATmega_DFP/1.3.300/gcc/dev/atmega128/avr51\libatmega128.a(eerd_byte.o)
+                              src/funciones.o (eeprom_read_byte)
+D:/Atmel/7.0/Packs/atmel/ATmega_DFP/1.3.300/gcc/dev/atmega128/avr51\libatmega128.a(eewr_byte.o)
+                              src/funciones.o (eeprom_write_byte)
+
+Allocating common symbols
+Common symbol       size              file
+
+avr_systick_handler
+                    0x2               src/avr_api/avr_api.o
+interrupcion_external3
+                    0x2               src/avr_api/avr_api.o
+tim2irq_user_handler
+                    0x2               src/avr_api/avr_api.o
+interrupcion_external5
+                    0x2               src/avr_api/avr_api.o
+avr_adc_handler     0x2               src/avr_api/avr_Adc.o
+interrupcion_external6
+                    0x2               src/avr_api/avr_api.o
+avr_pwm_handler     0x2               src/avr_api/avr_api.o
+interrupcion_external0
+                    0x2               src/avr_api/avr_api.o
+interrupcion_external2
+                    0x2               src/avr_api/avr_api.o
+avr_ext_interrupt_handler
+                    0x2               src/avr_api/avr_api.o
+interrupcion_external7
+                    0x2               src/avr_api/avr_api.o
+tim3irq_user_handler
+                    0x2               src/avr_api/avr_api.o
+interrupcion_external4
+                    0x2               src/avr_api/avr_api.o
+interrupcion_external1
+                    0x2               src/avr_api/avr_api.o
+tim0irq_user_handler
+                    0x2               src/avr_api/avr_api.o
+timer_irq_handler   0x2               src/avr_api/avr_api.o
+tim1irq_user_handler
+                    0x2               src/avr_api/avr_api.o
+
+Discarded input sections
+
+ .data          0x00000000        0x0 D:/Atmel/7.0/Packs/atmel/ATmega_DFP/1.3.300/gcc/dev/atmega128/avr51/crtatmega128.o
+ .bss           0x00000000        0x0 D:/Atmel/7.0/Packs/atmel/ATmega_DFP/1.3.300/gcc/dev/atmega128/avr51/crtatmega128.o
+ .text          0x00000000        0x0 src/avr_api/avr_Adc.o
+ .data          0x00000000        0x0 src/avr_api/avr_Adc.o
+ .bss           0x00000000        0x0 src/avr_api/avr_Adc.o
+ .text.null_adc_irq
+                0x00000000        0x2 src/avr_api/avr_Adc.o
+ .text.leer_ADC
+                0x00000000       0x38 src/avr_api/avr_Adc.o
+ .text.init_adc
+                0x00000000       0xd4 src/avr_api/avr_Adc.o
+ .data.avr_resolucion_ADC
+                0x00000000        0x1 src/avr_api/avr_Adc.o
+ .text          0x00000000        0x0 src/avr_api/avr_api.o
+ .data          0x00000000        0x0 src/avr_api/avr_api.o
+ .bss           0x00000000        0x0 src/avr_api/avr_api.o
+ .text          0x00000000        0x0 src/avr_api/avr_Extint.o
+ .data          0x00000000        0x0 src/avr_api/avr_Extint.o
+ .bss           0x00000000        0x0 src/avr_api/avr_Extint.o
+ .text.init_extern_interrupt
+                0x00000000      0x218 src/avr_api/avr_Extint.o
+ .progmem.gcc_sw_table.init_extern_interrupt
+                0x00000000       0x10 src/avr_api/avr_Extint.o
+ .text          0x00000000        0x0 src/avr_api/avr_Gpio.o
+ .data          0x00000000        0x0 src/avr_api/avr_Gpio.o
+ .bss           0x00000000        0x0 src/avr_api/avr_Gpio.o
+ .text          0x00000000        0x0 src/avr_api/avr_Timers.o
+ .data          0x00000000        0x0 src/avr_api/avr_Timers.o
+ .bss           0x00000000        0x0 src/avr_api/avr_Timers.o
+ .text.init_generic_timer
+                0x00000000       0x6c src/avr_api/avr_Timers.o
+ .text.init_Fast_PWm_timer
+                0x00000000      0x170 src/avr_api/avr_Timers.o
+ .text          0x00000000        0x0 src/avr_api/avr_Uart.o
+ .data          0x00000000        0x0 src/avr_api/avr_Uart.o
+ .bss           0x00000000        0x0 src/avr_api/avr_Uart.o
+ .text.uart_init
+                0x00000000       0x2c src/avr_api/avr_Uart.o
+ .text.uart_getc
+                0x00000000       0x32 src/avr_api/avr_Uart.o
+ .text.uart_putc
+                0x00000000       0x22 src/avr_api/avr_Uart.o
+ .text.uart_puts
+                0x00000000       0x1e src/avr_api/avr_Uart.o
+ .text.uart_puts_p
+                0x00000000       0x24 src/avr_api/avr_Uart.o
+ .text.uart1_init
+                0x00000000       0x32 src/avr_api/avr_Uart.o
+ .text.uart1_getc
+                0x00000000       0x32 src/avr_api/avr_Uart.o
+ .text.uart1_putc
+                0x00000000       0x2a src/avr_api/avr_Uart.o
+ .text.uart1_puts
+                0x00000000       0x1e src/avr_api/avr_Uart.o
+ .text.uart1_puts_p
+                0x00000000       0x24 src/avr_api/avr_Uart.o
+ .text.init_uart_avr
+                0x00000000       0xd0 src/avr_api/avr_Uart.o
+ .text          0x00000000        0x0 src/funciones.o
+ .data          0x00000000        0x0 src/funciones.o
+ .bss           0x00000000        0x0 src/funciones.o
+ .text          0x00000000        0x0 src/f_estado.o
+ .data          0x00000000        0x0 src/f_estado.o
+ .bss           0x00000000        0x0 src/f_estado.o
+ .text          0x00000000        0x0 src/main.o
+ .data          0x00000000        0x0 src/main.o
+ .bss           0x00000000        0x0 src/main.o
+ .text          0x00000000        0x0 d:/atmel/7.0/toolchain/avr8/avr8-gnu-toolchain/bin/../lib/gcc/avr/5.4.0/../../../../avr/lib/avr51\libm.a(divsf3.o)
+ .data          0x00000000        0x0 d:/atmel/7.0/toolchain/avr8/avr8-gnu-toolchain/bin/../lib/gcc/avr/5.4.0/../../../../avr/lib/avr51\libm.a(divsf3.o)
+ .bss           0x00000000        0x0 d:/atmel/7.0/toolchain/avr8/avr8-gnu-toolchain/bin/../lib/gcc/avr/5.4.0/../../../../avr/lib/avr51\libm.a(divsf3.o)
+ .text          0x00000000        0x0 d:/atmel/7.0/toolchain/avr8/avr8-gnu-toolchain/bin/../lib/gcc/avr/5.4.0/../../../../avr/lib/avr51\libm.a(divsf3x.o)
+ .data          0x00000000        0x0 d:/atmel/7.0/toolchain/avr8/avr8-gnu-toolchain/bin/../lib/gcc/avr/5.4.0/../../../../avr/lib/avr51\libm.a(divsf3x.o)
+ .bss           0x00000000        0x0 d:/atmel/7.0/toolchain/avr8/avr8-gnu-toolchain/bin/../lib/gcc/avr/5.4.0/../../../../avr/lib/avr51\libm.a(divsf3x.o)
+ .text          0x00000000        0x0 d:/atmel/7.0/toolchain/avr8/avr8-gnu-toolchain/bin/../lib/gcc/avr/5.4.0/../../../../avr/lib/avr51\libm.a(fixunssfsi.o)
+ .data          0x00000000        0x0 d:/atmel/7.0/toolchain/avr8/avr8-gnu-toolchain/bin/../lib/gcc/avr/5.4.0/../../../../avr/lib/avr51\libm.a(fixunssfsi.o)
+ .bss           0x00000000        0x0 d:/atmel/7.0/toolchain/avr8/avr8-gnu-toolchain/bin/../lib/gcc/avr/5.4.0/../../../../avr/lib/avr51\libm.a(fixunssfsi.o)
+ .text          0x00000000        0x0 d:/atmel/7.0/toolchain/avr8/avr8-gnu-toolchain/bin/../lib/gcc/avr/5.4.0/../../../../avr/lib/avr51\libm.a(floatsisf.o)
+ .data          0x00000000        0x0 d:/atmel/7.0/toolchain/avr8/avr8-gnu-toolchain/bin/../lib/gcc/avr/5.4.0/../../../../avr/lib/avr51\libm.a(floatsisf.o)
+ .bss           0x00000000        0x0 d:/atmel/7.0/toolchain/avr8/avr8-gnu-toolchain/bin/../lib/gcc/avr/5.4.0/../../../../avr/lib/avr51\libm.a(floatsisf.o)
+ .text          0x00000000        0x0 d:/atmel/7.0/toolchain/avr8/avr8-gnu-toolchain/bin/../lib/gcc/avr/5.4.0/../../../../avr/lib/avr51\libm.a(fp_inf.o)
+ .data          0x00000000        0x0 d:/atmel/7.0/toolchain/avr8/avr8-gnu-toolchain/bin/../lib/gcc/avr/5.4.0/../../../../avr/lib/avr51\libm.a(fp_inf.o)
+ .bss           0x00000000        0x0 d:/atmel/7.0/toolchain/avr8/avr8-gnu-toolchain/bin/../lib/gcc/avr/5.4.0/../../../../avr/lib/avr51\libm.a(fp_inf.o)
+ .text          0x00000000        0x0 d:/atmel/7.0/toolchain/avr8/avr8-gnu-toolchain/bin/../lib/gcc/avr/5.4.0/../../../../avr/lib/avr51\libm.a(fp_nan.o)
+ .data          0x00000000        0x0 d:/atmel/7.0/toolchain/avr8/avr8-gnu-toolchain/bin/../lib/gcc/avr/5.4.0/../../../../avr/lib/avr51\libm.a(fp_nan.o)
+ .bss           0x00000000        0x0 d:/atmel/7.0/toolchain/avr8/avr8-gnu-toolchain/bin/../lib/gcc/avr/5.4.0/../../../../avr/lib/avr51\libm.a(fp_nan.o)
+ .text          0x00000000        0x0 d:/atmel/7.0/toolchain/avr8/avr8-gnu-toolchain/bin/../lib/gcc/avr/5.4.0/../../../../avr/lib/avr51\libm.a(fp_pscA.o)
+ .data          0x00000000        0x0 d:/atmel/7.0/toolchain/avr8/avr8-gnu-toolchain/bin/../lib/gcc/avr/5.4.0/../../../../avr/lib/avr51\libm.a(fp_pscA.o)
+ .bss           0x00000000        0x0 d:/atmel/7.0/toolchain/avr8/avr8-gnu-toolchain/bin/../lib/gcc/avr/5.4.0/../../../../avr/lib/avr51\libm.a(fp_pscA.o)
+ .text          0x00000000        0x0 d:/atmel/7.0/toolchain/avr8/avr8-gnu-toolchain/bin/../lib/gcc/avr/5.4.0/../../../../avr/lib/avr51\libm.a(fp_pscB.o)
+ .data          0x00000000        0x0 d:/atmel/7.0/toolchain/avr8/avr8-gnu-toolchain/bin/../lib/gcc/avr/5.4.0/../../../../avr/lib/avr51\libm.a(fp_pscB.o)
+ .bss           0x00000000        0x0 d:/atmel/7.0/toolchain/avr8/avr8-gnu-toolchain/bin/../lib/gcc/avr/5.4.0/../../../../avr/lib/avr51\libm.a(fp_pscB.o)
+ .text          0x00000000        0x0 d:/atmel/7.0/toolchain/avr8/avr8-gnu-toolchain/bin/../lib/gcc/avr/5.4.0/../../../../avr/lib/avr51\libm.a(fp_round.o)
+ .data          0x00000000        0x0 d:/atmel/7.0/toolchain/avr8/avr8-gnu-toolchain/bin/../lib/gcc/avr/5.4.0/../../../../avr/lib/avr51\libm.a(fp_round.o)
+ .bss           0x00000000        0x0 d:/atmel/7.0/toolchain/avr8/avr8-gnu-toolchain/bin/../lib/gcc/avr/5.4.0/../../../../avr/lib/avr51\libm.a(fp_round.o)
+ .text          0x00000000        0x0 d:/atmel/7.0/toolchain/avr8/avr8-gnu-toolchain/bin/../lib/gcc/avr/5.4.0/../../../../avr/lib/avr51\libm.a(fp_split3.o)
+ .data          0x00000000        0x0 d:/atmel/7.0/toolchain/avr8/avr8-gnu-toolchain/bin/../lib/gcc/avr/5.4.0/../../../../avr/lib/avr51\libm.a(fp_split3.o)
+ .bss           0x00000000        0x0 d:/atmel/7.0/toolchain/avr8/avr8-gnu-toolchain/bin/../lib/gcc/avr/5.4.0/../../../../avr/lib/avr51\libm.a(fp_split3.o)
+ .text          0x00000000        0x0 d:/atmel/7.0/toolchain/avr8/avr8-gnu-toolchain/bin/../lib/gcc/avr/5.4.0/../../../../avr/lib/avr51\libm.a(fp_zero.o)
+ .data          0x00000000        0x0 d:/atmel/7.0/toolchain/avr8/avr8-gnu-toolchain/bin/../lib/gcc/avr/5.4.0/../../../../avr/lib/avr51\libm.a(fp_zero.o)
+ .bss           0x00000000        0x0 d:/atmel/7.0/toolchain/avr8/avr8-gnu-toolchain/bin/../lib/gcc/avr/5.4.0/../../../../avr/lib/avr51\libm.a(fp_zero.o)
+ .text          0x00000000        0x0 d:/atmel/7.0/toolchain/avr8/avr8-gnu-toolchain/bin/../lib/gcc/avr/5.4.0/avr51\libgcc.a(_mulsi3.o)
+ .data          0x00000000        0x0 d:/atmel/7.0/toolchain/avr8/avr8-gnu-toolchain/bin/../lib/gcc/avr/5.4.0/avr51\libgcc.a(_mulsi3.o)
+ .bss           0x00000000        0x0 d:/atmel/7.0/toolchain/avr8/avr8-gnu-toolchain/bin/../lib/gcc/avr/5.4.0/avr51\libgcc.a(_mulsi3.o)
+ .text.libgcc.div
+                0x00000000        0x0 d:/atmel/7.0/toolchain/avr8/avr8-gnu-toolchain/bin/../lib/gcc/avr/5.4.0/avr51\libgcc.a(_mulsi3.o)
+ .text.libgcc   0x00000000        0x0 d:/atmel/7.0/toolchain/avr8/avr8-gnu-toolchain/bin/../lib/gcc/avr/5.4.0/avr51\libgcc.a(_mulsi3.o)
+ .text.libgcc.prologue
+                0x00000000        0x0 d:/atmel/7.0/toolchain/avr8/avr8-gnu-toolchain/bin/../lib/gcc/avr/5.4.0/avr51\libgcc.a(_mulsi3.o)
+ .text.libgcc.builtins
+                0x00000000        0x0 d:/atmel/7.0/toolchain/avr8/avr8-gnu-toolchain/bin/../lib/gcc/avr/5.4.0/avr51\libgcc.a(_mulsi3.o)
+ .text.libgcc.fmul
+                0x00000000        0x0 d:/atmel/7.0/toolchain/avr8/avr8-gnu-toolchain/bin/../lib/gcc/avr/5.4.0/avr51\libgcc.a(_mulsi3.o)
+ .text.libgcc.fixed
+                0x00000000        0x0 d:/atmel/7.0/toolchain/avr8/avr8-gnu-toolchain/bin/../lib/gcc/avr/5.4.0/avr51\libgcc.a(_mulsi3.o)
+ .text          0x00000000        0x0 d:/atmel/7.0/toolchain/avr8/avr8-gnu-toolchain/bin/../lib/gcc/avr/5.4.0/avr51\libgcc.a(_udivmodsi4.o)
+ .data          0x00000000        0x0 d:/atmel/7.0/toolchain/avr8/avr8-gnu-toolchain/bin/../lib/gcc/avr/5.4.0/avr51\libgcc.a(_udivmodsi4.o)
+ .bss           0x00000000        0x0 d:/atmel/7.0/toolchain/avr8/avr8-gnu-toolchain/bin/../lib/gcc/avr/5.4.0/avr51\libgcc.a(_udivmodsi4.o)
+ .text.libgcc.mul
+                0x00000000        0x0 d:/atmel/7.0/toolchain/avr8/avr8-gnu-toolchain/bin/../lib/gcc/avr/5.4.0/avr51\libgcc.a(_udivmodsi4.o)
+ .text.libgcc   0x00000000        0x0 d:/atmel/7.0/toolchain/avr8/avr8-gnu-toolchain/bin/../lib/gcc/avr/5.4.0/avr51\libgcc.a(_udivmodsi4.o)
+ .text.libgcc.prologue
+                0x00000000        0x0 d:/atmel/7.0/toolchain/avr8/avr8-gnu-toolchain/bin/../lib/gcc/avr/5.4.0/avr51\libgcc.a(_udivmodsi4.o)
+ .text.libgcc.builtins
+                0x00000000        0x0 d:/atmel/7.0/toolchain/avr8/avr8-gnu-toolchain/bin/../lib/gcc/avr/5.4.0/avr51\libgcc.a(_udivmodsi4.o)
+ .text.libgcc.fmul
+                0x00000000        0x0 d:/atmel/7.0/toolchain/avr8/avr8-gnu-toolchain/bin/../lib/gcc/avr/5.4.0/avr51\libgcc.a(_udivmodsi4.o)
+ .text.libgcc.fixed
+                0x00000000        0x0 d:/atmel/7.0/toolchain/avr8/avr8-gnu-toolchain/bin/../lib/gcc/avr/5.4.0/avr51\libgcc.a(_udivmodsi4.o)
+ .text          0x00000000        0x0 d:/atmel/7.0/toolchain/avr8/avr8-gnu-toolchain/bin/../lib/gcc/avr/5.4.0/avr51\libgcc.a(_exit.o)
+ .data          0x00000000        0x0 d:/atmel/7.0/toolchain/avr8/avr8-gnu-toolchain/bin/../lib/gcc/avr/5.4.0/avr51\libgcc.a(_exit.o)
+ .bss           0x00000000        0x0 d:/atmel/7.0/toolchain/avr8/avr8-gnu-toolchain/bin/../lib/gcc/avr/5.4.0/avr51\libgcc.a(_exit.o)
+ .text.libgcc.mul
+                0x00000000        0x0 d:/atmel/7.0/toolchain/avr8/avr8-gnu-toolchain/bin/../lib/gcc/avr/5.4.0/avr51\libgcc.a(_exit.o)
+ .text.libgcc.div
+                0x00000000        0x0 d:/atmel/7.0/toolchain/avr8/avr8-gnu-toolchain/bin/../lib/gcc/avr/5.4.0/avr51\libgcc.a(_exit.o)
+ .text.libgcc   0x00000000        0x0 d:/atmel/7.0/toolchain/avr8/avr8-gnu-toolchain/bin/../lib/gcc/avr/5.4.0/avr51\libgcc.a(_exit.o)
+ .text.libgcc.prologue
+                0x00000000        0x0 d:/atmel/7.0/toolchain/avr8/avr8-gnu-toolchain/bin/../lib/gcc/avr/5.4.0/avr51\libgcc.a(_exit.o)
+ .text.libgcc.builtins
+                0x00000000        0x0 d:/atmel/7.0/toolchain/avr8/avr8-gnu-toolchain/bin/../lib/gcc/avr/5.4.0/avr51\libgcc.a(_exit.o)
+ .text.libgcc.fmul
+                0x00000000        0x0 d:/atmel/7.0/toolchain/avr8/avr8-gnu-toolchain/bin/../lib/gcc/avr/5.4.0/avr51\libgcc.a(_exit.o)
+ .text.libgcc.fixed
+                0x00000000        0x0 d:/atmel/7.0/toolchain/avr8/avr8-gnu-toolchain/bin/../lib/gcc/avr/5.4.0/avr51\libgcc.a(_exit.o)
+ .text          0x00000000        0x0 d:/atmel/7.0/toolchain/avr8/avr8-gnu-toolchain/bin/../lib/gcc/avr/5.4.0/avr51\libgcc.a(_tablejump2.o)
+ .data          0x00000000        0x0 d:/atmel/7.0/toolchain/avr8/avr8-gnu-toolchain/bin/../lib/gcc/avr/5.4.0/avr51\libgcc.a(_tablejump2.o)
+ .bss           0x00000000        0x0 d:/atmel/7.0/toolchain/avr8/avr8-gnu-toolchain/bin/../lib/gcc/avr/5.4.0/avr51\libgcc.a(_tablejump2.o)
+ .text.libgcc.mul
+                0x00000000        0x0 d:/atmel/7.0/toolchain/avr8/avr8-gnu-toolchain/bin/../lib/gcc/avr/5.4.0/avr51\libgcc.a(_tablejump2.o)
+ .text.libgcc.div
+                0x00000000        0x0 d:/atmel/7.0/toolchain/avr8/avr8-gnu-toolchain/bin/../lib/gcc/avr/5.4.0/avr51\libgcc.a(_tablejump2.o)
+ .text.libgcc.prologue
+                0x00000000        0x0 d:/atmel/7.0/toolchain/avr8/avr8-gnu-toolchain/bin/../lib/gcc/avr/5.4.0/avr51\libgcc.a(_tablejump2.o)
+ .text.libgcc.builtins
+                0x00000000        0x0 d:/atmel/7.0/toolchain/avr8/avr8-gnu-toolchain/bin/../lib/gcc/avr/5.4.0/avr51\libgcc.a(_tablejump2.o)
+ .text.libgcc.fmul
+                0x00000000        0x0 d:/atmel/7.0/toolchain/avr8/avr8-gnu-toolchain/bin/../lib/gcc/avr/5.4.0/avr51\libgcc.a(_tablejump2.o)
+ .text.libgcc.fixed
+                0x00000000        0x0 d:/atmel/7.0/toolchain/avr8/avr8-gnu-toolchain/bin/../lib/gcc/avr/5.4.0/avr51\libgcc.a(_tablejump2.o)
+ .text          0x00000000        0x0 d:/atmel/7.0/toolchain/avr8/avr8-gnu-toolchain/bin/../lib/gcc/avr/5.4.0/avr51\libgcc.a(_copy_data.o)
+ .data          0x00000000        0x0 d:/atmel/7.0/toolchain/avr8/avr8-gnu-toolchain/bin/../lib/gcc/avr/5.4.0/avr51\libgcc.a(_copy_data.o)
+ .bss           0x00000000        0x0 d:/atmel/7.0/toolchain/avr8/avr8-gnu-toolchain/bin/../lib/gcc/avr/5.4.0/avr51\libgcc.a(_copy_data.o)
+ .text.libgcc.mul
+                0x00000000        0x0 d:/atmel/7.0/toolchain/avr8/avr8-gnu-toolchain/bin/../lib/gcc/avr/5.4.0/avr51\libgcc.a(_copy_data.o)
+ .text.libgcc.div
+                0x00000000        0x0 d:/atmel/7.0/toolchain/avr8/avr8-gnu-toolchain/bin/../lib/gcc/avr/5.4.0/avr51\libgcc.a(_copy_data.o)
+ .text.libgcc   0x00000000        0x0 d:/atmel/7.0/toolchain/avr8/avr8-gnu-toolchain/bin/../lib/gcc/avr/5.4.0/avr51\libgcc.a(_copy_data.o)
+ .text.libgcc.prologue
+                0x00000000        0x0 d:/atmel/7.0/toolchain/avr8/avr8-gnu-toolchain/bin/../lib/gcc/avr/5.4.0/avr51\libgcc.a(_copy_data.o)
+ .text.libgcc.builtins
+                0x00000000        0x0 d:/atmel/7.0/toolchain/avr8/avr8-gnu-toolchain/bin/../lib/gcc/avr/5.4.0/avr51\libgcc.a(_copy_data.o)
+ .text.libgcc.fmul
+                0x00000000        0x0 d:/atmel/7.0/toolchain/avr8/avr8-gnu-toolchain/bin/../lib/gcc/avr/5.4.0/avr51\libgcc.a(_copy_data.o)
+ .text.libgcc.fixed
+                0x00000000        0x0 d:/atmel/7.0/toolchain/avr8/avr8-gnu-toolchain/bin/../lib/gcc/avr/5.4.0/avr51\libgcc.a(_copy_data.o)
+ .text          0x00000000        0x0 d:/atmel/7.0/toolchain/avr8/avr8-gnu-toolchain/bin/../lib/gcc/avr/5.4.0/avr51\libgcc.a(_clear_bss.o)
+ .data          0x00000000        0x0 d:/atmel/7.0/toolchain/avr8/avr8-gnu-toolchain/bin/../lib/gcc/avr/5.4.0/avr51\libgcc.a(_clear_bss.o)
+ .bss           0x00000000        0x0 d:/atmel/7.0/toolchain/avr8/avr8-gnu-toolchain/bin/../lib/gcc/avr/5.4.0/avr51\libgcc.a(_clear_bss.o)
+ .text.libgcc.mul
+                0x00000000        0x0 d:/atmel/7.0/toolchain/avr8/avr8-gnu-toolchain/bin/../lib/gcc/avr/5.4.0/avr51\libgcc.a(_clear_bss.o)
+ .text.libgcc.div
+                0x00000000        0x0 d:/atmel/7.0/toolchain/avr8/avr8-gnu-toolchain/bin/../lib/gcc/avr/5.4.0/avr51\libgcc.a(_clear_bss.o)
+ .text.libgcc   0x00000000        0x0 d:/atmel/7.0/toolchain/avr8/avr8-gnu-toolchain/bin/../lib/gcc/avr/5.4.0/avr51\libgcc.a(_clear_bss.o)
+ .text.libgcc.prologue
+                0x00000000        0x0 d:/atmel/7.0/toolchain/avr8/avr8-gnu-toolchain/bin/../lib/gcc/avr/5.4.0/avr51\libgcc.a(_clear_bss.o)
+ .text.libgcc.builtins
+                0x00000000        0x0 d:/atmel/7.0/toolchain/avr8/avr8-gnu-toolchain/bin/../lib/gcc/avr/5.4.0/avr51\libgcc.a(_clear_bss.o)
+ .text.libgcc.fmul
+                0x00000000        0x0 d:/atmel/7.0/toolchain/avr8/avr8-gnu-toolchain/bin/../lib/gcc/avr/5.4.0/avr51\libgcc.a(_clear_bss.o)
+ .text.libgcc.fixed
+                0x00000000        0x0 d:/atmel/7.0/toolchain/avr8/avr8-gnu-toolchain/bin/../lib/gcc/avr/5.4.0/avr51\libgcc.a(_clear_bss.o)
+ .text          0x00000000        0x0 d:/atmel/7.0/toolchain/avr8/avr8-gnu-toolchain/bin/../lib/gcc/avr/5.4.0/avr51\libgcc.a(_muluhisi3.o)
+ .data          0x00000000        0x0 d:/atmel/7.0/toolchain/avr8/avr8-gnu-toolchain/bin/../lib/gcc/avr/5.4.0/avr51\libgcc.a(_muluhisi3.o)
+ .bss           0x00000000        0x0 d:/atmel/7.0/toolchain/avr8/avr8-gnu-toolchain/bin/../lib/gcc/avr/5.4.0/avr51\libgcc.a(_muluhisi3.o)
+ .text.libgcc.div
+                0x00000000        0x0 d:/atmel/7.0/toolchain/avr8/avr8-gnu-toolchain/bin/../lib/gcc/avr/5.4.0/avr51\libgcc.a(_muluhisi3.o)
+ .text.libgcc   0x00000000        0x0 d:/atmel/7.0/toolchain/avr8/avr8-gnu-toolchain/bin/../lib/gcc/avr/5.4.0/avr51\libgcc.a(_muluhisi3.o)
+ .text.libgcc.prologue
+                0x00000000        0x0 d:/atmel/7.0/toolchain/avr8/avr8-gnu-toolchain/bin/../lib/gcc/avr/5.4.0/avr51\libgcc.a(_muluhisi3.o)
+ .text.libgcc.builtins
+                0x00000000        0x0 d:/atmel/7.0/toolchain/avr8/avr8-gnu-toolchain/bin/../lib/gcc/avr/5.4.0/avr51\libgcc.a(_muluhisi3.o)
+ .text.libgcc.fmul
+                0x00000000        0x0 d:/atmel/7.0/toolchain/avr8/avr8-gnu-toolchain/bin/../lib/gcc/avr/5.4.0/avr51\libgcc.a(_muluhisi3.o)
+ .text.libgcc.fixed
+                0x00000000        0x0 d:/atmel/7.0/toolchain/avr8/avr8-gnu-toolchain/bin/../lib/gcc/avr/5.4.0/avr51\libgcc.a(_muluhisi3.o)
+ .text          0x00000000        0x0 d:/atmel/7.0/toolchain/avr8/avr8-gnu-toolchain/bin/../lib/gcc/avr/5.4.0/avr51\libgcc.a(_umulhisi3.o)
+ .data          0x00000000        0x0 d:/atmel/7.0/toolchain/avr8/avr8-gnu-toolchain/bin/../lib/gcc/avr/5.4.0/avr51\libgcc.a(_umulhisi3.o)
+ .bss           0x00000000        0x0 d:/atmel/7.0/toolchain/avr8/avr8-gnu-toolchain/bin/../lib/gcc/avr/5.4.0/avr51\libgcc.a(_umulhisi3.o)
+ .text.libgcc.div
+                0x00000000        0x0 d:/atmel/7.0/toolchain/avr8/avr8-gnu-toolchain/bin/../lib/gcc/avr/5.4.0/avr51\libgcc.a(_umulhisi3.o)
+ .text.libgcc   0x00000000        0x0 d:/atmel/7.0/toolchain/avr8/avr8-gnu-toolchain/bin/../lib/gcc/avr/5.4.0/avr51\libgcc.a(_umulhisi3.o)
+ .text.libgcc.prologue
+                0x00000000        0x0 d:/atmel/7.0/toolchain/avr8/avr8-gnu-toolchain/bin/../lib/gcc/avr/5.4.0/avr51\libgcc.a(_umulhisi3.o)
+ .text.libgcc.builtins
+                0x00000000        0x0 d:/atmel/7.0/toolchain/avr8/avr8-gnu-toolchain/bin/../lib/gcc/avr/5.4.0/avr51\libgcc.a(_umulhisi3.o)
+ .text.libgcc.fmul
+                0x00000000        0x0 d:/atmel/7.0/toolchain/avr8/avr8-gnu-toolchain/bin/../lib/gcc/avr/5.4.0/avr51\libgcc.a(_umulhisi3.o)
+ .text.libgcc.fixed
+                0x00000000        0x0 d:/atmel/7.0/toolchain/avr8/avr8-gnu-toolchain/bin/../lib/gcc/avr/5.4.0/avr51\libgcc.a(_umulhisi3.o)
+ .text          0x00000000        0x0 D:/Atmel/7.0/Packs/atmel/ATmega_DFP/1.3.300/gcc/dev/atmega128/avr51\libatmega128.a(eerd_byte.o)
+ .data          0x00000000        0x0 D:/Atmel/7.0/Packs/atmel/ATmega_DFP/1.3.300/gcc/dev/atmega128/avr51\libatmega128.a(eerd_byte.o)
+ .bss           0x00000000        0x0 D:/Atmel/7.0/Packs/atmel/ATmega_DFP/1.3.300/gcc/dev/atmega128/avr51\libatmega128.a(eerd_byte.o)
+ .text          0x00000000        0x0 D:/Atmel/7.0/Packs/atmel/ATmega_DFP/1.3.300/gcc/dev/atmega128/avr51\libatmega128.a(eewr_byte.o)
+ .data          0x00000000        0x0 D:/Atmel/7.0/Packs/atmel/ATmega_DFP/1.3.300/gcc/dev/atmega128/avr51\libatmega128.a(eewr_byte.o)
+ .bss           0x00000000        0x0 D:/Atmel/7.0/Packs/atmel/ATmega_DFP/1.3.300/gcc/dev/atmega128/avr51\libatmega128.a(eewr_byte.o)
+
+Memory Configuration
+
+Name             Origin             Length             Attributes
+text             0x00000000         0x00020000         xr
+data             0x00800100         0x0000ff00         rw !x
+eeprom           0x00810000         0x00010000         rw !x
+fuse             0x00820000         0x00000003         rw !x
+lock             0x00830000         0x00000400         rw !x
+signature        0x00840000         0x00000400         rw !x
+user_signatures  0x00850000         0x00000400         rw !x
+*default*        0x00000000         0xffffffff
+
+Linker script and memory map
+
+Address of section .data set to 0x800100
+LOAD D:/Atmel/7.0/Packs/atmel/ATmega_DFP/1.3.300/gcc/dev/atmega128/avr51/crtatmega128.o
+LOAD src/avr_api/avr_Adc.o
+LOAD src/avr_api/avr_api.o
+LOAD src/avr_api/avr_Extint.o
+LOAD src/avr_api/avr_Gpio.o
+LOAD src/avr_api/avr_Timers.o
+LOAD src/avr_api/avr_Uart.o
+LOAD src/funciones.o
+LOAD src/f_estado.o
+LOAD src/main.o
+START GROUP
+LOAD d:/atmel/7.0/toolchain/avr8/avr8-gnu-toolchain/bin/../lib/gcc/avr/5.4.0/../../../../avr/lib/avr51\libm.a
+END GROUP
+START GROUP
+LOAD d:/atmel/7.0/toolchain/avr8/avr8-gnu-toolchain/bin/../lib/gcc/avr/5.4.0/avr51\libgcc.a
+LOAD d:/atmel/7.0/toolchain/avr8/avr8-gnu-toolchain/bin/../lib/gcc/avr/5.4.0/../../../../avr/lib/avr51\libm.a
+LOAD d:/atmel/7.0/toolchain/avr8/avr8-gnu-toolchain/bin/../lib/gcc/avr/5.4.0/../../../../avr/lib/avr51\libc.a
+LOAD D:/Atmel/7.0/Packs/atmel/ATmega_DFP/1.3.300/gcc/dev/atmega128/avr51\libatmega128.a
+END GROUP
+                0x00000000                __TEXT_REGION_ORIGIN__ = DEFINED (__TEXT_REGION_ORIGIN__)?__TEXT_REGION_ORIGIN__:0x0
+                0x00800100                __DATA_REGION_ORIGIN__ = DEFINED (__DATA_REGION_ORIGIN__)?__DATA_REGION_ORIGIN__:0x800100
+                0x00020000                __TEXT_REGION_LENGTH__ = DEFINED (__TEXT_REGION_LENGTH__)?__TEXT_REGION_LENGTH__:0x20000
+                0x0000ff00                __DATA_REGION_LENGTH__ = DEFINED (__DATA_REGION_LENGTH__)?__DATA_REGION_LENGTH__:0xff00
+                0x00010000                __EEPROM_REGION_LENGTH__ = DEFINED (__EEPROM_REGION_LENGTH__)?__EEPROM_REGION_LENGTH__:0x10000
+                [0x00000003]                __FUSE_REGION_LENGTH__ = DEFINED (__FUSE_REGION_LENGTH__)?__FUSE_REGION_LENGTH__:0x400
+                0x00000400                __LOCK_REGION_LENGTH__ = DEFINED (__LOCK_REGION_LENGTH__)?__LOCK_REGION_LENGTH__:0x400
+                0x00000400                __SIGNATURE_REGION_LENGTH__ = DEFINED (__SIGNATURE_REGION_LENGTH__)?__SIGNATURE_REGION_LENGTH__:0x400
+                0x00000400                __USER_SIGNATURE_REGION_LENGTH__ = DEFINED (__USER_SIGNATURE_REGION_LENGTH__)?__USER_SIGNATURE_REGION_LENGTH__:0x400
+
+.hash
+ *(.hash)
+
+.dynsym
+ *(.dynsym)
+
+.dynstr
+ *(.dynstr)
+
+.gnu.version
+ *(.gnu.version)
+
+.gnu.version_d
+ *(.gnu.version_d)
+
+.gnu.version_r
+ *(.gnu.version_r)
+
+.rel.init
+ *(.rel.init)
+
+.rela.init
+ *(.rela.init)
+
+.rel.text
+ *(.rel.text)
+ *(.rel.text.*)
+ *(.rel.gnu.linkonce.t*)
+
+.rela.text
+ *(.rela.text)
+ *(.rela.text.*)
+ *(.rela.gnu.linkonce.t*)
+
+.rel.fini
+ *(.rel.fini)
+
+.rela.fini
+ *(.rela.fini)
+
+.rel.rodata
+ *(.rel.rodata)
+ *(.rel.rodata.*)
+ *(.rel.gnu.linkonce.r*)
+
+.rela.rodata
+ *(.rela.rodata)
+ *(.rela.rodata.*)
+ *(.rela.gnu.linkonce.r*)
+
+.rel.data
+ *(.rel.data)
+ *(.rel.data.*)
+ *(.rel.gnu.linkonce.d*)
+
+.rela.data
+ *(.rela.data)
+ *(.rela.data.*)
+ *(.rela.gnu.linkonce.d*)
+
+.rel.ctors
+ *(.rel.ctors)
+
+.rela.ctors
+ *(.rela.ctors)
+
+.rel.dtors
+ *(.rel.dtors)
+
+.rela.dtors
+ *(.rela.dtors)
+
+.rel.got
+ *(.rel.got)
+
+.rela.got
+ *(.rela.got)
+
+.rel.bss
+ *(.rel.bss)
+
+.rela.bss
+ *(.rela.bss)
+
+.rel.plt
+ *(.rel.plt)
+
+.rela.plt
+ *(.rela.plt)
+
+.text           0x00000000     0x10f8
+ *(.vectors)
+ .vectors       0x00000000       0x8c D:/Atmel/7.0/Packs/atmel/ATmega_DFP/1.3.300/gcc/dev/atmega128/avr51/crtatmega128.o
+                0x00000000                __vector_default
+                0x00000000                __vectors
+ *(.vectors)
+ *(.progmem.gcc*)
+ .progmem.gcc_sw_table.init_gpio
+                0x0000008c       0x1c src/avr_api/avr_Gpio.o
+                0x000000a8                . = ALIGN (0x2)
+                0x000000a8                __trampolines_start = .
+ *(.trampolines)
+ .trampolines   0x000000a8        0x0 linker stubs
+ *(.trampolines*)
+                0x000000a8                __trampolines_end = .
+ *libprintf_flt.a:*(.progmem.data)
+ *libc.a:*(.progmem.data)
+ *(.progmem*)
+                0x000000a8                . = ALIGN (0x2)
+ *(.jumptables)
+ *(.jumptables*)
+ *(.lowtext)
+ *(.lowtext*)
+                0x000000a8                __ctors_start = .
+ *(.ctors)
+                0x000000a8                __ctors_end = .
+                0x000000a8                __dtors_start = .
+ *(.dtors)
+                0x000000a8                __dtors_end = .
+ SORT(*)(.ctors)
+ SORT(*)(.dtors)
+ *(.init0)
+ .init0         0x000000a8        0x0 D:/Atmel/7.0/Packs/atmel/ATmega_DFP/1.3.300/gcc/dev/atmega128/avr51/crtatmega128.o
+                0x000000a8                __init
+ *(.init0)
+ *(.init1)
+ *(.init1)
+ *(.init2)
+ .init2         0x000000a8        0xc D:/Atmel/7.0/Packs/atmel/ATmega_DFP/1.3.300/gcc/dev/atmega128/avr51/crtatmega128.o
+ *(.init2)
+ *(.init3)
+ *(.init3)
+ *(.init4)
+ .init4         0x000000b4       0x1a d:/atmel/7.0/toolchain/avr8/avr8-gnu-toolchain/bin/../lib/gcc/avr/5.4.0/avr51\libgcc.a(_copy_data.o)
+                0x000000b4                __do_copy_data
+ .init4         0x000000ce       0x10 d:/atmel/7.0/toolchain/avr8/avr8-gnu-toolchain/bin/../lib/gcc/avr/5.4.0/avr51\libgcc.a(_clear_bss.o)
+                0x000000ce                __do_clear_bss
+ *(.init4)
+ *(.init5)
+ *(.init5)
+ *(.init6)
+ *(.init6)
+ *(.init7)
+ *(.init7)
+ *(.init8)
+ *(.init8)
+ *(.init9)
+ .init9         0x000000de        0x6 D:/Atmel/7.0/Packs/atmel/ATmega_DFP/1.3.300/gcc/dev/atmega128/avr51/crtatmega128.o
+ *(.init9)
+ *(.text)
+ .text          0x000000e4        0x2 D:/Atmel/7.0/Packs/atmel/ATmega_DFP/1.3.300/gcc/dev/atmega128/avr51/crtatmega128.o
+                0x000000e4                __vector_22
+                0x000000e4                __vector_28
+                0x000000e4                __vector_32
+                0x000000e4                __vector_34
+                0x000000e4                __vector_24
+                0x000000e4                __vector_12
+                0x000000e4                __bad_interrupt
+                0x000000e4                __vector_23
+                0x000000e4                __vector_25
+                0x000000e4                __vector_11
+                0x000000e4                __vector_13
+                0x000000e4                __vector_17
+                0x000000e4                __vector_27
+                0x000000e4                __vector_33
+                0x000000e4                __vector_9
+                0x000000e4                __vector_15
+                0x000000e4                __vector_26
+                0x000000e4                __vector_20
+                0x000000e6                . = ALIGN (0x2)
+ *(.text.*)
+ .text.__vector_21
+                0x000000e6       0x56 src/avr_api/avr_Adc.o
+                0x000000e6                __vector_21
+ .text.__vector_1
+                0x0000013c       0x56 src/avr_api/avr_Extint.o
+                0x0000013c                __vector_1
+ .text.__vector_2
+                0x00000192       0x56 src/avr_api/avr_Extint.o
+                0x00000192                __vector_2
+ .text.__vector_3
+                0x000001e8       0x56 src/avr_api/avr_Extint.o
+                0x000001e8                __vector_3
+ .text.__vector_4
+                0x0000023e       0x56 src/avr_api/avr_Extint.o
+                0x0000023e                __vector_4
+ .text.__vector_5
+                0x00000294       0x56 src/avr_api/avr_Extint.o
+                0x00000294                __vector_5
+ .text.__vector_6
+                0x000002ea       0x56 src/avr_api/avr_Extint.o
+                0x000002ea                __vector_6
+ .text.__vector_7
+                0x00000340       0x56 src/avr_api/avr_Extint.o
+                0x00000340                __vector_7
+ .text.__vector_8
+                0x00000396       0x56 src/avr_api/avr_Extint.o
+                0x00000396                __vector_8
+ .text.init_gpio
+                0x000003ec       0xb8 src/avr_api/avr_Gpio.o
+                0x000003ec                init_gpio
+ .text.null_timer_interrupt
+                0x000004a4        0x2 src/avr_api/avr_Timers.o
+ .text.getprescaler
+                0x000004a6       0xfa src/avr_api/avr_Timers.o
+ .text.init_Systick_timer
+                0x000005a0      0x326 src/avr_api/avr_Timers.o
+                0x000005a0                init_Systick_timer
+ .text.__vector_16
+                0x000008c6       0x68 src/avr_api/avr_Timers.o
+                0x000008c6                __vector_16
+ .text.__vector_14
+                0x0000092e       0x6a src/avr_api/avr_Timers.o
+                0x0000092e                __vector_14
+ .text.__vector_10
+                0x00000998       0x68 src/avr_api/avr_Timers.o
+                0x00000998                __vector_10
+ .text.__vector_29
+                0x00000a00       0x6e src/avr_api/avr_Timers.o
+                0x00000a00                __vector_29
+ .text.__vector_18
+                0x00000a6e       0x60 src/avr_api/avr_Uart.o
+                0x00000a6e                __vector_18
+ .text.__vector_19
+                0x00000ace       0x52 src/avr_api/avr_Uart.o
+                0x00000ace                __vector_19
+ .text.__vector_30
+                0x00000b20       0x64 src/avr_api/avr_Uart.o
+                0x00000b20                __vector_30
+ .text.__vector_31
+                0x00000b84       0x5c src/avr_api/avr_Uart.o
+                0x00000b84                __vector_31
+ .text.mySystick
+                0x00000be0        0xc src/funciones.o
+                0x00000be0                mySystick
+ .text.init_mcu
+                0x00000bec       0x60 src/funciones.o
+                0x00000bec                init_mcu
+ .text.inicio   0x00000c4c       0x30 src/funciones.o
+                0x00000c4c                inicio
+ .text.f_memoria
+                0x00000c7c        0x8 src/funciones.o
+                0x00000c7c                f_memoria
+ .text.f_bloqueo
+                0x00000c84       0x14 src/funciones.o
+                0x00000c84                f_bloqueo
+ .text.f_habilitado
+                0x00000c98       0x12 src/funciones.o
+                0x00000c98                f_habilitado
+ .text.f_contador
+                0x00000caa        0xe src/funciones.o
+                0x00000caa                f_contador
+ .text.f_est_memoria
+                0x00000cb8       0x30 src/f_estado.o
+                0x00000cb8                f_est_memoria
+ .text.f_est_bloqueo
+                0x00000ce8       0x2c src/f_estado.o
+                0x00000ce8                f_est_bloqueo
+ .text.f_est_habilitado
+                0x00000d14       0x2e src/f_estado.o
+                0x00000d14                f_est_habilitado
+ .text.f_est_contador
+                0x00000d42       0x2e src/f_estado.o
+                0x00000d42                f_est_contador
+ .text.main     0x00000d70       0x70 src/main.o
+                0x00000d70                main
+ .text.avr-libc.fplib
+                0x00000de0        0x4 d:/atmel/7.0/toolchain/avr8/avr8-gnu-toolchain/bin/../lib/gcc/avr/5.4.0/../../../../avr/lib/avr51\libm.a(divsf3.o)
+                0x00000de0                __divsf3
+ .text.avr-libc.fplib
+                0x00000de4       0xcc d:/atmel/7.0/toolchain/avr8/avr8-gnu-toolchain/bin/../lib/gcc/avr/5.4.0/../../../../avr/lib/avr51\libm.a(divsf3x.o)
+                0x00000dfa                __divsf3x
+                0x00000dfe                __divsf3_pse
+ .text.avr-libc.fplib
+                0x00000eb0       0x58 d:/atmel/7.0/toolchain/avr8/avr8-gnu-toolchain/bin/../lib/gcc/avr/5.4.0/../../../../avr/lib/avr51\libm.a(fixunssfsi.o)
+                0x00000eb0                __fixunssfsi
+ .text.avr-libc.fplib
+                0x00000f08       0x7a d:/atmel/7.0/toolchain/avr8/avr8-gnu-toolchain/bin/../lib/gcc/avr/5.4.0/../../../../avr/lib/avr51\libm.a(floatsisf.o)
+                0x00000f08                __floatunsisf
+                0x00000f0c                __floatsisf
+ .text.avr-libc.fplib
+                0x00000f82        0xc d:/atmel/7.0/toolchain/avr8/avr8-gnu-toolchain/bin/../lib/gcc/avr/5.4.0/../../../../avr/lib/avr51\libm.a(fp_inf.o)
+                0x00000f82                __fp_inf
+ .text.avr-libc.fplib
+                0x00000f8e        0x6 d:/atmel/7.0/toolchain/avr8/avr8-gnu-toolchain/bin/../lib/gcc/avr/5.4.0/../../../../avr/lib/avr51\libm.a(fp_nan.o)
+                0x00000f8e                __fp_nan
+ .text.avr-libc.fplib
+                0x00000f94        0xe d:/atmel/7.0/toolchain/avr8/avr8-gnu-toolchain/bin/../lib/gcc/avr/5.4.0/../../../../avr/lib/avr51\libm.a(fp_pscA.o)
+                0x00000f94                __fp_pscA
+ .text.avr-libc.fplib
+                0x00000fa2        0xe d:/atmel/7.0/toolchain/avr8/avr8-gnu-toolchain/bin/../lib/gcc/avr/5.4.0/../../../../avr/lib/avr51\libm.a(fp_pscB.o)
+                0x00000fa2                __fp_pscB
+ .text.avr-libc.fplib
+                0x00000fb0       0x22 d:/atmel/7.0/toolchain/avr8/avr8-gnu-toolchain/bin/../lib/gcc/avr/5.4.0/../../../../avr/lib/avr51\libm.a(fp_round.o)
+                0x00000fb0                __fp_round
+ .text.avr-libc.fplib
+                0x00000fd2       0x44 d:/atmel/7.0/toolchain/avr8/avr8-gnu-toolchain/bin/../lib/gcc/avr/5.4.0/../../../../avr/lib/avr51\libm.a(fp_split3.o)
+                0x00000fd2                __fp_split3
+                0x00000fe2                __fp_splitA
+ .text.avr-libc.fplib
+                0x00001016        0xe d:/atmel/7.0/toolchain/avr8/avr8-gnu-toolchain/bin/../lib/gcc/avr/5.4.0/../../../../avr/lib/avr51\libm.a(fp_zero.o)
+                0x00001016                __fp_zero
+                0x00001018                __fp_szero
+ .text.libgcc.mul
+                0x00001024       0x1e d:/atmel/7.0/toolchain/avr8/avr8-gnu-toolchain/bin/../lib/gcc/avr/5.4.0/avr51\libgcc.a(_mulsi3.o)
+                0x00001024                __mulsi3
+ .text.libgcc.div
+                0x00001042       0x44 d:/atmel/7.0/toolchain/avr8/avr8-gnu-toolchain/bin/../lib/gcc/avr/5.4.0/avr51\libgcc.a(_udivmodsi4.o)
+                0x00001042                __udivmodsi4
+ .text.libgcc   0x00001086       0x12 d:/atmel/7.0/toolchain/avr8/avr8-gnu-toolchain/bin/../lib/gcc/avr/5.4.0/avr51\libgcc.a(_tablejump2.o)
+                0x00001086                __tablejump2__
+ .text.libgcc.mul
+                0x00001098       0x14 d:/atmel/7.0/toolchain/avr8/avr8-gnu-toolchain/bin/../lib/gcc/avr/5.4.0/avr51\libgcc.a(_muluhisi3.o)
+                0x00001098                __muluhisi3
+ .text.libgcc.mul
+                0x000010ac       0x1e d:/atmel/7.0/toolchain/avr8/avr8-gnu-toolchain/bin/../lib/gcc/avr/5.4.0/avr51\libgcc.a(_umulhisi3.o)
+                0x000010ac                __umulhisi3
+ .text.avr-libc
+                0x000010ca       0x10 D:/Atmel/7.0/Packs/atmel/ATmega_DFP/1.3.300/gcc/dev/atmega128/avr51\libatmega128.a(eerd_byte.o)
+                0x000010ca                eeprom_read_byte
+ .text.avr-libc
+                0x000010da       0x1a D:/Atmel/7.0/Packs/atmel/ATmega_DFP/1.3.300/gcc/dev/atmega128/avr51\libatmega128.a(eewr_byte.o)
+                0x000010da                eeprom_write_byte
+                0x000010dc                eeprom_write_r18
+                0x000010f4                . = ALIGN (0x2)
+ *(.fini9)
+ .fini9         0x000010f4        0x0 d:/atmel/7.0/toolchain/avr8/avr8-gnu-toolchain/bin/../lib/gcc/avr/5.4.0/avr51\libgcc.a(_exit.o)
+                0x000010f4                _exit
+                0x000010f4                exit
+ *(.fini9)
+ *(.fini8)
+ *(.fini8)
+ *(.fini7)
+ *(.fini7)
+ *(.fini6)
+ *(.fini6)
+ *(.fini5)
+ *(.fini5)
+ *(.fini4)
+ *(.fini4)
+ *(.fini3)
+ *(.fini3)
+ *(.fini2)
+ *(.fini2)
+ *(.fini1)
+ *(.fini1)
+ *(.fini0)
+ .fini0         0x000010f4        0x4 d:/atmel/7.0/toolchain/avr8/avr8-gnu-toolchain/bin/../lib/gcc/avr/5.4.0/avr51\libgcc.a(_exit.o)
+ *(.fini0)
+                0x000010f8                _etext = .
+
+.data           0x00800100       0x34 load address 0x000010f8
+                0x00800100                PROVIDE (__data_start, .)
+ *(.data)
+ *(.data*)
+ *(.gnu.linkonce.d*)
+ *(.rodata)
+ .rodata        0x00800100       0x34 src/avr_api/avr_Timers.o
+ *(.rodata*)
+ *(.gnu.linkonce.r*)
+                0x00800134                . = ALIGN (0x2)
+                0x00800134                _edata = .
+                0x00800134                PROVIDE (__data_end, .)
+
+.bss            0x00800134       0xb6
+                0x00800134                PROVIDE (__bss_start, .)
+ *(.bss)
+ *(.bss*)
+ .bss.tcnt3_value
+                0x00800134        0x2 src/avr_api/avr_Timers.o
+                0x00800134                tcnt3_value
+ .bss.tcnt2_value
+                0x00800136        0x2 src/avr_api/avr_Timers.o
+                0x00800136                tcnt2_value
+ .bss.tcnt1_value
+                0x00800138        0x2 src/avr_api/avr_Timers.o
+                0x00800138                tcnt1_value
+ .bss.tcnt0_value
+                0x0080013a        0x2 src/avr_api/avr_Timers.o
+                0x0080013a                tcnt0_value
+ .bss.systick_interrupt_flag
+                0x0080013c        0x1 src/avr_api/avr_Timers.o
+                0x0080013c                systick_interrupt_flag
+ .bss.UART1_LastRxError
+                0x0080013d        0x1 src/avr_api/avr_Uart.o
+ .bss.UART1_RxTail
+                0x0080013e        0x1 src/avr_api/avr_Uart.o
+ .bss.UART1_RxHead
+                0x0080013f        0x1 src/avr_api/avr_Uart.o
+ .bss.UART1_TxTail
+                0x00800140        0x1 src/avr_api/avr_Uart.o
+ .bss.UART1_TxHead
+                0x00800141        0x1 src/avr_api/avr_Uart.o
+ .bss.UART1_RxBuf
+                0x00800142       0x20 src/avr_api/avr_Uart.o
+ .bss.UART1_TxBuf
+                0x00800162       0x20 src/avr_api/avr_Uart.o
+ .bss.UART_LastRxError
+                0x00800182        0x1 src/avr_api/avr_Uart.o
+ .bss.UART_RxTail
+                0x00800183        0x1 src/avr_api/avr_Uart.o
+ .bss.UART_RxHead
+                0x00800184        0x1 src/avr_api/avr_Uart.o
+ .bss.UART_TxTail
+                0x00800185        0x1 src/avr_api/avr_Uart.o
+ .bss.UART_TxHead
+                0x00800186        0x1 src/avr_api/avr_Uart.o
+ .bss.UART_RxBuf
+                0x00800187       0x20 src/avr_api/avr_Uart.o
+ .bss.UART_TxBuf
+                0x008001a7       0x20 src/avr_api/avr_Uart.o
+ .bss.tiempo    0x008001c7        0x1 src/main.o
+                0x008001c7                tiempo
+ *(COMMON)
+ COMMON         0x008001c8        0x2 src/avr_api/avr_Adc.o
+                0x008001c8                avr_adc_handler
+ COMMON         0x008001ca       0x20 src/avr_api/avr_api.o
+                0x008001ca                avr_systick_handler
+                0x008001cc                interrupcion_external3
+                0x008001ce                tim2irq_user_handler
+                0x008001d0                interrupcion_external5
+                0x008001d2                interrupcion_external6
+                0x008001d4                avr_pwm_handler
+                0x008001d6                interrupcion_external0
+                0x008001d8                interrupcion_external2
+                0x008001da                avr_ext_interrupt_handler
+                0x008001dc                interrupcion_external7
+                0x008001de                tim3irq_user_handler
+                0x008001e0                interrupcion_external4
+                0x008001e2                interrupcion_external1
+                0x008001e4                tim0irq_user_handler
+                0x008001e6                timer_irq_handler
+                0x008001e8                tim1irq_user_handler
+                0x008001ea                PROVIDE (__bss_end, .)
+                0x000010f8                __data_load_start = LOADADDR (.data)
+                0x0000112c                __data_load_end = (__data_load_start + SIZEOF (.data))
+
+.noinit         0x008001ea        0x0
+                [!provide]                PROVIDE (__noinit_start, .)
+ *(.noinit*)
+                [!provide]                PROVIDE (__noinit_end, .)
+                0x008001ea                _end = .
+                [!provide]                PROVIDE (__heap_start, .)
+
+.eeprom         0x00810000        0x1
+ *(.eeprom*)
+ .eeprom        0x00810000        0x1 src/main.o
+                0x00810000                eepromc
+                0x00810001                __eeprom_end = .
+
+.fuse
+ *(.fuse)
+ *(.lfuse)
+ *(.hfuse)
+ *(.efuse)
+
+.lock
+ *(.lock*)
+
+.signature
+ *(.signature*)
+
+.user_signatures
+ *(.user_signatures*)
+
+.stab
+ *(.stab)
+
+.stabstr
+ *(.stabstr)
+
+.stab.excl
+ *(.stab.excl)
+
+.stab.exclstr
+ *(.stab.exclstr)
+
+.stab.index
+ *(.stab.index)
+
+.stab.indexstr
+ *(.stab.indexstr)
+
+.comment        0x00000000       0x30
+ *(.comment)
+ .comment       0x00000000       0x30 src/avr_api/avr_Adc.o
+                                 0x31 (size before relaxing)
+ .comment       0x00000030       0x31 src/avr_api/avr_api.o
+ .comment       0x00000030       0x31 src/avr_api/avr_Extint.o
+ .comment       0x00000030       0x31 src/avr_api/avr_Gpio.o
+ .comment       0x00000030       0x31 src/avr_api/avr_Timers.o
+ .comment       0x00000030       0x31 src/avr_api/avr_Uart.o
+ .comment       0x00000030       0x31 src/funciones.o
+ .comment       0x00000030       0x31 src/f_estado.o
+ .comment       0x00000030       0x31 src/main.o
+
+.note.gnu.avr.deviceinfo
+                0x00000000       0x3c
+ .note.gnu.avr.deviceinfo
+                0x00000000       0x3c D:/Atmel/7.0/Packs/atmel/ATmega_DFP/1.3.300/gcc/dev/atmega128/avr51/crtatmega128.o
+
+.note.gnu.build-id
+ *(.note.gnu.build-id)
+
+.debug
+ *(.debug)
+
+.line
+ *(.line)
+
+.debug_srcinfo
+ *(.debug_srcinfo)
+
+.debug_sfnames
+ *(.debug_sfnames)
+
+.debug_aranges  0x00000000      0x2a8
+ *(.debug_aranges)
+ .debug_aranges
+                0x00000000       0x38 src/avr_api/avr_Adc.o
+ .debug_aranges
+                0x00000038       0x18 src/avr_api/avr_api.o
+ .debug_aranges
+                0x00000050       0x60 src/avr_api/avr_Extint.o
+ .debug_aranges
+                0x000000b0       0x20 src/avr_api/avr_Gpio.o
+ .debug_aranges
+                0x000000d0       0x60 src/avr_api/avr_Timers.o
+ .debug_aranges
+                0x00000130       0x90 src/avr_api/avr_Uart.o
+ .debug_aranges
+                0x000001c0       0x50 src/funciones.o
+ .debug_aranges
+                0x00000210       0x38 src/f_estado.o
+ .debug_aranges
+                0x00000248       0x20 src/main.o
+ .debug_aranges
+                0x00000268       0x20 D:/Atmel/7.0/Packs/atmel/ATmega_DFP/1.3.300/gcc/dev/atmega128/avr51\libatmega128.a(eerd_byte.o)
+ .debug_aranges
+                0x00000288       0x20 D:/Atmel/7.0/Packs/atmel/ATmega_DFP/1.3.300/gcc/dev/atmega128/avr51\libatmega128.a(eewr_byte.o)
+
+.debug_pubnames
+ *(.debug_pubnames)
+
+.debug_info     0x00000000     0x2a4f
+ *(.debug_info .gnu.linkonce.wi.*)
+ .debug_info    0x00000000      0x780 D:/Atmel/7.0/Packs/atmel/ATmega_DFP/1.3.300/gcc/dev/atmega128/avr51/crtatmega128.o
+ .debug_info    0x00000780      0x2c8 src/avr_api/avr_Adc.o
+ .debug_info    0x00000a48      0x190 src/avr_api/avr_api.o
+ .debug_info    0x00000bd8      0x2b0 src/avr_api/avr_Extint.o
+ .debug_info    0x00000e88      0x143 src/avr_api/avr_Gpio.o
+ .debug_info    0x00000fcb      0x716 src/avr_api/avr_Timers.o
+ .debug_info    0x000016e1      0x5d6 src/avr_api/avr_Uart.o
+ .debug_info    0x00001cb7      0x5db src/funciones.o
+ .debug_info    0x00002292      0x36a src/f_estado.o
+ .debug_info    0x000025fc      0x31f src/main.o
+ .debug_info    0x0000291b       0x9a D:/Atmel/7.0/Packs/atmel/ATmega_DFP/1.3.300/gcc/dev/atmega128/avr51\libatmega128.a(eerd_byte.o)
+ .debug_info    0x000029b5       0x9a D:/Atmel/7.0/Packs/atmel/ATmega_DFP/1.3.300/gcc/dev/atmega128/avr51\libatmega128.a(eewr_byte.o)
+
+.debug_abbrev   0x00000000     0x10e4
+ *(.debug_abbrev)
+ .debug_abbrev  0x00000000      0x718 D:/Atmel/7.0/Packs/atmel/ATmega_DFP/1.3.300/gcc/dev/atmega128/avr51/crtatmega128.o
+ .debug_abbrev  0x00000718      0x123 src/avr_api/avr_Adc.o
+ .debug_abbrev  0x0000083b       0x47 src/avr_api/avr_api.o
+ .debug_abbrev  0x00000882       0xcf src/avr_api/avr_Extint.o
+ .debug_abbrev  0x00000951       0x94 src/avr_api/avr_Gpio.o
+ .debug_abbrev  0x000009e5      0x1d4 src/avr_api/avr_Timers.o
+ .debug_abbrev  0x00000bb9      0x163 src/avr_api/avr_Uart.o
+ .debug_abbrev  0x00000d1c      0x1b5 src/funciones.o
+ .debug_abbrev  0x00000ed1       0xf6 src/f_estado.o
+ .debug_abbrev  0x00000fc7       0xf5 src/main.o
+ .debug_abbrev  0x000010bc       0x14 D:/Atmel/7.0/Packs/atmel/ATmega_DFP/1.3.300/gcc/dev/atmega128/avr51\libatmega128.a(eerd_byte.o)
+ .debug_abbrev  0x000010d0       0x14 D:/Atmel/7.0/Packs/atmel/ATmega_DFP/1.3.300/gcc/dev/atmega128/avr51\libatmega128.a(eewr_byte.o)
+
+.debug_line     0x00000000     0x167d
+ *(.debug_line .debug_line.* .debug_line_end)
+ .debug_line    0x00000000      0x169 D:/Atmel/7.0/Packs/atmel/ATmega_DFP/1.3.300/gcc/dev/atmega128/avr51/crtatmega128.o
+ .debug_line    0x00000169      0x1e2 src/avr_api/avr_Adc.o
+ .debug_line    0x0000034b       0x56 src/avr_api/avr_api.o
+ .debug_line    0x000003a1      0x416 src/avr_api/avr_Extint.o
+ .debug_line    0x000007b7      0x150 src/avr_api/avr_Gpio.o
+ .debug_line    0x00000907      0x455 src/avr_api/avr_Timers.o
+ .debug_line    0x00000d5c      0x3f7 src/avr_api/avr_Uart.o
+ .debug_line    0x00001153      0x21c src/funciones.o
+ .debug_line    0x0000136f      0x136 src/f_estado.o
+ .debug_line    0x000014a5       0xc6 src/main.o
+ .debug_line    0x0000156b       0x7a D:/Atmel/7.0/Packs/atmel/ATmega_DFP/1.3.300/gcc/dev/atmega128/avr51\libatmega128.a(eerd_byte.o)
+ .debug_line    0x000015e5       0x98 D:/Atmel/7.0/Packs/atmel/ATmega_DFP/1.3.300/gcc/dev/atmega128/avr51\libatmega128.a(eewr_byte.o)
+
+.debug_frame    0x00000000      0x968
+ *(.debug_frame)
+ .debug_frame   0x00000000       0xac src/avr_api/avr_Adc.o
+ .debug_frame   0x000000ac      0x2f0 src/avr_api/avr_Extint.o
+ .debug_frame   0x0000039c       0x24 src/avr_api/avr_Gpio.o
+ .debug_frame   0x000003c0      0x274 src/avr_api/avr_Timers.o
+ .debug_frame   0x00000634      0x1c8 src/avr_api/avr_Uart.o
+ .debug_frame   0x000007fc       0xa4 src/funciones.o
+ .debug_frame   0x000008a0       0x94 src/f_estado.o
+ .debug_frame   0x00000934       0x34 src/main.o
+
+.debug_str      0x00000000     0x135d
+ *(.debug_str)
+ .debug_str     0x00000000      0x27d D:/Atmel/7.0/Packs/atmel/ATmega_DFP/1.3.300/gcc/dev/atmega128/avr51/crtatmega128.o
+ .debug_str     0x0000027d      0x42f src/avr_api/avr_Adc.o
+                                0x472 (size before relaxing)
+ .debug_str     0x000006ac      0x175 src/avr_api/avr_api.o
+                                0x311 (size before relaxing)
+ .debug_str     0x00000821      0x19f src/avr_api/avr_Extint.o
+                                0x405 (size before relaxing)
+ .debug_str     0x000009c0       0xda src/avr_api/avr_Gpio.o
+                                0x278 (size before relaxing)
+ .debug_str     0x00000a9a      0x51e src/avr_api/avr_Timers.o
+                                0x834 (size before relaxing)
+ .debug_str     0x00000fb8      0x1fc src/avr_api/avr_Uart.o
+                                0x3ac (size before relaxing)
+ .debug_str     0x000011b4      0x13e src/funciones.o
+                                0x581 (size before relaxing)
+ .debug_str     0x000012f2       0x58 src/f_estado.o
+                                0x3dc (size before relaxing)
+ .debug_str     0x0000134a       0x13 src/main.o
+                                0x3c9 (size before relaxing)
+
+.debug_loc      0x00000000     0x1cb9
+ *(.debug_loc)
+ .debug_loc     0x00000000      0x223 src/avr_api/avr_Adc.o
+ .debug_loc     0x00000223      0x687 src/avr_api/avr_Extint.o
+ .debug_loc     0x000008aa      0x9ed src/avr_api/avr_Timers.o
+ .debug_loc     0x00001297      0x686 src/avr_api/avr_Uart.o
+ .debug_loc     0x0000191d       0xf6 src/funciones.o
+ .debug_loc     0x00001a13      0x207 src/f_estado.o
+ .debug_loc     0x00001c1a       0x9f src/main.o
+
+.debug_macinfo
+ *(.debug_macinfo)
+
+.debug_weaknames
+ *(.debug_weaknames)
+
+.debug_funcnames
+ *(.debug_funcnames)
+
+.debug_typenames
+ *(.debug_typenames)
+
+.debug_varnames
+ *(.debug_varnames)
+
+.debug_pubtypes
+ *(.debug_pubtypes)
+
+.debug_ranges   0x00000000      0x200
+ *(.debug_ranges)
+ .debug_ranges  0x00000000       0x28 src/avr_api/avr_Adc.o
+ .debug_ranges  0x00000028       0x50 src/avr_api/avr_Extint.o
+ .debug_ranges  0x00000078       0x10 src/avr_api/avr_Gpio.o
+ .debug_ranges  0x00000088       0x50 src/avr_api/avr_Timers.o
+ .debug_ranges  0x000000d8       0xb0 src/avr_api/avr_Uart.o
+ .debug_ranges  0x00000188       0x40 src/funciones.o
+ .debug_ranges  0x000001c8       0x28 src/f_estado.o
+ .debug_ranges  0x000001f0       0x10 src/main.o
+
+.debug_macro
+ *(.debug_macro)
+OUTPUT(TP-integrador-info-II.elf elf32-avr)
+LOAD linker stubs
