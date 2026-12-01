@@ -11,7 +11,7 @@
 #define BOTON avr_GPIO_PIN_2
 #define PUERTA_INPUT avr_GPIOA_IN_1
 #define BOTON_INPUT avr_GPIOA_IN_2
-#define T_SET 5	//En segundos
+#define T_SET 30	//En segundos
 
 typedef struct{
 	char timer;
@@ -33,6 +33,8 @@ estados_t f_est_memoria(alarma_t);
 estados_t f_est_bloqueo(alarma_t);
 estados_t f_est_habilitado(alarma_t);
 estados_t f_est_contador(alarma_t);
+
+estados_t (*f_estado[4])();
 
 void init_mcu(void);
 alarma_t inicio(void);

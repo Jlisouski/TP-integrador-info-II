@@ -26,7 +26,6 @@ alarma_t inicio(void){
 	alarma_t alarma;
 	alarma.boton = 0;
 	alarma.estado = 0;
-	//alarma.memoria = 1;
 	alarma.puerta = 0;
 	alarma.relay = 0;
 	alarma.timer=0;
@@ -41,11 +40,9 @@ char f_memoria(void){
 }
 
 char f_bloqueo(void){
-	//alarma.relay = 1;
-	//alarma.memoria = 1;
 	char boton;
-	//set_pin(avr_GPIO_A, RELAY);
-	avr_GPIOA_OUT_0 = 1;	//relay == 1
+	//set_pin(avr_GPIO_A, RELAY); esta macro me daba errores asi que la cambié
+	avr_GPIOA_OUT_0 = 1;	//relay = 1
 	char memo=1;
 	eeprom_write_byte(&eepromc, memo);
 	boton = BOTON_INPUT;
@@ -53,21 +50,16 @@ char f_bloqueo(void){
 }
 
 char f_habilitado(){
-	//alarma.relay = 0;
-	//alarma.memoria = 0;
-	//alarma.tiempo = 0;
 	char puerta;
 	char memo=0;
-	//clear_pin(PORT_A, RELAY);
-	avr_GPIOA_OUT_0 = 0;
+	//clear_pin(PORT_A, RELAY); esta también
+	avr_GPIOA_OUT_0 = 0;	//relay = 0
 	eeprom_write_byte(&eepromc, memo);
 	puerta = PUERTA_INPUT;
 	return puerta;
 }
 
 void f_contador(){
-	//alarma.memoria=1;
-	//Inicializa timer con t_set
 	tiempo=0;
 	char memo;
 	

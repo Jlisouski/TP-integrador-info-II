@@ -3,33 +3,33 @@ TP-integrador-info-II.elf:     file format elf32-avr
 
 Sections:
 Idx Name          Size      VMA       LMA       File off  Algn
-  0 .data         00000034  00800100  000010f8  000011ac  2**0
+  0 .data         00000034  00800100  000010d4  00001188  2**0
                   CONTENTS, ALLOC, LOAD, DATA
-  1 .text         000010f8  00000000  00000000  000000b4  2**1
+  1 .text         000010d4  00000000  00000000  000000b4  2**1
                   CONTENTS, ALLOC, LOAD, READONLY, CODE
-  2 .bss          000000b6  00800134  00800134  000011e0  2**0
+  2 .bss          000000be  00800134  00800134  000011bc  2**0
                   ALLOC
-  3 .eeprom       00000001  00810000  00810000  000011e0  2**0
+  3 .eeprom       00000001  00810000  00810000  000011bc  2**0
                   CONTENTS, ALLOC, LOAD, DATA
-  4 .comment      00000030  00000000  00000000  000011e1  2**0
+  4 .comment      00000030  00000000  00000000  000011bd  2**0
                   CONTENTS, READONLY
-  5 .note.gnu.avr.deviceinfo 0000003c  00000000  00000000  00001214  2**2
+  5 .note.gnu.avr.deviceinfo 0000003c  00000000  00000000  000011f0  2**2
                   CONTENTS, READONLY
-  6 .debug_aranges 000002a8  00000000  00000000  00001250  2**3
+  6 .debug_aranges 000002a8  00000000  00000000  00001230  2**3
                   CONTENTS, READONLY, DEBUGGING
-  7 .debug_info   00002a4f  00000000  00000000  000014f8  2**0
+  7 .debug_info   00002ad5  00000000  00000000  000014d8  2**0
                   CONTENTS, READONLY, DEBUGGING
-  8 .debug_abbrev 000010e4  00000000  00000000  00003f47  2**0
+  8 .debug_abbrev 00001144  00000000  00000000  00003fad  2**0
                   CONTENTS, READONLY, DEBUGGING
-  9 .debug_line   0000167d  00000000  00000000  0000502b  2**0
+  9 .debug_line   00001668  00000000  00000000  000050f1  2**0
                   CONTENTS, READONLY, DEBUGGING
- 10 .debug_frame  00000968  00000000  00000000  000066a8  2**2
+ 10 .debug_frame  00000968  00000000  00000000  0000675c  2**2
                   CONTENTS, READONLY, DEBUGGING
- 11 .debug_str    0000135d  00000000  00000000  00007010  2**0
+ 11 .debug_str    0000135f  00000000  00000000  000070c4  2**0
                   CONTENTS, READONLY, DEBUGGING
- 12 .debug_loc    00001cb9  00000000  00000000  0000836d  2**0
+ 12 .debug_loc    00001c8c  00000000  00000000  00008423  2**0
                   CONTENTS, READONLY, DEBUGGING
- 13 .debug_ranges 00000200  00000000  00000000  0000a026  2**0
+ 13 .debug_ranges 00000200  00000000  00000000  0000a0af  2**0
                   CONTENTS, READONLY, DEBUGGING
 
 Disassembly of section .text:
@@ -37,88 +37,88 @@ Disassembly of section .text:
 00000000 <__vectors>:
        0:	53 c0       	rjmp	.+166    	; 0xa8 <__ctors_end>
        2:	00 00       	nop
-       4:	9b c0       	rjmp	.+310    	; 0x13c <__vector_1>
+       4:	9a c0       	rjmp	.+308    	; 0x13a <__vector_1>
        6:	00 00       	nop
-       8:	c4 c0       	rjmp	.+392    	; 0x192 <__vector_2>
+       8:	c3 c0       	rjmp	.+390    	; 0x190 <__vector_2>
        a:	00 00       	nop
-       c:	ed c0       	rjmp	.+474    	; 0x1e8 <__vector_3>
+       c:	ec c0       	rjmp	.+472    	; 0x1e6 <__vector_3>
        e:	00 00       	nop
-      10:	16 c1       	rjmp	.+556    	; 0x23e <__vector_4>
+      10:	15 c1       	rjmp	.+554    	; 0x23c <__vector_4>
       12:	00 00       	nop
-      14:	3f c1       	rjmp	.+638    	; 0x294 <__vector_5>
+      14:	3e c1       	rjmp	.+636    	; 0x292 <__vector_5>
       16:	00 00       	nop
-      18:	68 c1       	rjmp	.+720    	; 0x2ea <__vector_6>
+      18:	67 c1       	rjmp	.+718    	; 0x2e8 <__vector_6>
       1a:	00 00       	nop
-      1c:	91 c1       	rjmp	.+802    	; 0x340 <__vector_7>
+      1c:	90 c1       	rjmp	.+800    	; 0x33e <__vector_7>
       1e:	00 00       	nop
-      20:	ba c1       	rjmp	.+884    	; 0x396 <__vector_8>
+      20:	b9 c1       	rjmp	.+882    	; 0x394 <__vector_8>
       22:	00 00       	nop
-      24:	5f c0       	rjmp	.+190    	; 0xe4 <__bad_interrupt>
+      24:	5e c0       	rjmp	.+188    	; 0xe2 <__bad_interrupt>
       26:	00 00       	nop
-      28:	b7 c4       	rjmp	.+2414   	; 0x998 <__vector_10>
+      28:	b6 c4       	rjmp	.+2412   	; 0x996 <__vector_10>
       2a:	00 00       	nop
-      2c:	5b c0       	rjmp	.+182    	; 0xe4 <__bad_interrupt>
+      2c:	5a c0       	rjmp	.+180    	; 0xe2 <__bad_interrupt>
       2e:	00 00       	nop
-      30:	59 c0       	rjmp	.+178    	; 0xe4 <__bad_interrupt>
+      30:	58 c0       	rjmp	.+176    	; 0xe2 <__bad_interrupt>
       32:	00 00       	nop
-      34:	57 c0       	rjmp	.+174    	; 0xe4 <__bad_interrupt>
+      34:	56 c0       	rjmp	.+172    	; 0xe2 <__bad_interrupt>
       36:	00 00       	nop
-      38:	7a c4       	rjmp	.+2292   	; 0x92e <__vector_14>
+      38:	79 c4       	rjmp	.+2290   	; 0x92c <__vector_14>
       3a:	00 00       	nop
-      3c:	53 c0       	rjmp	.+166    	; 0xe4 <__bad_interrupt>
+      3c:	52 c0       	rjmp	.+164    	; 0xe2 <__bad_interrupt>
       3e:	00 00       	nop
-      40:	42 c4       	rjmp	.+2180   	; 0x8c6 <__vector_16>
+      40:	41 c4       	rjmp	.+2178   	; 0x8c4 <__vector_16>
       42:	00 00       	nop
-      44:	4f c0       	rjmp	.+158    	; 0xe4 <__bad_interrupt>
+      44:	4e c0       	rjmp	.+156    	; 0xe2 <__bad_interrupt>
       46:	00 00       	nop
-      48:	12 c5       	rjmp	.+2596   	; 0xa6e <__vector_18>
+      48:	11 c5       	rjmp	.+2594   	; 0xa6c <__vector_18>
       4a:	00 00       	nop
-      4c:	40 c5       	rjmp	.+2688   	; 0xace <__vector_19>
+      4c:	3f c5       	rjmp	.+2686   	; 0xacc <__vector_19>
       4e:	00 00       	nop
-      50:	49 c0       	rjmp	.+146    	; 0xe4 <__bad_interrupt>
+      50:	48 c0       	rjmp	.+144    	; 0xe2 <__bad_interrupt>
       52:	00 00       	nop
-      54:	48 c0       	rjmp	.+144    	; 0xe6 <__vector_21>
+      54:	47 c0       	rjmp	.+142    	; 0xe4 <__vector_21>
       56:	00 00       	nop
-      58:	45 c0       	rjmp	.+138    	; 0xe4 <__bad_interrupt>
+      58:	44 c0       	rjmp	.+136    	; 0xe2 <__bad_interrupt>
       5a:	00 00       	nop
-      5c:	43 c0       	rjmp	.+134    	; 0xe4 <__bad_interrupt>
+      5c:	42 c0       	rjmp	.+132    	; 0xe2 <__bad_interrupt>
       5e:	00 00       	nop
-      60:	41 c0       	rjmp	.+130    	; 0xe4 <__bad_interrupt>
+      60:	40 c0       	rjmp	.+128    	; 0xe2 <__bad_interrupt>
       62:	00 00       	nop
-      64:	3f c0       	rjmp	.+126    	; 0xe4 <__bad_interrupt>
+      64:	3e c0       	rjmp	.+124    	; 0xe2 <__bad_interrupt>
       66:	00 00       	nop
-      68:	3d c0       	rjmp	.+122    	; 0xe4 <__bad_interrupt>
+      68:	3c c0       	rjmp	.+120    	; 0xe2 <__bad_interrupt>
       6a:	00 00       	nop
-      6c:	3b c0       	rjmp	.+118    	; 0xe4 <__bad_interrupt>
+      6c:	3a c0       	rjmp	.+116    	; 0xe2 <__bad_interrupt>
       6e:	00 00       	nop
-      70:	39 c0       	rjmp	.+114    	; 0xe4 <__bad_interrupt>
+      70:	38 c0       	rjmp	.+112    	; 0xe2 <__bad_interrupt>
       72:	00 00       	nop
-      74:	c5 c4       	rjmp	.+2442   	; 0xa00 <__vector_29>
+      74:	c4 c4       	rjmp	.+2440   	; 0x9fe <__vector_29>
       76:	00 00       	nop
-      78:	53 c5       	rjmp	.+2726   	; 0xb20 <__vector_30>
+      78:	52 c5       	rjmp	.+2724   	; 0xb1e <__vector_30>
       7a:	00 00       	nop
-      7c:	83 c5       	rjmp	.+2822   	; 0xb84 <__vector_31>
+      7c:	82 c5       	rjmp	.+2820   	; 0xb82 <__vector_31>
       7e:	00 00       	nop
-      80:	31 c0       	rjmp	.+98     	; 0xe4 <__bad_interrupt>
+      80:	30 c0       	rjmp	.+96     	; 0xe2 <__bad_interrupt>
       82:	00 00       	nop
-      84:	2f c0       	rjmp	.+94     	; 0xe4 <__bad_interrupt>
+      84:	2e c0       	rjmp	.+92     	; 0xe2 <__bad_interrupt>
       86:	00 00       	nop
-      88:	2d c0       	rjmp	.+90     	; 0xe4 <__bad_interrupt>
+      88:	2c c0       	rjmp	.+88     	; 0xe2 <__bad_interrupt>
       8a:	00 00       	nop
-      8c:	02 02       	muls	r16, r18
-      8e:	06 02       	muls	r16, r22
-      90:	0a 02       	muls	r16, r26
-      92:	0e 02       	muls	r16, r30
-      94:	12 02       	muls	r17, r18
-      96:	16 02       	muls	r17, r22
-      98:	1c 02       	muls	r17, r28
-      9a:	2b 02       	muls	r18, r27
-      9c:	30 02       	muls	r19, r16
-      9e:	35 02       	muls	r19, r21
-      a0:	3a 02       	muls	r19, r26
-      a2:	3f 02       	muls	r19, r31
-      a4:	44 02       	muls	r20, r20
-      a6:	4b 02       	muls	r20, r27
+      8c:	01 02       	muls	r16, r17
+      8e:	05 02       	muls	r16, r21
+      90:	09 02       	muls	r16, r25
+      92:	0d 02       	muls	r16, r29
+      94:	11 02       	muls	r17, r17
+      96:	15 02       	muls	r17, r21
+      98:	1b 02       	muls	r17, r27
+      9a:	2a 02       	muls	r18, r26
+      9c:	2f 02       	muls	r18, r31
+      9e:	34 02       	muls	r19, r20
+      a0:	39 02       	muls	r19, r25
+      a2:	3e 02       	muls	r19, r30
+      a4:	43 02       	muls	r20, r19
+      a6:	4a 02       	muls	r20, r26
 
 000000a8 <__ctors_end>:
       a8:	11 24       	eor	r1, r1
@@ -132,7 +132,7 @@ Disassembly of section .text:
       b4:	11 e0       	ldi	r17, 0x01	; 1
       b6:	a0 e0       	ldi	r26, 0x00	; 0
       b8:	b1 e0       	ldi	r27, 0x01	; 1
-      ba:	e8 ef       	ldi	r30, 0xF8	; 248
+      ba:	e4 ed       	ldi	r30, 0xD4	; 212
       bc:	f0 e1       	ldi	r31, 0x10	; 16
       be:	00 e0       	ldi	r16, 0x00	; 0
       c0:	0b bf       	out	0x3b, r16	; 59
@@ -153,2489 +153,2466 @@ Disassembly of section .text:
       d6:	1d 92       	st	X+, r1
 
 000000d8 <.do_clear_bss_start>:
-      d8:	aa 3e       	cpi	r26, 0xEA	; 234
+      d8:	a2 3f       	cpi	r26, 0xF2	; 242
       da:	b2 07       	cpc	r27, r18
       dc:	e1 f7       	brne	.-8      	; 0xd6 <.do_clear_bss_loop>
-      de:	48 d6       	rcall	.+3216   	; 0xd70 <main>
-      e0:	0c 94 7a 08 	jmp	0x10f4	; 0x10f4 <_exit>
+      de:	47 d6       	rcall	.+3214   	; 0xd6e <main>
+      e0:	f7 c7       	rjmp	.+4078   	; 0x10d0 <_exit>
 
-000000e4 <__bad_interrupt>:
-      e4:	8d cf       	rjmp	.-230    	; 0x0 <__vectors>
+000000e2 <__bad_interrupt>:
+      e2:	8e cf       	rjmp	.-228    	; 0x0 <__vectors>
 
-000000e6 <__vector_21>:
+000000e4 <__vector_21>:
 		ADMUX |= ((1<<REFS1)|(1<<REFS0));
 	return avr_ADC_OK;			//Configuracion exitosa
 }
 
 // Llamado de interrupcion del micro para fin de conversion.
 ISR(ADC_vect) {
-      e6:	1f 92       	push	r1
-      e8:	0f 92       	push	r0
-      ea:	0f b6       	in	r0, 0x3f	; 63
-      ec:	0f 92       	push	r0
-      ee:	11 24       	eor	r1, r1
-      f0:	0b b6       	in	r0, 0x3b	; 59
-      f2:	0f 92       	push	r0
-      f4:	2f 93       	push	r18
-      f6:	3f 93       	push	r19
-      f8:	4f 93       	push	r20
-      fa:	5f 93       	push	r21
-      fc:	6f 93       	push	r22
-      fe:	7f 93       	push	r23
-     100:	8f 93       	push	r24
-     102:	9f 93       	push	r25
-     104:	af 93       	push	r26
-     106:	bf 93       	push	r27
-     108:	ef 93       	push	r30
-     10a:	ff 93       	push	r31
+      e4:	1f 92       	push	r1
+      e6:	0f 92       	push	r0
+      e8:	0f b6       	in	r0, 0x3f	; 63
+      ea:	0f 92       	push	r0
+      ec:	11 24       	eor	r1, r1
+      ee:	0b b6       	in	r0, 0x3b	; 59
+      f0:	0f 92       	push	r0
+      f2:	2f 93       	push	r18
+      f4:	3f 93       	push	r19
+      f6:	4f 93       	push	r20
+      f8:	5f 93       	push	r21
+      fa:	6f 93       	push	r22
+      fc:	7f 93       	push	r23
+      fe:	8f 93       	push	r24
+     100:	9f 93       	push	r25
+     102:	af 93       	push	r26
+     104:	bf 93       	push	r27
+     106:	ef 93       	push	r30
+     108:	ff 93       	push	r31
 	(*avr_adc_handler)();//Dependiendo el modo de funcionamiento usara una rutina diferente en la interrupcion
-     10c:	e0 91 c8 01 	lds	r30, 0x01C8	; 0x8001c8 <avr_adc_handler>
-     110:	f0 91 c9 01 	lds	r31, 0x01C9	; 0x8001c9 <avr_adc_handler+0x1>
-     114:	09 95       	icall
+     10a:	e0 91 c8 01 	lds	r30, 0x01C8	; 0x8001c8 <avr_adc_handler>
+     10e:	f0 91 c9 01 	lds	r31, 0x01C9	; 0x8001c9 <avr_adc_handler+0x1>
+     112:	09 95       	icall
 }
-     116:	ff 91       	pop	r31
-     118:	ef 91       	pop	r30
-     11a:	bf 91       	pop	r27
-     11c:	af 91       	pop	r26
-     11e:	9f 91       	pop	r25
-     120:	8f 91       	pop	r24
-     122:	7f 91       	pop	r23
-     124:	6f 91       	pop	r22
-     126:	5f 91       	pop	r21
-     128:	4f 91       	pop	r20
-     12a:	3f 91       	pop	r19
-     12c:	2f 91       	pop	r18
-     12e:	0f 90       	pop	r0
-     130:	0b be       	out	0x3b, r0	; 59
-     132:	0f 90       	pop	r0
-     134:	0f be       	out	0x3f, r0	; 63
-     136:	0f 90       	pop	r0
-     138:	1f 90       	pop	r1
-     13a:	18 95       	reti
+     114:	ff 91       	pop	r31
+     116:	ef 91       	pop	r30
+     118:	bf 91       	pop	r27
+     11a:	af 91       	pop	r26
+     11c:	9f 91       	pop	r25
+     11e:	8f 91       	pop	r24
+     120:	7f 91       	pop	r23
+     122:	6f 91       	pop	r22
+     124:	5f 91       	pop	r21
+     126:	4f 91       	pop	r20
+     128:	3f 91       	pop	r19
+     12a:	2f 91       	pop	r18
+     12c:	0f 90       	pop	r0
+     12e:	0b be       	out	0x3b, r0	; 59
+     130:	0f 90       	pop	r0
+     132:	0f be       	out	0x3f, r0	; 63
+     134:	0f 90       	pop	r0
+     136:	1f 90       	pop	r1
+     138:	18 95       	reti
 
-0000013c <__vector_1>:
+0000013a <__vector_1>:
 	EIFR |= 1 << ExternalIrq_init.interrupcion;
 }
 
 
 ISR(INT0_vect)
 {
-     13c:	1f 92       	push	r1
-     13e:	0f 92       	push	r0
-     140:	0f b6       	in	r0, 0x3f	; 63
-     142:	0f 92       	push	r0
-     144:	11 24       	eor	r1, r1
-     146:	0b b6       	in	r0, 0x3b	; 59
-     148:	0f 92       	push	r0
-     14a:	2f 93       	push	r18
-     14c:	3f 93       	push	r19
-     14e:	4f 93       	push	r20
-     150:	5f 93       	push	r21
-     152:	6f 93       	push	r22
-     154:	7f 93       	push	r23
-     156:	8f 93       	push	r24
-     158:	9f 93       	push	r25
-     15a:	af 93       	push	r26
-     15c:	bf 93       	push	r27
-     15e:	ef 93       	push	r30
-     160:	ff 93       	push	r31
+     13a:	1f 92       	push	r1
+     13c:	0f 92       	push	r0
+     13e:	0f b6       	in	r0, 0x3f	; 63
+     140:	0f 92       	push	r0
+     142:	11 24       	eor	r1, r1
+     144:	0b b6       	in	r0, 0x3b	; 59
+     146:	0f 92       	push	r0
+     148:	2f 93       	push	r18
+     14a:	3f 93       	push	r19
+     14c:	4f 93       	push	r20
+     14e:	5f 93       	push	r21
+     150:	6f 93       	push	r22
+     152:	7f 93       	push	r23
+     154:	8f 93       	push	r24
+     156:	9f 93       	push	r25
+     158:	af 93       	push	r26
+     15a:	bf 93       	push	r27
+     15c:	ef 93       	push	r30
+     15e:	ff 93       	push	r31
 	(*interrupcion_external0)();
-     162:	e0 91 d6 01 	lds	r30, 0x01D6	; 0x8001d6 <interrupcion_external0>
-     166:	f0 91 d7 01 	lds	r31, 0x01D7	; 0x8001d7 <interrupcion_external0+0x1>
-     16a:	09 95       	icall
+     160:	e0 91 d6 01 	lds	r30, 0x01D6	; 0x8001d6 <interrupcion_external0>
+     164:	f0 91 d7 01 	lds	r31, 0x01D7	; 0x8001d7 <interrupcion_external0+0x1>
+     168:	09 95       	icall
 }
-     16c:	ff 91       	pop	r31
-     16e:	ef 91       	pop	r30
-     170:	bf 91       	pop	r27
-     172:	af 91       	pop	r26
-     174:	9f 91       	pop	r25
-     176:	8f 91       	pop	r24
-     178:	7f 91       	pop	r23
-     17a:	6f 91       	pop	r22
-     17c:	5f 91       	pop	r21
-     17e:	4f 91       	pop	r20
-     180:	3f 91       	pop	r19
-     182:	2f 91       	pop	r18
-     184:	0f 90       	pop	r0
-     186:	0b be       	out	0x3b, r0	; 59
-     188:	0f 90       	pop	r0
-     18a:	0f be       	out	0x3f, r0	; 63
-     18c:	0f 90       	pop	r0
-     18e:	1f 90       	pop	r1
-     190:	18 95       	reti
+     16a:	ff 91       	pop	r31
+     16c:	ef 91       	pop	r30
+     16e:	bf 91       	pop	r27
+     170:	af 91       	pop	r26
+     172:	9f 91       	pop	r25
+     174:	8f 91       	pop	r24
+     176:	7f 91       	pop	r23
+     178:	6f 91       	pop	r22
+     17a:	5f 91       	pop	r21
+     17c:	4f 91       	pop	r20
+     17e:	3f 91       	pop	r19
+     180:	2f 91       	pop	r18
+     182:	0f 90       	pop	r0
+     184:	0b be       	out	0x3b, r0	; 59
+     186:	0f 90       	pop	r0
+     188:	0f be       	out	0x3f, r0	; 63
+     18a:	0f 90       	pop	r0
+     18c:	1f 90       	pop	r1
+     18e:	18 95       	reti
 
-00000192 <__vector_2>:
+00000190 <__vector_2>:
 
 ISR(INT1_vect)
 {
-     192:	1f 92       	push	r1
-     194:	0f 92       	push	r0
-     196:	0f b6       	in	r0, 0x3f	; 63
-     198:	0f 92       	push	r0
-     19a:	11 24       	eor	r1, r1
-     19c:	0b b6       	in	r0, 0x3b	; 59
-     19e:	0f 92       	push	r0
-     1a0:	2f 93       	push	r18
-     1a2:	3f 93       	push	r19
-     1a4:	4f 93       	push	r20
-     1a6:	5f 93       	push	r21
-     1a8:	6f 93       	push	r22
-     1aa:	7f 93       	push	r23
-     1ac:	8f 93       	push	r24
-     1ae:	9f 93       	push	r25
-     1b0:	af 93       	push	r26
-     1b2:	bf 93       	push	r27
-     1b4:	ef 93       	push	r30
-     1b6:	ff 93       	push	r31
+     190:	1f 92       	push	r1
+     192:	0f 92       	push	r0
+     194:	0f b6       	in	r0, 0x3f	; 63
+     196:	0f 92       	push	r0
+     198:	11 24       	eor	r1, r1
+     19a:	0b b6       	in	r0, 0x3b	; 59
+     19c:	0f 92       	push	r0
+     19e:	2f 93       	push	r18
+     1a0:	3f 93       	push	r19
+     1a2:	4f 93       	push	r20
+     1a4:	5f 93       	push	r21
+     1a6:	6f 93       	push	r22
+     1a8:	7f 93       	push	r23
+     1aa:	8f 93       	push	r24
+     1ac:	9f 93       	push	r25
+     1ae:	af 93       	push	r26
+     1b0:	bf 93       	push	r27
+     1b2:	ef 93       	push	r30
+     1b4:	ff 93       	push	r31
 	(*interrupcion_external1)();
-     1b8:	e0 91 e2 01 	lds	r30, 0x01E2	; 0x8001e2 <interrupcion_external1>
-     1bc:	f0 91 e3 01 	lds	r31, 0x01E3	; 0x8001e3 <interrupcion_external1+0x1>
-     1c0:	09 95       	icall
+     1b6:	e0 91 e2 01 	lds	r30, 0x01E2	; 0x8001e2 <interrupcion_external1>
+     1ba:	f0 91 e3 01 	lds	r31, 0x01E3	; 0x8001e3 <interrupcion_external1+0x1>
+     1be:	09 95       	icall
 }
-     1c2:	ff 91       	pop	r31
-     1c4:	ef 91       	pop	r30
-     1c6:	bf 91       	pop	r27
-     1c8:	af 91       	pop	r26
-     1ca:	9f 91       	pop	r25
-     1cc:	8f 91       	pop	r24
-     1ce:	7f 91       	pop	r23
-     1d0:	6f 91       	pop	r22
-     1d2:	5f 91       	pop	r21
-     1d4:	4f 91       	pop	r20
-     1d6:	3f 91       	pop	r19
-     1d8:	2f 91       	pop	r18
-     1da:	0f 90       	pop	r0
-     1dc:	0b be       	out	0x3b, r0	; 59
-     1de:	0f 90       	pop	r0
-     1e0:	0f be       	out	0x3f, r0	; 63
-     1e2:	0f 90       	pop	r0
-     1e4:	1f 90       	pop	r1
-     1e6:	18 95       	reti
+     1c0:	ff 91       	pop	r31
+     1c2:	ef 91       	pop	r30
+     1c4:	bf 91       	pop	r27
+     1c6:	af 91       	pop	r26
+     1c8:	9f 91       	pop	r25
+     1ca:	8f 91       	pop	r24
+     1cc:	7f 91       	pop	r23
+     1ce:	6f 91       	pop	r22
+     1d0:	5f 91       	pop	r21
+     1d2:	4f 91       	pop	r20
+     1d4:	3f 91       	pop	r19
+     1d6:	2f 91       	pop	r18
+     1d8:	0f 90       	pop	r0
+     1da:	0b be       	out	0x3b, r0	; 59
+     1dc:	0f 90       	pop	r0
+     1de:	0f be       	out	0x3f, r0	; 63
+     1e0:	0f 90       	pop	r0
+     1e2:	1f 90       	pop	r1
+     1e4:	18 95       	reti
 
-000001e8 <__vector_3>:
+000001e6 <__vector_3>:
 
 ISR(INT2_vect)
 {
-     1e8:	1f 92       	push	r1
-     1ea:	0f 92       	push	r0
-     1ec:	0f b6       	in	r0, 0x3f	; 63
-     1ee:	0f 92       	push	r0
-     1f0:	11 24       	eor	r1, r1
-     1f2:	0b b6       	in	r0, 0x3b	; 59
-     1f4:	0f 92       	push	r0
-     1f6:	2f 93       	push	r18
-     1f8:	3f 93       	push	r19
-     1fa:	4f 93       	push	r20
-     1fc:	5f 93       	push	r21
-     1fe:	6f 93       	push	r22
-     200:	7f 93       	push	r23
-     202:	8f 93       	push	r24
-     204:	9f 93       	push	r25
-     206:	af 93       	push	r26
-     208:	bf 93       	push	r27
-     20a:	ef 93       	push	r30
-     20c:	ff 93       	push	r31
+     1e6:	1f 92       	push	r1
+     1e8:	0f 92       	push	r0
+     1ea:	0f b6       	in	r0, 0x3f	; 63
+     1ec:	0f 92       	push	r0
+     1ee:	11 24       	eor	r1, r1
+     1f0:	0b b6       	in	r0, 0x3b	; 59
+     1f2:	0f 92       	push	r0
+     1f4:	2f 93       	push	r18
+     1f6:	3f 93       	push	r19
+     1f8:	4f 93       	push	r20
+     1fa:	5f 93       	push	r21
+     1fc:	6f 93       	push	r22
+     1fe:	7f 93       	push	r23
+     200:	8f 93       	push	r24
+     202:	9f 93       	push	r25
+     204:	af 93       	push	r26
+     206:	bf 93       	push	r27
+     208:	ef 93       	push	r30
+     20a:	ff 93       	push	r31
 	(*interrupcion_external2)();
-     20e:	e0 91 d8 01 	lds	r30, 0x01D8	; 0x8001d8 <interrupcion_external2>
-     212:	f0 91 d9 01 	lds	r31, 0x01D9	; 0x8001d9 <interrupcion_external2+0x1>
-     216:	09 95       	icall
+     20c:	e0 91 d8 01 	lds	r30, 0x01D8	; 0x8001d8 <interrupcion_external2>
+     210:	f0 91 d9 01 	lds	r31, 0x01D9	; 0x8001d9 <interrupcion_external2+0x1>
+     214:	09 95       	icall
 }
-     218:	ff 91       	pop	r31
-     21a:	ef 91       	pop	r30
-     21c:	bf 91       	pop	r27
-     21e:	af 91       	pop	r26
-     220:	9f 91       	pop	r25
-     222:	8f 91       	pop	r24
-     224:	7f 91       	pop	r23
-     226:	6f 91       	pop	r22
-     228:	5f 91       	pop	r21
-     22a:	4f 91       	pop	r20
-     22c:	3f 91       	pop	r19
-     22e:	2f 91       	pop	r18
-     230:	0f 90       	pop	r0
-     232:	0b be       	out	0x3b, r0	; 59
-     234:	0f 90       	pop	r0
-     236:	0f be       	out	0x3f, r0	; 63
-     238:	0f 90       	pop	r0
-     23a:	1f 90       	pop	r1
-     23c:	18 95       	reti
+     216:	ff 91       	pop	r31
+     218:	ef 91       	pop	r30
+     21a:	bf 91       	pop	r27
+     21c:	af 91       	pop	r26
+     21e:	9f 91       	pop	r25
+     220:	8f 91       	pop	r24
+     222:	7f 91       	pop	r23
+     224:	6f 91       	pop	r22
+     226:	5f 91       	pop	r21
+     228:	4f 91       	pop	r20
+     22a:	3f 91       	pop	r19
+     22c:	2f 91       	pop	r18
+     22e:	0f 90       	pop	r0
+     230:	0b be       	out	0x3b, r0	; 59
+     232:	0f 90       	pop	r0
+     234:	0f be       	out	0x3f, r0	; 63
+     236:	0f 90       	pop	r0
+     238:	1f 90       	pop	r1
+     23a:	18 95       	reti
 
-0000023e <__vector_4>:
+0000023c <__vector_4>:
 ISR(INT3_vect)
 {
-     23e:	1f 92       	push	r1
-     240:	0f 92       	push	r0
-     242:	0f b6       	in	r0, 0x3f	; 63
-     244:	0f 92       	push	r0
-     246:	11 24       	eor	r1, r1
-     248:	0b b6       	in	r0, 0x3b	; 59
-     24a:	0f 92       	push	r0
-     24c:	2f 93       	push	r18
-     24e:	3f 93       	push	r19
-     250:	4f 93       	push	r20
-     252:	5f 93       	push	r21
-     254:	6f 93       	push	r22
-     256:	7f 93       	push	r23
-     258:	8f 93       	push	r24
-     25a:	9f 93       	push	r25
-     25c:	af 93       	push	r26
-     25e:	bf 93       	push	r27
-     260:	ef 93       	push	r30
-     262:	ff 93       	push	r31
+     23c:	1f 92       	push	r1
+     23e:	0f 92       	push	r0
+     240:	0f b6       	in	r0, 0x3f	; 63
+     242:	0f 92       	push	r0
+     244:	11 24       	eor	r1, r1
+     246:	0b b6       	in	r0, 0x3b	; 59
+     248:	0f 92       	push	r0
+     24a:	2f 93       	push	r18
+     24c:	3f 93       	push	r19
+     24e:	4f 93       	push	r20
+     250:	5f 93       	push	r21
+     252:	6f 93       	push	r22
+     254:	7f 93       	push	r23
+     256:	8f 93       	push	r24
+     258:	9f 93       	push	r25
+     25a:	af 93       	push	r26
+     25c:	bf 93       	push	r27
+     25e:	ef 93       	push	r30
+     260:	ff 93       	push	r31
 	(*interrupcion_external3)();
-     264:	e0 91 cc 01 	lds	r30, 0x01CC	; 0x8001cc <interrupcion_external3>
-     268:	f0 91 cd 01 	lds	r31, 0x01CD	; 0x8001cd <interrupcion_external3+0x1>
-     26c:	09 95       	icall
+     262:	e0 91 cc 01 	lds	r30, 0x01CC	; 0x8001cc <interrupcion_external3>
+     266:	f0 91 cd 01 	lds	r31, 0x01CD	; 0x8001cd <interrupcion_external3+0x1>
+     26a:	09 95       	icall
 }
-     26e:	ff 91       	pop	r31
-     270:	ef 91       	pop	r30
-     272:	bf 91       	pop	r27
-     274:	af 91       	pop	r26
-     276:	9f 91       	pop	r25
-     278:	8f 91       	pop	r24
-     27a:	7f 91       	pop	r23
-     27c:	6f 91       	pop	r22
-     27e:	5f 91       	pop	r21
-     280:	4f 91       	pop	r20
-     282:	3f 91       	pop	r19
-     284:	2f 91       	pop	r18
-     286:	0f 90       	pop	r0
-     288:	0b be       	out	0x3b, r0	; 59
-     28a:	0f 90       	pop	r0
-     28c:	0f be       	out	0x3f, r0	; 63
-     28e:	0f 90       	pop	r0
-     290:	1f 90       	pop	r1
-     292:	18 95       	reti
+     26c:	ff 91       	pop	r31
+     26e:	ef 91       	pop	r30
+     270:	bf 91       	pop	r27
+     272:	af 91       	pop	r26
+     274:	9f 91       	pop	r25
+     276:	8f 91       	pop	r24
+     278:	7f 91       	pop	r23
+     27a:	6f 91       	pop	r22
+     27c:	5f 91       	pop	r21
+     27e:	4f 91       	pop	r20
+     280:	3f 91       	pop	r19
+     282:	2f 91       	pop	r18
+     284:	0f 90       	pop	r0
+     286:	0b be       	out	0x3b, r0	; 59
+     288:	0f 90       	pop	r0
+     28a:	0f be       	out	0x3f, r0	; 63
+     28c:	0f 90       	pop	r0
+     28e:	1f 90       	pop	r1
+     290:	18 95       	reti
 
-00000294 <__vector_5>:
+00000292 <__vector_5>:
 ISR(INT4_vect)
 {
-     294:	1f 92       	push	r1
-     296:	0f 92       	push	r0
-     298:	0f b6       	in	r0, 0x3f	; 63
-     29a:	0f 92       	push	r0
-     29c:	11 24       	eor	r1, r1
-     29e:	0b b6       	in	r0, 0x3b	; 59
-     2a0:	0f 92       	push	r0
-     2a2:	2f 93       	push	r18
-     2a4:	3f 93       	push	r19
-     2a6:	4f 93       	push	r20
-     2a8:	5f 93       	push	r21
-     2aa:	6f 93       	push	r22
-     2ac:	7f 93       	push	r23
-     2ae:	8f 93       	push	r24
-     2b0:	9f 93       	push	r25
-     2b2:	af 93       	push	r26
-     2b4:	bf 93       	push	r27
-     2b6:	ef 93       	push	r30
-     2b8:	ff 93       	push	r31
+     292:	1f 92       	push	r1
+     294:	0f 92       	push	r0
+     296:	0f b6       	in	r0, 0x3f	; 63
+     298:	0f 92       	push	r0
+     29a:	11 24       	eor	r1, r1
+     29c:	0b b6       	in	r0, 0x3b	; 59
+     29e:	0f 92       	push	r0
+     2a0:	2f 93       	push	r18
+     2a2:	3f 93       	push	r19
+     2a4:	4f 93       	push	r20
+     2a6:	5f 93       	push	r21
+     2a8:	6f 93       	push	r22
+     2aa:	7f 93       	push	r23
+     2ac:	8f 93       	push	r24
+     2ae:	9f 93       	push	r25
+     2b0:	af 93       	push	r26
+     2b2:	bf 93       	push	r27
+     2b4:	ef 93       	push	r30
+     2b6:	ff 93       	push	r31
 	(*interrupcion_external4)();
-     2ba:	e0 91 e0 01 	lds	r30, 0x01E0	; 0x8001e0 <interrupcion_external4>
-     2be:	f0 91 e1 01 	lds	r31, 0x01E1	; 0x8001e1 <interrupcion_external4+0x1>
-     2c2:	09 95       	icall
+     2b8:	e0 91 e0 01 	lds	r30, 0x01E0	; 0x8001e0 <interrupcion_external4>
+     2bc:	f0 91 e1 01 	lds	r31, 0x01E1	; 0x8001e1 <interrupcion_external4+0x1>
+     2c0:	09 95       	icall
 }
-     2c4:	ff 91       	pop	r31
-     2c6:	ef 91       	pop	r30
-     2c8:	bf 91       	pop	r27
-     2ca:	af 91       	pop	r26
-     2cc:	9f 91       	pop	r25
-     2ce:	8f 91       	pop	r24
-     2d0:	7f 91       	pop	r23
-     2d2:	6f 91       	pop	r22
-     2d4:	5f 91       	pop	r21
-     2d6:	4f 91       	pop	r20
-     2d8:	3f 91       	pop	r19
-     2da:	2f 91       	pop	r18
-     2dc:	0f 90       	pop	r0
-     2de:	0b be       	out	0x3b, r0	; 59
-     2e0:	0f 90       	pop	r0
-     2e2:	0f be       	out	0x3f, r0	; 63
-     2e4:	0f 90       	pop	r0
-     2e6:	1f 90       	pop	r1
-     2e8:	18 95       	reti
+     2c2:	ff 91       	pop	r31
+     2c4:	ef 91       	pop	r30
+     2c6:	bf 91       	pop	r27
+     2c8:	af 91       	pop	r26
+     2ca:	9f 91       	pop	r25
+     2cc:	8f 91       	pop	r24
+     2ce:	7f 91       	pop	r23
+     2d0:	6f 91       	pop	r22
+     2d2:	5f 91       	pop	r21
+     2d4:	4f 91       	pop	r20
+     2d6:	3f 91       	pop	r19
+     2d8:	2f 91       	pop	r18
+     2da:	0f 90       	pop	r0
+     2dc:	0b be       	out	0x3b, r0	; 59
+     2de:	0f 90       	pop	r0
+     2e0:	0f be       	out	0x3f, r0	; 63
+     2e2:	0f 90       	pop	r0
+     2e4:	1f 90       	pop	r1
+     2e6:	18 95       	reti
 
-000002ea <__vector_6>:
+000002e8 <__vector_6>:
 ISR(INT5_vect)
 {
-     2ea:	1f 92       	push	r1
-     2ec:	0f 92       	push	r0
-     2ee:	0f b6       	in	r0, 0x3f	; 63
-     2f0:	0f 92       	push	r0
-     2f2:	11 24       	eor	r1, r1
-     2f4:	0b b6       	in	r0, 0x3b	; 59
-     2f6:	0f 92       	push	r0
-     2f8:	2f 93       	push	r18
-     2fa:	3f 93       	push	r19
-     2fc:	4f 93       	push	r20
-     2fe:	5f 93       	push	r21
-     300:	6f 93       	push	r22
-     302:	7f 93       	push	r23
-     304:	8f 93       	push	r24
-     306:	9f 93       	push	r25
-     308:	af 93       	push	r26
-     30a:	bf 93       	push	r27
-     30c:	ef 93       	push	r30
-     30e:	ff 93       	push	r31
+     2e8:	1f 92       	push	r1
+     2ea:	0f 92       	push	r0
+     2ec:	0f b6       	in	r0, 0x3f	; 63
+     2ee:	0f 92       	push	r0
+     2f0:	11 24       	eor	r1, r1
+     2f2:	0b b6       	in	r0, 0x3b	; 59
+     2f4:	0f 92       	push	r0
+     2f6:	2f 93       	push	r18
+     2f8:	3f 93       	push	r19
+     2fa:	4f 93       	push	r20
+     2fc:	5f 93       	push	r21
+     2fe:	6f 93       	push	r22
+     300:	7f 93       	push	r23
+     302:	8f 93       	push	r24
+     304:	9f 93       	push	r25
+     306:	af 93       	push	r26
+     308:	bf 93       	push	r27
+     30a:	ef 93       	push	r30
+     30c:	ff 93       	push	r31
 	(*interrupcion_external5)();
-     310:	e0 91 d0 01 	lds	r30, 0x01D0	; 0x8001d0 <interrupcion_external5>
-     314:	f0 91 d1 01 	lds	r31, 0x01D1	; 0x8001d1 <interrupcion_external5+0x1>
-     318:	09 95       	icall
+     30e:	e0 91 d0 01 	lds	r30, 0x01D0	; 0x8001d0 <interrupcion_external5>
+     312:	f0 91 d1 01 	lds	r31, 0x01D1	; 0x8001d1 <interrupcion_external5+0x1>
+     316:	09 95       	icall
 }
-     31a:	ff 91       	pop	r31
-     31c:	ef 91       	pop	r30
-     31e:	bf 91       	pop	r27
-     320:	af 91       	pop	r26
-     322:	9f 91       	pop	r25
-     324:	8f 91       	pop	r24
-     326:	7f 91       	pop	r23
-     328:	6f 91       	pop	r22
-     32a:	5f 91       	pop	r21
-     32c:	4f 91       	pop	r20
-     32e:	3f 91       	pop	r19
-     330:	2f 91       	pop	r18
-     332:	0f 90       	pop	r0
-     334:	0b be       	out	0x3b, r0	; 59
-     336:	0f 90       	pop	r0
-     338:	0f be       	out	0x3f, r0	; 63
-     33a:	0f 90       	pop	r0
-     33c:	1f 90       	pop	r1
-     33e:	18 95       	reti
+     318:	ff 91       	pop	r31
+     31a:	ef 91       	pop	r30
+     31c:	bf 91       	pop	r27
+     31e:	af 91       	pop	r26
+     320:	9f 91       	pop	r25
+     322:	8f 91       	pop	r24
+     324:	7f 91       	pop	r23
+     326:	6f 91       	pop	r22
+     328:	5f 91       	pop	r21
+     32a:	4f 91       	pop	r20
+     32c:	3f 91       	pop	r19
+     32e:	2f 91       	pop	r18
+     330:	0f 90       	pop	r0
+     332:	0b be       	out	0x3b, r0	; 59
+     334:	0f 90       	pop	r0
+     336:	0f be       	out	0x3f, r0	; 63
+     338:	0f 90       	pop	r0
+     33a:	1f 90       	pop	r1
+     33c:	18 95       	reti
 
-00000340 <__vector_7>:
+0000033e <__vector_7>:
 ISR(INT6_vect)
 {
-     340:	1f 92       	push	r1
-     342:	0f 92       	push	r0
-     344:	0f b6       	in	r0, 0x3f	; 63
-     346:	0f 92       	push	r0
-     348:	11 24       	eor	r1, r1
-     34a:	0b b6       	in	r0, 0x3b	; 59
-     34c:	0f 92       	push	r0
-     34e:	2f 93       	push	r18
-     350:	3f 93       	push	r19
-     352:	4f 93       	push	r20
-     354:	5f 93       	push	r21
-     356:	6f 93       	push	r22
-     358:	7f 93       	push	r23
-     35a:	8f 93       	push	r24
-     35c:	9f 93       	push	r25
-     35e:	af 93       	push	r26
-     360:	bf 93       	push	r27
-     362:	ef 93       	push	r30
-     364:	ff 93       	push	r31
+     33e:	1f 92       	push	r1
+     340:	0f 92       	push	r0
+     342:	0f b6       	in	r0, 0x3f	; 63
+     344:	0f 92       	push	r0
+     346:	11 24       	eor	r1, r1
+     348:	0b b6       	in	r0, 0x3b	; 59
+     34a:	0f 92       	push	r0
+     34c:	2f 93       	push	r18
+     34e:	3f 93       	push	r19
+     350:	4f 93       	push	r20
+     352:	5f 93       	push	r21
+     354:	6f 93       	push	r22
+     356:	7f 93       	push	r23
+     358:	8f 93       	push	r24
+     35a:	9f 93       	push	r25
+     35c:	af 93       	push	r26
+     35e:	bf 93       	push	r27
+     360:	ef 93       	push	r30
+     362:	ff 93       	push	r31
 	(*interrupcion_external6)();
-     366:	e0 91 d2 01 	lds	r30, 0x01D2	; 0x8001d2 <interrupcion_external6>
-     36a:	f0 91 d3 01 	lds	r31, 0x01D3	; 0x8001d3 <interrupcion_external6+0x1>
-     36e:	09 95       	icall
+     364:	e0 91 d2 01 	lds	r30, 0x01D2	; 0x8001d2 <interrupcion_external6>
+     368:	f0 91 d3 01 	lds	r31, 0x01D3	; 0x8001d3 <interrupcion_external6+0x1>
+     36c:	09 95       	icall
 }
-     370:	ff 91       	pop	r31
-     372:	ef 91       	pop	r30
-     374:	bf 91       	pop	r27
-     376:	af 91       	pop	r26
-     378:	9f 91       	pop	r25
-     37a:	8f 91       	pop	r24
-     37c:	7f 91       	pop	r23
-     37e:	6f 91       	pop	r22
-     380:	5f 91       	pop	r21
-     382:	4f 91       	pop	r20
-     384:	3f 91       	pop	r19
-     386:	2f 91       	pop	r18
-     388:	0f 90       	pop	r0
-     38a:	0b be       	out	0x3b, r0	; 59
-     38c:	0f 90       	pop	r0
-     38e:	0f be       	out	0x3f, r0	; 63
-     390:	0f 90       	pop	r0
-     392:	1f 90       	pop	r1
-     394:	18 95       	reti
+     36e:	ff 91       	pop	r31
+     370:	ef 91       	pop	r30
+     372:	bf 91       	pop	r27
+     374:	af 91       	pop	r26
+     376:	9f 91       	pop	r25
+     378:	8f 91       	pop	r24
+     37a:	7f 91       	pop	r23
+     37c:	6f 91       	pop	r22
+     37e:	5f 91       	pop	r21
+     380:	4f 91       	pop	r20
+     382:	3f 91       	pop	r19
+     384:	2f 91       	pop	r18
+     386:	0f 90       	pop	r0
+     388:	0b be       	out	0x3b, r0	; 59
+     38a:	0f 90       	pop	r0
+     38c:	0f be       	out	0x3f, r0	; 63
+     38e:	0f 90       	pop	r0
+     390:	1f 90       	pop	r1
+     392:	18 95       	reti
 
-00000396 <__vector_8>:
+00000394 <__vector_8>:
 ISR(INT7_vect)
 {
-     396:	1f 92       	push	r1
-     398:	0f 92       	push	r0
-     39a:	0f b6       	in	r0, 0x3f	; 63
-     39c:	0f 92       	push	r0
-     39e:	11 24       	eor	r1, r1
-     3a0:	0b b6       	in	r0, 0x3b	; 59
-     3a2:	0f 92       	push	r0
-     3a4:	2f 93       	push	r18
-     3a6:	3f 93       	push	r19
-     3a8:	4f 93       	push	r20
-     3aa:	5f 93       	push	r21
-     3ac:	6f 93       	push	r22
-     3ae:	7f 93       	push	r23
-     3b0:	8f 93       	push	r24
-     3b2:	9f 93       	push	r25
-     3b4:	af 93       	push	r26
-     3b6:	bf 93       	push	r27
-     3b8:	ef 93       	push	r30
-     3ba:	ff 93       	push	r31
+     394:	1f 92       	push	r1
+     396:	0f 92       	push	r0
+     398:	0f b6       	in	r0, 0x3f	; 63
+     39a:	0f 92       	push	r0
+     39c:	11 24       	eor	r1, r1
+     39e:	0b b6       	in	r0, 0x3b	; 59
+     3a0:	0f 92       	push	r0
+     3a2:	2f 93       	push	r18
+     3a4:	3f 93       	push	r19
+     3a6:	4f 93       	push	r20
+     3a8:	5f 93       	push	r21
+     3aa:	6f 93       	push	r22
+     3ac:	7f 93       	push	r23
+     3ae:	8f 93       	push	r24
+     3b0:	9f 93       	push	r25
+     3b2:	af 93       	push	r26
+     3b4:	bf 93       	push	r27
+     3b6:	ef 93       	push	r30
+     3b8:	ff 93       	push	r31
 	(*interrupcion_external7)();
-     3bc:	e0 91 dc 01 	lds	r30, 0x01DC	; 0x8001dc <interrupcion_external7>
-     3c0:	f0 91 dd 01 	lds	r31, 0x01DD	; 0x8001dd <interrupcion_external7+0x1>
-     3c4:	09 95       	icall
+     3ba:	e0 91 dc 01 	lds	r30, 0x01DC	; 0x8001dc <interrupcion_external7>
+     3be:	f0 91 dd 01 	lds	r31, 0x01DD	; 0x8001dd <interrupcion_external7+0x1>
+     3c2:	09 95       	icall
 }
-     3c6:	ff 91       	pop	r31
-     3c8:	ef 91       	pop	r30
-     3ca:	bf 91       	pop	r27
-     3cc:	af 91       	pop	r26
-     3ce:	9f 91       	pop	r25
-     3d0:	8f 91       	pop	r24
-     3d2:	7f 91       	pop	r23
-     3d4:	6f 91       	pop	r22
-     3d6:	5f 91       	pop	r21
-     3d8:	4f 91       	pop	r20
-     3da:	3f 91       	pop	r19
-     3dc:	2f 91       	pop	r18
-     3de:	0f 90       	pop	r0
-     3e0:	0b be       	out	0x3b, r0	; 59
-     3e2:	0f 90       	pop	r0
-     3e4:	0f be       	out	0x3f, r0	; 63
-     3e6:	0f 90       	pop	r0
-     3e8:	1f 90       	pop	r1
-     3ea:	18 95       	reti
+     3c4:	ff 91       	pop	r31
+     3c6:	ef 91       	pop	r30
+     3c8:	bf 91       	pop	r27
+     3ca:	af 91       	pop	r26
+     3cc:	9f 91       	pop	r25
+     3ce:	8f 91       	pop	r24
+     3d0:	7f 91       	pop	r23
+     3d2:	6f 91       	pop	r22
+     3d4:	5f 91       	pop	r21
+     3d6:	4f 91       	pop	r20
+     3d8:	3f 91       	pop	r19
+     3da:	2f 91       	pop	r18
+     3dc:	0f 90       	pop	r0
+     3de:	0b be       	out	0x3b, r0	; 59
+     3e0:	0f 90       	pop	r0
+     3e2:	0f be       	out	0x3f, r0	; 63
+     3e4:	0f 90       	pop	r0
+     3e6:	1f 90       	pop	r1
+     3e8:	18 95       	reti
 
-000003ec <init_gpio>:
+000003ea <init_gpio>:
 #include "avr_Gpio.h"
 #include "avr/io.h"
 
 
 void init_gpio(GpioInitStructure_AVR Gpio) {
 	if (Gpio.modo == avr_GPIO_mode_Output) {
-     3ec:	71 30       	cpi	r23, 0x01	; 1
-     3ee:	51 f5       	brne	.+84     	; 0x444 <__LOCK_REGION_LENGTH__+0x44>
+     3ea:	71 30       	cpi	r23, 0x01	; 1
+     3ec:	51 f5       	brne	.+84     	; 0x442 <__LOCK_REGION_LENGTH__+0x42>
 		switch (Gpio.port) {
-     3f0:	46 2f       	mov	r20, r22
-     3f2:	50 e0       	ldi	r21, 0x00	; 0
-     3f4:	47 30       	cpi	r20, 0x07	; 7
-     3f6:	51 05       	cpc	r21, r1
-     3f8:	08 f0       	brcs	.+2      	; 0x3fc <init_gpio+0x10>
-     3fa:	53 c0       	rjmp	.+166    	; 0x4a2 <__LOCK_REGION_LENGTH__+0xa2>
-     3fc:	fa 01       	movw	r30, r20
-     3fe:	ea 5b       	subi	r30, 0xBA	; 186
-     400:	ff 4f       	sbci	r31, 0xFF	; 255
-     402:	41 c6       	rjmp	.+3202   	; 0x1086 <__tablejump2__>
+     3ee:	46 2f       	mov	r20, r22
+     3f0:	50 e0       	ldi	r21, 0x00	; 0
+     3f2:	47 30       	cpi	r20, 0x07	; 7
+     3f4:	51 05       	cpc	r21, r1
+     3f6:	08 f0       	brcs	.+2      	; 0x3fa <init_gpio+0x10>
+     3f8:	53 c0       	rjmp	.+166    	; 0x4a0 <__LOCK_REGION_LENGTH__+0xa0>
+     3fa:	fa 01       	movw	r30, r20
+     3fc:	ea 5b       	subi	r30, 0xBA	; 186
+     3fe:	ff 4f       	sbci	r31, 0xFF	; 255
+     400:	30 c6       	rjmp	.+3168   	; 0x1062 <__tablejump2__>
 // Los siguientes micros tienen GPIO A
 #if defined_AVR_PORTA
 		case avr_GPIO_A:
 			DDRA |= Gpio.pines;
-     404:	9a b3       	in	r25, 0x1a	; 26
-     406:	89 2b       	or	r24, r25
-     408:	8a bb       	out	0x1a, r24	; 26
+     402:	9a b3       	in	r25, 0x1a	; 26
+     404:	89 2b       	or	r24, r25
+     406:	8a bb       	out	0x1a, r24	; 26
 			break;
-     40a:	08 95       	ret
+     408:	08 95       	ret
 #endif
 // Los Siguientes micros tienen puerto B
 #if defined_AVR_PORTB
 		case avr_GPIO_B:
 			DDRB |= Gpio.pines;
-     40c:	97 b3       	in	r25, 0x17	; 23
-     40e:	89 2b       	or	r24, r25
-     410:	87 bb       	out	0x17, r24	; 23
+     40a:	97 b3       	in	r25, 0x17	; 23
+     40c:	89 2b       	or	r24, r25
+     40e:	87 bb       	out	0x17, r24	; 23
 			break;
-     412:	08 95       	ret
+     410:	08 95       	ret
 #endif
 //Los siguientes micros tienen puerto C
 #if defined_AVR_PORTC
 		case avr_GPIO_C:
 			DDRC |= Gpio.pines;
-     414:	94 b3       	in	r25, 0x14	; 20
-     416:	89 2b       	or	r24, r25
-     418:	84 bb       	out	0x14, r24	; 20
+     412:	94 b3       	in	r25, 0x14	; 20
+     414:	89 2b       	or	r24, r25
+     416:	84 bb       	out	0x14, r24	; 20
 			break;
-     41a:	08 95       	ret
+     418:	08 95       	ret
 #endif
 // Los siguientes micros tienen Puerto D
 #if defined_AVR_PORTD
 		case avr_GPIO_D:
 			DDRD |= Gpio.pines;
-     41c:	91 b3       	in	r25, 0x11	; 17
-     41e:	89 2b       	or	r24, r25
-     420:	81 bb       	out	0x11, r24	; 17
+     41a:	91 b3       	in	r25, 0x11	; 17
+     41c:	89 2b       	or	r24, r25
+     41e:	81 bb       	out	0x11, r24	; 17
 			break;
-     422:	08 95       	ret
+     420:	08 95       	ret
 #endif
 #if defined_AVR_PORTE
 		case avr_GPIO_E:
 			DDRE |= Gpio.pines;
-     424:	92 b1       	in	r25, 0x02	; 2
-     426:	89 2b       	or	r24, r25
-     428:	82 b9       	out	0x02, r24	; 2
+     422:	92 b1       	in	r25, 0x02	; 2
+     424:	89 2b       	or	r24, r25
+     426:	82 b9       	out	0x02, r24	; 2
 			break;
-     42a:	08 95       	ret
+     428:	08 95       	ret
 #endif
 #if defined_AVR_PORTF
 		case avr_GPIO_F:
 			DDRF |= Gpio.pines;
-     42c:	e1 e6       	ldi	r30, 0x61	; 97
-     42e:	f0 e0       	ldi	r31, 0x00	; 0
-     430:	90 81       	ld	r25, Z
-     432:	89 2b       	or	r24, r25
-     434:	80 83       	st	Z, r24
+     42a:	e1 e6       	ldi	r30, 0x61	; 97
+     42c:	f0 e0       	ldi	r31, 0x00	; 0
+     42e:	90 81       	ld	r25, Z
+     430:	89 2b       	or	r24, r25
+     432:	80 83       	st	Z, r24
 			break;
-     436:	08 95       	ret
+     434:	08 95       	ret
 #endif
 #if defined_AVR_PORTG
 		case avr_GPIO_G:
 			DDRG |= Gpio.pines;
-     438:	e4 e6       	ldi	r30, 0x64	; 100
-     43a:	f0 e0       	ldi	r31, 0x00	; 0
-     43c:	90 81       	ld	r25, Z
-     43e:	89 2b       	or	r24, r25
-     440:	80 83       	st	Z, r24
+     436:	e4 e6       	ldi	r30, 0x64	; 100
+     438:	f0 e0       	ldi	r31, 0x00	; 0
+     43a:	90 81       	ld	r25, Z
+     43c:	89 2b       	or	r24, r25
+     43e:	80 83       	st	Z, r24
 			break;
-     442:	08 95       	ret
+     440:	08 95       	ret
 #endif
 		default: break;
 		}
 	} else {
 		switch (Gpio.port) {
-     444:	46 2f       	mov	r20, r22
-     446:	50 e0       	ldi	r21, 0x00	; 0
-     448:	47 30       	cpi	r20, 0x07	; 7
-     44a:	51 05       	cpc	r21, r1
-     44c:	50 f5       	brcc	.+84     	; 0x4a2 <__LOCK_REGION_LENGTH__+0xa2>
-     44e:	fa 01       	movw	r30, r20
-     450:	e3 5b       	subi	r30, 0xB3	; 179
-     452:	ff 4f       	sbci	r31, 0xFF	; 255
-     454:	18 c6       	rjmp	.+3120   	; 0x1086 <__tablejump2__>
+     442:	46 2f       	mov	r20, r22
+     444:	50 e0       	ldi	r21, 0x00	; 0
+     446:	47 30       	cpi	r20, 0x07	; 7
+     448:	51 05       	cpc	r21, r1
+     44a:	50 f5       	brcc	.+84     	; 0x4a0 <__LOCK_REGION_LENGTH__+0xa0>
+     44c:	fa 01       	movw	r30, r20
+     44e:	e3 5b       	subi	r30, 0xB3	; 179
+     450:	ff 4f       	sbci	r31, 0xFF	; 255
+     452:	07 c6       	rjmp	.+3086   	; 0x1062 <__tablejump2__>
 #if defined_AVR_PORTA
 		case avr_GPIO_A:
 			DDRA &= ~Gpio.pines;
-     456:	9a b3       	in	r25, 0x1a	; 26
-     458:	80 95       	com	r24
-     45a:	89 23       	and	r24, r25
-     45c:	8a bb       	out	0x1a, r24	; 26
+     454:	9a b3       	in	r25, 0x1a	; 26
+     456:	80 95       	com	r24
+     458:	89 23       	and	r24, r25
+     45a:	8a bb       	out	0x1a, r24	; 26
 			break;
-     45e:	08 95       	ret
+     45c:	08 95       	ret
 #endif
 #if defined_AVR_PORTB
 		case avr_GPIO_B:
 			DDRB &= ~Gpio.pines;
-     460:	97 b3       	in	r25, 0x17	; 23
-     462:	80 95       	com	r24
-     464:	89 23       	and	r24, r25
-     466:	87 bb       	out	0x17, r24	; 23
+     45e:	97 b3       	in	r25, 0x17	; 23
+     460:	80 95       	com	r24
+     462:	89 23       	and	r24, r25
+     464:	87 bb       	out	0x17, r24	; 23
 			break;
-     468:	08 95       	ret
+     466:	08 95       	ret
 #endif
 #if defined_AVR_PORTC
 		case avr_GPIO_C:
 			DDRC &= ~Gpio.pines;
-     46a:	94 b3       	in	r25, 0x14	; 20
-     46c:	80 95       	com	r24
-     46e:	89 23       	and	r24, r25
-     470:	84 bb       	out	0x14, r24	; 20
+     468:	94 b3       	in	r25, 0x14	; 20
+     46a:	80 95       	com	r24
+     46c:	89 23       	and	r24, r25
+     46e:	84 bb       	out	0x14, r24	; 20
 			break;
-     472:	08 95       	ret
+     470:	08 95       	ret
 #endif
 #if defined_AVR_PORTD
 		case avr_GPIO_D:
 			DDRD &= ~Gpio.pines;
-     474:	91 b3       	in	r25, 0x11	; 17
-     476:	80 95       	com	r24
-     478:	89 23       	and	r24, r25
-     47a:	81 bb       	out	0x11, r24	; 17
+     472:	91 b3       	in	r25, 0x11	; 17
+     474:	80 95       	com	r24
+     476:	89 23       	and	r24, r25
+     478:	81 bb       	out	0x11, r24	; 17
 			break;
-     47c:	08 95       	ret
+     47a:	08 95       	ret
 #endif
 #if defined_AVR_PORTE
 		case avr_GPIO_E:
 			DDRE &= ~Gpio.pines;
-     47e:	92 b1       	in	r25, 0x02	; 2
-     480:	80 95       	com	r24
-     482:	89 23       	and	r24, r25
-     484:	82 b9       	out	0x02, r24	; 2
+     47c:	92 b1       	in	r25, 0x02	; 2
+     47e:	80 95       	com	r24
+     480:	89 23       	and	r24, r25
+     482:	82 b9       	out	0x02, r24	; 2
 			break;
-     486:	08 95       	ret
+     484:	08 95       	ret
 #endif
 #if defined_AVR_PORTF
 		case avr_GPIO_F:
 			DDRF &= ~Gpio.pines;
-     488:	e1 e6       	ldi	r30, 0x61	; 97
-     48a:	f0 e0       	ldi	r31, 0x00	; 0
-     48c:	90 81       	ld	r25, Z
-     48e:	80 95       	com	r24
-     490:	89 23       	and	r24, r25
-     492:	80 83       	st	Z, r24
+     486:	e1 e6       	ldi	r30, 0x61	; 97
+     488:	f0 e0       	ldi	r31, 0x00	; 0
+     48a:	90 81       	ld	r25, Z
+     48c:	80 95       	com	r24
+     48e:	89 23       	and	r24, r25
+     490:	80 83       	st	Z, r24
 			break;
-     494:	08 95       	ret
+     492:	08 95       	ret
 #endif
 #if defined_AVR_PORTG
 		case avr_GPIO_G:
 			DDRG &= ~Gpio.pines;
-     496:	e4 e6       	ldi	r30, 0x64	; 100
-     498:	f0 e0       	ldi	r31, 0x00	; 0
-     49a:	90 81       	ld	r25, Z
-     49c:	80 95       	com	r24
-     49e:	89 23       	and	r24, r25
-     4a0:	80 83       	st	Z, r24
-     4a2:	08 95       	ret
+     494:	e4 e6       	ldi	r30, 0x64	; 100
+     496:	f0 e0       	ldi	r31, 0x00	; 0
+     498:	90 81       	ld	r25, Z
+     49a:	80 95       	com	r24
+     49c:	89 23       	and	r24, r25
+     49e:	80 83       	st	Z, r24
+     4a0:	08 95       	ret
 
-000004a4 <null_timer_interrupt>:
+000004a2 <null_timer_interrupt>:
 		default: break;
 		}
 
 
 
 }
-     4a4:	08 95       	ret
+     4a2:	08 95       	ret
 
-000004a6 <getprescaler>:
-     4a6:	8f 92       	push	r8
-     4a8:	9f 92       	push	r9
-     4aa:	af 92       	push	r10
-     4ac:	bf 92       	push	r11
-     4ae:	cf 92       	push	r12
-     4b0:	df 92       	push	r13
-     4b2:	ef 92       	push	r14
-     4b4:	ff 92       	push	r15
-     4b6:	1f 93       	push	r17
-     4b8:	cf 93       	push	r28
-     4ba:	df 93       	push	r29
-     4bc:	cd b7       	in	r28, 0x3d	; 61
-     4be:	de b7       	in	r29, 0x3e	; 62
-     4c0:	68 97       	sbiw	r28, 0x18	; 24
-     4c2:	0f b6       	in	r0, 0x3f	; 63
-     4c4:	f8 94       	cli
-     4c6:	de bf       	out	0x3e, r29	; 62
-     4c8:	0f be       	out	0x3f, r0	; 63
-     4ca:	cd bf       	out	0x3d, r28	; 61
-     4cc:	14 2f       	mov	r17, r20
-     4ce:	2a e0       	ldi	r18, 0x0A	; 10
-     4d0:	e0 e0       	ldi	r30, 0x00	; 0
-     4d2:	f1 e0       	ldi	r31, 0x01	; 1
-     4d4:	de 01       	movw	r26, r28
-     4d6:	11 96       	adiw	r26, 0x01	; 1
-     4d8:	01 90       	ld	r0, Z+
-     4da:	0d 92       	st	X+, r0
-     4dc:	2a 95       	dec	r18
-     4de:	e1 f7       	brne	.-8      	; 0x4d8 <getprescaler+0x32>
-     4e0:	2e e0       	ldi	r18, 0x0E	; 14
-     4e2:	ea e0       	ldi	r30, 0x0A	; 10
-     4e4:	f1 e0       	ldi	r31, 0x01	; 1
-     4e6:	de 01       	movw	r26, r28
-     4e8:	1b 96       	adiw	r26, 0x0b	; 11
-     4ea:	01 90       	ld	r0, Z+
-     4ec:	0d 92       	st	X+, r0
-     4ee:	2a 95       	dec	r18
-     4f0:	e1 f7       	brne	.-8      	; 0x4ea <getprescaler+0x44>
-     4f2:	9b 01       	movw	r18, r22
-     4f4:	ac 01       	movw	r20, r24
-     4f6:	60 e0       	ldi	r22, 0x00	; 0
-     4f8:	74 e2       	ldi	r23, 0x24	; 36
-     4fa:	84 ef       	ldi	r24, 0xF4	; 244
-     4fc:	90 e0       	ldi	r25, 0x00	; 0
-     4fe:	92 d5       	rcall	.+2852   	; 0x1024 <__mulsi3>
-     500:	28 ee       	ldi	r18, 0xE8	; 232
-     502:	33 e0       	ldi	r19, 0x03	; 3
-     504:	40 e0       	ldi	r20, 0x00	; 0
-     506:	50 e0       	ldi	r21, 0x00	; 0
-     508:	9c d5       	rcall	.+2872   	; 0x1042 <__udivmodsi4>
-     50a:	49 01       	movw	r8, r18
-     50c:	5a 01       	movw	r10, r20
-     50e:	de 01       	movw	r26, r28
-     510:	1b 96       	adiw	r26, 0x0b	; 11
-     512:	fe 01       	movw	r30, r28
-     514:	31 96       	adiw	r30, 0x01	; 1
-     516:	80 e0       	ldi	r24, 0x00	; 0
-     518:	18 30       	cpi	r17, 0x08	; 8
-     51a:	61 f4       	brne	.+24     	; 0x534 <getprescaler+0x8e>
-     51c:	d0 80       	ld	r13, Z
-     51e:	c1 2c       	mov	r12, r1
-     520:	a6 01       	movw	r20, r12
-     522:	60 e0       	ldi	r22, 0x00	; 0
-     524:	70 e0       	ldi	r23, 0x00	; 0
-     526:	48 15       	cp	r20, r8
-     528:	59 05       	cpc	r21, r9
-     52a:	6a 05       	cpc	r22, r10
-     52c:	7b 05       	cpc	r23, r11
-     52e:	00 f1       	brcs	.+64     	; 0x570 <getprescaler+0xca>
-     530:	8f 5f       	subi	r24, 0xFF	; 255
-     532:	24 c0       	rjmp	.+72     	; 0x57c <getprescaler+0xd6>
-     534:	10 31       	cpi	r17, 0x10	; 16
-     536:	71 f4       	brne	.+28     	; 0x554 <getprescaler+0xae>
-     538:	40 81       	ld	r20, Z
-     53a:	51 81       	ldd	r21, Z+1	; 0x01
-     53c:	60 e0       	ldi	r22, 0x00	; 0
-     53e:	70 e0       	ldi	r23, 0x00	; 0
-     540:	ba 01       	movw	r22, r20
-     542:	55 27       	eor	r21, r21
-     544:	44 27       	eor	r20, r20
-     546:	48 15       	cp	r20, r8
-     548:	59 05       	cpc	r21, r9
-     54a:	6a 05       	cpc	r22, r10
-     54c:	7b 05       	cpc	r23, r11
-     54e:	80 f0       	brcs	.+32     	; 0x570 <getprescaler+0xca>
-     550:	8f 5f       	subi	r24, 0xFF	; 255
-     552:	14 c0       	rjmp	.+40     	; 0x57c <getprescaler+0xd6>
-     554:	11 11       	cpse	r17, r1
-     556:	0c c0       	rjmp	.+24     	; 0x570 <getprescaler+0xca>
-     558:	fc 90       	ld	r15, X
-     55a:	e1 2c       	mov	r14, r1
-     55c:	a7 01       	movw	r20, r14
-     55e:	60 e0       	ldi	r22, 0x00	; 0
-     560:	70 e0       	ldi	r23, 0x00	; 0
-     562:	48 15       	cp	r20, r8
-     564:	59 05       	cpc	r21, r9
-     566:	6a 05       	cpc	r22, r10
-     568:	7b 05       	cpc	r23, r11
-     56a:	10 f0       	brcs	.+4      	; 0x570 <getprescaler+0xca>
-     56c:	8f 5f       	subi	r24, 0xFF	; 255
-     56e:	06 c0       	rjmp	.+12     	; 0x57c <getprescaler+0xd6>
-     570:	8f 5f       	subi	r24, 0xFF	; 255
-     572:	12 96       	adiw	r26, 0x02	; 2
-     574:	32 96       	adiw	r30, 0x02	; 2
-     576:	86 30       	cpi	r24, 0x06	; 6
-     578:	79 f6       	brne	.-98     	; 0x518 <getprescaler+0x72>
-     57a:	80 e0       	ldi	r24, 0x00	; 0
-     57c:	68 96       	adiw	r28, 0x18	; 24
-     57e:	0f b6       	in	r0, 0x3f	; 63
-     580:	f8 94       	cli
-     582:	de bf       	out	0x3e, r29	; 62
-     584:	0f be       	out	0x3f, r0	; 63
-     586:	cd bf       	out	0x3d, r28	; 61
-     588:	df 91       	pop	r29
-     58a:	cf 91       	pop	r28
-     58c:	1f 91       	pop	r17
-     58e:	ff 90       	pop	r15
-     590:	ef 90       	pop	r14
-     592:	df 90       	pop	r13
-     594:	cf 90       	pop	r12
-     596:	bf 90       	pop	r11
-     598:	af 90       	pop	r10
-     59a:	9f 90       	pop	r9
-     59c:	8f 90       	pop	r8
-     59e:	08 95       	ret
+000004a4 <getprescaler>:
+     4a4:	8f 92       	push	r8
+     4a6:	9f 92       	push	r9
+     4a8:	af 92       	push	r10
+     4aa:	bf 92       	push	r11
+     4ac:	cf 92       	push	r12
+     4ae:	df 92       	push	r13
+     4b0:	ef 92       	push	r14
+     4b2:	ff 92       	push	r15
+     4b4:	1f 93       	push	r17
+     4b6:	cf 93       	push	r28
+     4b8:	df 93       	push	r29
+     4ba:	cd b7       	in	r28, 0x3d	; 61
+     4bc:	de b7       	in	r29, 0x3e	; 62
+     4be:	68 97       	sbiw	r28, 0x18	; 24
+     4c0:	0f b6       	in	r0, 0x3f	; 63
+     4c2:	f8 94       	cli
+     4c4:	de bf       	out	0x3e, r29	; 62
+     4c6:	0f be       	out	0x3f, r0	; 63
+     4c8:	cd bf       	out	0x3d, r28	; 61
+     4ca:	14 2f       	mov	r17, r20
+     4cc:	2a e0       	ldi	r18, 0x0A	; 10
+     4ce:	e0 e0       	ldi	r30, 0x00	; 0
+     4d0:	f1 e0       	ldi	r31, 0x01	; 1
+     4d2:	de 01       	movw	r26, r28
+     4d4:	11 96       	adiw	r26, 0x01	; 1
+     4d6:	01 90       	ld	r0, Z+
+     4d8:	0d 92       	st	X+, r0
+     4da:	2a 95       	dec	r18
+     4dc:	e1 f7       	brne	.-8      	; 0x4d6 <getprescaler+0x32>
+     4de:	2e e0       	ldi	r18, 0x0E	; 14
+     4e0:	ea e0       	ldi	r30, 0x0A	; 10
+     4e2:	f1 e0       	ldi	r31, 0x01	; 1
+     4e4:	de 01       	movw	r26, r28
+     4e6:	1b 96       	adiw	r26, 0x0b	; 11
+     4e8:	01 90       	ld	r0, Z+
+     4ea:	0d 92       	st	X+, r0
+     4ec:	2a 95       	dec	r18
+     4ee:	e1 f7       	brne	.-8      	; 0x4e8 <getprescaler+0x44>
+     4f0:	9b 01       	movw	r18, r22
+     4f2:	ac 01       	movw	r20, r24
+     4f4:	60 e0       	ldi	r22, 0x00	; 0
+     4f6:	74 e2       	ldi	r23, 0x24	; 36
+     4f8:	84 ef       	ldi	r24, 0xF4	; 244
+     4fa:	90 e0       	ldi	r25, 0x00	; 0
+     4fc:	81 d5       	rcall	.+2818   	; 0x1000 <__mulsi3>
+     4fe:	28 ee       	ldi	r18, 0xE8	; 232
+     500:	33 e0       	ldi	r19, 0x03	; 3
+     502:	40 e0       	ldi	r20, 0x00	; 0
+     504:	50 e0       	ldi	r21, 0x00	; 0
+     506:	8b d5       	rcall	.+2838   	; 0x101e <__udivmodsi4>
+     508:	49 01       	movw	r8, r18
+     50a:	5a 01       	movw	r10, r20
+     50c:	de 01       	movw	r26, r28
+     50e:	1b 96       	adiw	r26, 0x0b	; 11
+     510:	fe 01       	movw	r30, r28
+     512:	31 96       	adiw	r30, 0x01	; 1
+     514:	80 e0       	ldi	r24, 0x00	; 0
+     516:	18 30       	cpi	r17, 0x08	; 8
+     518:	61 f4       	brne	.+24     	; 0x532 <getprescaler+0x8e>
+     51a:	d0 80       	ld	r13, Z
+     51c:	c1 2c       	mov	r12, r1
+     51e:	a6 01       	movw	r20, r12
+     520:	60 e0       	ldi	r22, 0x00	; 0
+     522:	70 e0       	ldi	r23, 0x00	; 0
+     524:	48 15       	cp	r20, r8
+     526:	59 05       	cpc	r21, r9
+     528:	6a 05       	cpc	r22, r10
+     52a:	7b 05       	cpc	r23, r11
+     52c:	00 f1       	brcs	.+64     	; 0x56e <getprescaler+0xca>
+     52e:	8f 5f       	subi	r24, 0xFF	; 255
+     530:	24 c0       	rjmp	.+72     	; 0x57a <getprescaler+0xd6>
+     532:	10 31       	cpi	r17, 0x10	; 16
+     534:	71 f4       	brne	.+28     	; 0x552 <getprescaler+0xae>
+     536:	40 81       	ld	r20, Z
+     538:	51 81       	ldd	r21, Z+1	; 0x01
+     53a:	60 e0       	ldi	r22, 0x00	; 0
+     53c:	70 e0       	ldi	r23, 0x00	; 0
+     53e:	ba 01       	movw	r22, r20
+     540:	55 27       	eor	r21, r21
+     542:	44 27       	eor	r20, r20
+     544:	48 15       	cp	r20, r8
+     546:	59 05       	cpc	r21, r9
+     548:	6a 05       	cpc	r22, r10
+     54a:	7b 05       	cpc	r23, r11
+     54c:	80 f0       	brcs	.+32     	; 0x56e <getprescaler+0xca>
+     54e:	8f 5f       	subi	r24, 0xFF	; 255
+     550:	14 c0       	rjmp	.+40     	; 0x57a <getprescaler+0xd6>
+     552:	11 11       	cpse	r17, r1
+     554:	0c c0       	rjmp	.+24     	; 0x56e <getprescaler+0xca>
+     556:	fc 90       	ld	r15, X
+     558:	e1 2c       	mov	r14, r1
+     55a:	a7 01       	movw	r20, r14
+     55c:	60 e0       	ldi	r22, 0x00	; 0
+     55e:	70 e0       	ldi	r23, 0x00	; 0
+     560:	48 15       	cp	r20, r8
+     562:	59 05       	cpc	r21, r9
+     564:	6a 05       	cpc	r22, r10
+     566:	7b 05       	cpc	r23, r11
+     568:	10 f0       	brcs	.+4      	; 0x56e <getprescaler+0xca>
+     56a:	8f 5f       	subi	r24, 0xFF	; 255
+     56c:	06 c0       	rjmp	.+12     	; 0x57a <getprescaler+0xd6>
+     56e:	8f 5f       	subi	r24, 0xFF	; 255
+     570:	12 96       	adiw	r26, 0x02	; 2
+     572:	32 96       	adiw	r30, 0x02	; 2
+     574:	86 30       	cpi	r24, 0x06	; 6
+     576:	79 f6       	brne	.-98     	; 0x516 <getprescaler+0x72>
+     578:	80 e0       	ldi	r24, 0x00	; 0
+     57a:	68 96       	adiw	r28, 0x18	; 24
+     57c:	0f b6       	in	r0, 0x3f	; 63
+     57e:	f8 94       	cli
+     580:	de bf       	out	0x3e, r29	; 62
+     582:	0f be       	out	0x3f, r0	; 63
+     584:	cd bf       	out	0x3d, r28	; 61
+     586:	df 91       	pop	r29
+     588:	cf 91       	pop	r28
+     58a:	1f 91       	pop	r17
+     58c:	ff 90       	pop	r15
+     58e:	ef 90       	pop	r14
+     590:	df 90       	pop	r13
+     592:	cf 90       	pop	r12
+     594:	bf 90       	pop	r11
+     596:	af 90       	pop	r10
+     598:	9f 90       	pop	r9
+     59a:	8f 90       	pop	r8
+     59c:	08 95       	ret
 
-000005a0 <init_Systick_timer>:
-     5a0:	bf 92       	push	r11
-     5a2:	cf 92       	push	r12
-     5a4:	df 92       	push	r13
-     5a6:	ef 92       	push	r14
-     5a8:	ff 92       	push	r15
-     5aa:	0f 93       	push	r16
-     5ac:	1f 93       	push	r17
-     5ae:	cf 93       	push	r28
-     5b0:	df 93       	push	r29
-     5b2:	cd b7       	in	r28, 0x3d	; 61
-     5b4:	de b7       	in	r29, 0x3e	; 62
-     5b6:	a3 97       	sbiw	r28, 0x23	; 35
-     5b8:	0f b6       	in	r0, 0x3f	; 63
-     5ba:	f8 94       	cli
-     5bc:	de bf       	out	0x3e, r29	; 62
-     5be:	0f be       	out	0x3f, r0	; 63
-     5c0:	cd bf       	out	0x3d, r28	; 61
-     5c2:	2d 8f       	std	Y+29, r18	; 0x1d
-     5c4:	3e 8f       	std	Y+30, r19	; 0x1e
-     5c6:	4f 8f       	std	Y+31, r20	; 0x1f
-     5c8:	58 a3       	std	Y+32, r21	; 0x20
-     5ca:	69 a3       	std	Y+33, r22	; 0x21
-     5cc:	7a a3       	std	Y+34, r23	; 0x22
-     5ce:	8b a3       	std	Y+35, r24	; 0x23
-     5d0:	ce 8c       	ldd	r12, Y+30	; 0x1e
-     5d2:	df 8c       	ldd	r13, Y+31	; 0x1f
-     5d4:	e8 a0       	ldd	r14, Y+32	; 0x20
-     5d6:	f9 a0       	ldd	r15, Y+33	; 0x21
-     5d8:	0a a1       	ldd	r16, Y+34	; 0x22
-     5da:	1b a1       	ldd	r17, Y+35	; 0x23
-     5dc:	8c e0       	ldi	r24, 0x0C	; 12
-     5de:	e8 e1       	ldi	r30, 0x18	; 24
-     5e0:	f1 e0       	ldi	r31, 0x01	; 1
-     5e2:	de 01       	movw	r26, r28
-     5e4:	11 96       	adiw	r26, 0x01	; 1
-     5e6:	01 90       	ld	r0, Z+
-     5e8:	0d 92       	st	X+, r0
-     5ea:	8a 95       	dec	r24
-     5ec:	e1 f7       	brne	.-8      	; 0x5e6 <init_Systick_timer+0x46>
-     5ee:	80 e1       	ldi	r24, 0x10	; 16
-     5f0:	e4 e2       	ldi	r30, 0x24	; 36
-     5f2:	f1 e0       	ldi	r31, 0x01	; 1
-     5f4:	de 01       	movw	r26, r28
-     5f6:	1d 96       	adiw	r26, 0x0d	; 13
-     5f8:	01 90       	ld	r0, Z+
-     5fa:	0d 92       	st	X+, r0
-     5fc:	8a 95       	dec	r24
-     5fe:	e1 f7       	brne	.-8      	; 0x5f8 <init_Systick_timer+0x58>
-     600:	8d 8d       	ldd	r24, Y+29	; 0x1d
-     602:	81 30       	cpi	r24, 0x01	; 1
-     604:	09 f4       	brne	.+2      	; 0x608 <init_Systick_timer+0x68>
-     606:	68 c0       	rjmp	.+208    	; 0x6d8 <init_Systick_timer+0x138>
-     608:	38 f0       	brcs	.+14     	; 0x618 <init_Systick_timer+0x78>
-     60a:	82 30       	cpi	r24, 0x02	; 2
-     60c:	09 f4       	brne	.+2      	; 0x610 <init_Systick_timer+0x70>
-     60e:	b0 c0       	rjmp	.+352    	; 0x770 <init_Systick_timer+0x1d0>
-     610:	83 30       	cpi	r24, 0x03	; 3
-     612:	09 f4       	brne	.+2      	; 0x616 <init_Systick_timer+0x76>
-     614:	f7 c0       	rjmp	.+494    	; 0x804 <init_Systick_timer+0x264>
-     616:	47 c1       	rjmp	.+654    	; 0x8a6 <init_Systick_timer+0x306>
-     618:	48 e0       	ldi	r20, 0x08	; 8
-     61a:	c7 01       	movw	r24, r14
-     61c:	b6 01       	movw	r22, r12
-     61e:	43 df       	rcall	.-378    	; 0x4a6 <getprescaler>
-     620:	b8 2e       	mov	r11, r24
-     622:	84 e0       	ldi	r24, 0x04	; 4
-     624:	b8 16       	cp	r11, r24
-     626:	51 f0       	breq	.+20     	; 0x63c <init_Systick_timer+0x9c>
-     628:	85 e0       	ldi	r24, 0x05	; 5
-     62a:	b8 16       	cp	r11, r24
-     62c:	61 f0       	breq	.+24     	; 0x646 <init_Systick_timer+0xa6>
-     62e:	83 e0       	ldi	r24, 0x03	; 3
-     630:	b8 12       	cpse	r11, r24
-     632:	0d c0       	rjmp	.+26     	; 0x64e <init_Systick_timer+0xae>
-     634:	68 94       	set
-     636:	bb 24       	eor	r11, r11
-     638:	b2 f8       	bld	r11, 2
-     63a:	09 c0       	rjmp	.+18     	; 0x64e <init_Systick_timer+0xae>
-     63c:	0f 2e       	mov	r0, r31
-     63e:	f6 e0       	ldi	r31, 0x06	; 6
-     640:	bf 2e       	mov	r11, r31
-     642:	f0 2d       	mov	r31, r0
-     644:	04 c0       	rjmp	.+8      	; 0x64e <init_Systick_timer+0xae>
-     646:	0f 2e       	mov	r0, r31
-     648:	f7 e0       	ldi	r31, 0x07	; 7
-     64a:	bf 2e       	mov	r11, r31
-     64c:	f0 2d       	mov	r31, r0
-     64e:	b3 be       	out	0x33, r11	; 51
-     650:	87 b7       	in	r24, 0x37	; 55
-     652:	81 60       	ori	r24, 0x01	; 1
-     654:	87 bf       	out	0x37, r24	; 55
-     656:	80 91 3c 01 	lds	r24, 0x013C	; 0x80013c <systick_interrupt_flag>
-     65a:	81 60       	ori	r24, 0x01	; 1
-     65c:	80 93 3c 01 	sts	0x013C, r24	; 0x80013c <systick_interrupt_flag>
-     660:	a7 01       	movw	r20, r14
-     662:	96 01       	movw	r18, r12
-     664:	60 e0       	ldi	r22, 0x00	; 0
-     666:	74 e2       	ldi	r23, 0x24	; 36
-     668:	84 ef       	ldi	r24, 0xF4	; 244
-     66a:	90 e0       	ldi	r25, 0x00	; 0
-     66c:	db d4       	rcall	.+2486   	; 0x1024 <__mulsi3>
-     66e:	4c d4       	rcall	.+2200   	; 0xf08 <__floatunsisf>
-     670:	6b 01       	movw	r12, r22
-     672:	7c 01       	movw	r14, r24
-     674:	eb 2d       	mov	r30, r11
-     676:	f0 e0       	ldi	r31, 0x00	; 0
-     678:	ee 0f       	add	r30, r30
-     67a:	ff 1f       	adc	r31, r31
-     67c:	ec 0f       	add	r30, r28
-     67e:	fd 1f       	adc	r31, r29
-     680:	25 85       	ldd	r18, Z+13	; 0x0d
-     682:	36 85       	ldd	r19, Z+14	; 0x0e
-     684:	88 ee       	ldi	r24, 0xE8	; 232
-     686:	93 e0       	ldi	r25, 0x03	; 3
-     688:	28 9f       	mul	r18, r24
-     68a:	b0 01       	movw	r22, r0
-     68c:	29 9f       	mul	r18, r25
-     68e:	70 0d       	add	r23, r0
-     690:	38 9f       	mul	r19, r24
-     692:	70 0d       	add	r23, r0
-     694:	11 24       	eor	r1, r1
-     696:	80 e0       	ldi	r24, 0x00	; 0
-     698:	90 e0       	ldi	r25, 0x00	; 0
-     69a:	36 d4       	rcall	.+2156   	; 0xf08 <__floatunsisf>
-     69c:	9b 01       	movw	r18, r22
-     69e:	ac 01       	movw	r20, r24
-     6a0:	c7 01       	movw	r24, r14
-     6a2:	b6 01       	movw	r22, r12
-     6a4:	9d d3       	rcall	.+1850   	; 0xde0 <__divsf3>
-     6a6:	04 d4       	rcall	.+2056   	; 0xeb0 <__fixunssfsi>
-     6a8:	20 e0       	ldi	r18, 0x00	; 0
-     6aa:	31 e0       	ldi	r19, 0x01	; 1
-     6ac:	c9 01       	movw	r24, r18
-     6ae:	86 1b       	sub	r24, r22
-     6b0:	97 0b       	sbc	r25, r23
-     6b2:	90 93 3b 01 	sts	0x013B, r25	; 0x80013b <tcnt0_value+0x1>
-     6b6:	80 93 3a 01 	sts	0x013A, r24	; 0x80013a <tcnt0_value>
-     6ba:	80 91 3a 01 	lds	r24, 0x013A	; 0x80013a <tcnt0_value>
-     6be:	90 91 3b 01 	lds	r25, 0x013B	; 0x80013b <tcnt0_value+0x1>
-     6c2:	82 bf       	out	0x32, r24	; 50
-     6c4:	01 15       	cp	r16, r1
-     6c6:	11 05       	cpc	r17, r1
-     6c8:	11 f4       	brne	.+4      	; 0x6ce <init_Systick_timer+0x12e>
-     6ca:	02 e5       	ldi	r16, 0x52	; 82
-     6cc:	12 e0       	ldi	r17, 0x02	; 2
-     6ce:	10 93 e5 01 	sts	0x01E5, r17	; 0x8001e5 <tim0irq_user_handler+0x1>
-     6d2:	00 93 e4 01 	sts	0x01E4, r16	; 0x8001e4 <tim0irq_user_handler>
-     6d6:	e7 c0       	rjmp	.+462    	; 0x8a6 <init_Systick_timer+0x306>
-     6d8:	40 e1       	ldi	r20, 0x10	; 16
-     6da:	c7 01       	movw	r24, r14
-     6dc:	b6 01       	movw	r22, r12
-     6de:	e3 de       	rcall	.-570    	; 0x4a6 <getprescaler>
-     6e0:	b8 2e       	mov	r11, r24
-     6e2:	10 92 7a 00 	sts	0x007A, r1	; 0x80007a <__TEXT_REGION_LENGTH__+0x7e007a>
-     6e6:	1f bc       	out	0x2f, r1	; 47
-     6e8:	8e bd       	out	0x2e, r24	; 46
-     6ea:	80 91 3c 01 	lds	r24, 0x013C	; 0x80013c <systick_interrupt_flag>
-     6ee:	82 60       	ori	r24, 0x02	; 2
-     6f0:	80 93 3c 01 	sts	0x013C, r24	; 0x80013c <systick_interrupt_flag>
-     6f4:	87 b7       	in	r24, 0x37	; 55
-     6f6:	84 60       	ori	r24, 0x04	; 4
-     6f8:	87 bf       	out	0x37, r24	; 55
-     6fa:	a7 01       	movw	r20, r14
-     6fc:	96 01       	movw	r18, r12
-     6fe:	60 e0       	ldi	r22, 0x00	; 0
-     700:	74 e2       	ldi	r23, 0x24	; 36
-     702:	84 ef       	ldi	r24, 0xF4	; 244
-     704:	90 e0       	ldi	r25, 0x00	; 0
-     706:	8e d4       	rcall	.+2332   	; 0x1024 <__mulsi3>
-     708:	ff d3       	rcall	.+2046   	; 0xf08 <__floatunsisf>
-     70a:	6b 01       	movw	r12, r22
-     70c:	7c 01       	movw	r14, r24
-     70e:	eb 2d       	mov	r30, r11
-     710:	f0 e0       	ldi	r31, 0x00	; 0
-     712:	ee 0f       	add	r30, r30
-     714:	ff 1f       	adc	r31, r31
-     716:	ec 0f       	add	r30, r28
-     718:	fd 1f       	adc	r31, r29
-     71a:	21 81       	ldd	r18, Z+1	; 0x01
-     71c:	32 81       	ldd	r19, Z+2	; 0x02
-     71e:	88 ee       	ldi	r24, 0xE8	; 232
-     720:	93 e0       	ldi	r25, 0x03	; 3
-     722:	28 9f       	mul	r18, r24
-     724:	b0 01       	movw	r22, r0
-     726:	29 9f       	mul	r18, r25
-     728:	70 0d       	add	r23, r0
-     72a:	38 9f       	mul	r19, r24
-     72c:	70 0d       	add	r23, r0
-     72e:	11 24       	eor	r1, r1
-     730:	80 e0       	ldi	r24, 0x00	; 0
-     732:	90 e0       	ldi	r25, 0x00	; 0
-     734:	e9 d3       	rcall	.+2002   	; 0xf08 <__floatunsisf>
-     736:	9b 01       	movw	r18, r22
-     738:	ac 01       	movw	r20, r24
-     73a:	c7 01       	movw	r24, r14
-     73c:	b6 01       	movw	r22, r12
-     73e:	50 d3       	rcall	.+1696   	; 0xde0 <__divsf3>
-     740:	b7 d3       	rcall	.+1902   	; 0xeb0 <__fixunssfsi>
-     742:	71 95       	neg	r23
-     744:	61 95       	neg	r22
-     746:	71 09       	sbc	r23, r1
-     748:	70 93 39 01 	sts	0x0139, r23	; 0x800139 <tcnt1_value+0x1>
-     74c:	60 93 38 01 	sts	0x0138, r22	; 0x800138 <tcnt1_value>
-     750:	80 91 38 01 	lds	r24, 0x0138	; 0x800138 <tcnt1_value>
-     754:	90 91 39 01 	lds	r25, 0x0139	; 0x800139 <tcnt1_value+0x1>
-     758:	9d bd       	out	0x2d, r25	; 45
-     75a:	8c bd       	out	0x2c, r24	; 44
-     75c:	01 15       	cp	r16, r1
-     75e:	11 05       	cpc	r17, r1
-     760:	11 f4       	brne	.+4      	; 0x766 <init_Systick_timer+0x1c6>
-     762:	02 e5       	ldi	r16, 0x52	; 82
-     764:	12 e0       	ldi	r17, 0x02	; 2
-     766:	10 93 e9 01 	sts	0x01E9, r17	; 0x8001e9 <tim1irq_user_handler+0x1>
-     76a:	00 93 e8 01 	sts	0x01E8, r16	; 0x8001e8 <tim1irq_user_handler>
-     76e:	9b c0       	rjmp	.+310    	; 0x8a6 <init_Systick_timer+0x306>
-     770:	48 e0       	ldi	r20, 0x08	; 8
-     772:	c7 01       	movw	r24, r14
-     774:	b6 01       	movw	r22, r12
-     776:	97 de       	rcall	.-722    	; 0x4a6 <getprescaler>
-     778:	b8 2e       	mov	r11, r24
-     77a:	85 bd       	out	0x25, r24	; 37
-     77c:	87 b7       	in	r24, 0x37	; 55
-     77e:	80 64       	ori	r24, 0x40	; 64
-     780:	87 bf       	out	0x37, r24	; 55
-     782:	80 91 3c 01 	lds	r24, 0x013C	; 0x80013c <systick_interrupt_flag>
-     786:	84 60       	ori	r24, 0x04	; 4
-     788:	80 93 3c 01 	sts	0x013C, r24	; 0x80013c <systick_interrupt_flag>
-     78c:	a7 01       	movw	r20, r14
-     78e:	96 01       	movw	r18, r12
-     790:	60 e0       	ldi	r22, 0x00	; 0
-     792:	74 e2       	ldi	r23, 0x24	; 36
-     794:	84 ef       	ldi	r24, 0xF4	; 244
-     796:	90 e0       	ldi	r25, 0x00	; 0
-     798:	45 d4       	rcall	.+2186   	; 0x1024 <__mulsi3>
-     79a:	b6 d3       	rcall	.+1900   	; 0xf08 <__floatunsisf>
-     79c:	6b 01       	movw	r12, r22
-     79e:	7c 01       	movw	r14, r24
-     7a0:	eb 2d       	mov	r30, r11
-     7a2:	f0 e0       	ldi	r31, 0x00	; 0
-     7a4:	ee 0f       	add	r30, r30
-     7a6:	ff 1f       	adc	r31, r31
-     7a8:	ec 0f       	add	r30, r28
-     7aa:	fd 1f       	adc	r31, r29
-     7ac:	21 81       	ldd	r18, Z+1	; 0x01
-     7ae:	32 81       	ldd	r19, Z+2	; 0x02
-     7b0:	88 ee       	ldi	r24, 0xE8	; 232
-     7b2:	93 e0       	ldi	r25, 0x03	; 3
-     7b4:	28 9f       	mul	r18, r24
-     7b6:	b0 01       	movw	r22, r0
-     7b8:	29 9f       	mul	r18, r25
-     7ba:	70 0d       	add	r23, r0
-     7bc:	38 9f       	mul	r19, r24
-     7be:	70 0d       	add	r23, r0
-     7c0:	11 24       	eor	r1, r1
-     7c2:	80 e0       	ldi	r24, 0x00	; 0
-     7c4:	90 e0       	ldi	r25, 0x00	; 0
-     7c6:	a0 d3       	rcall	.+1856   	; 0xf08 <__floatunsisf>
-     7c8:	9b 01       	movw	r18, r22
-     7ca:	ac 01       	movw	r20, r24
-     7cc:	c7 01       	movw	r24, r14
-     7ce:	b6 01       	movw	r22, r12
-     7d0:	07 d3       	rcall	.+1550   	; 0xde0 <__divsf3>
-     7d2:	6e d3       	rcall	.+1756   	; 0xeb0 <__fixunssfsi>
-     7d4:	20 e0       	ldi	r18, 0x00	; 0
-     7d6:	31 e0       	ldi	r19, 0x01	; 1
-     7d8:	c9 01       	movw	r24, r18
-     7da:	86 1b       	sub	r24, r22
-     7dc:	97 0b       	sbc	r25, r23
-     7de:	90 93 37 01 	sts	0x0137, r25	; 0x800137 <tcnt2_value+0x1>
-     7e2:	80 93 36 01 	sts	0x0136, r24	; 0x800136 <tcnt2_value>
-     7e6:	80 91 36 01 	lds	r24, 0x0136	; 0x800136 <tcnt2_value>
-     7ea:	90 91 37 01 	lds	r25, 0x0137	; 0x800137 <tcnt2_value+0x1>
-     7ee:	84 bd       	out	0x24, r24	; 36
-     7f0:	01 15       	cp	r16, r1
-     7f2:	11 05       	cpc	r17, r1
-     7f4:	11 f4       	brne	.+4      	; 0x7fa <init_Systick_timer+0x25a>
-     7f6:	02 e5       	ldi	r16, 0x52	; 82
-     7f8:	12 e0       	ldi	r17, 0x02	; 2
-     7fa:	10 93 cf 01 	sts	0x01CF, r17	; 0x8001cf <tim2irq_user_handler+0x1>
-     7fe:	00 93 ce 01 	sts	0x01CE, r16	; 0x8001ce <tim2irq_user_handler>
-     802:	51 c0       	rjmp	.+162    	; 0x8a6 <init_Systick_timer+0x306>
-     804:	40 e1       	ldi	r20, 0x10	; 16
-     806:	c7 01       	movw	r24, r14
-     808:	b6 01       	movw	r22, r12
-     80a:	4d de       	rcall	.-870    	; 0x4a6 <getprescaler>
-     80c:	b8 2e       	mov	r11, r24
-     80e:	10 92 8c 00 	sts	0x008C, r1	; 0x80008c <__TEXT_REGION_LENGTH__+0x7e008c>
-     812:	10 92 8b 00 	sts	0x008B, r1	; 0x80008b <__TEXT_REGION_LENGTH__+0x7e008b>
-     816:	80 93 8a 00 	sts	0x008A, r24	; 0x80008a <__TEXT_REGION_LENGTH__+0x7e008a>
-     81a:	80 91 3c 01 	lds	r24, 0x013C	; 0x80013c <systick_interrupt_flag>
-     81e:	88 60       	ori	r24, 0x08	; 8
-     820:	80 93 3c 01 	sts	0x013C, r24	; 0x80013c <systick_interrupt_flag>
-     824:	ed e7       	ldi	r30, 0x7D	; 125
-     826:	f0 e0       	ldi	r31, 0x00	; 0
-     828:	80 81       	ld	r24, Z
-     82a:	84 60       	ori	r24, 0x04	; 4
-     82c:	80 83       	st	Z, r24
-     82e:	a7 01       	movw	r20, r14
-     830:	96 01       	movw	r18, r12
-     832:	60 e0       	ldi	r22, 0x00	; 0
-     834:	74 e2       	ldi	r23, 0x24	; 36
-     836:	84 ef       	ldi	r24, 0xF4	; 244
-     838:	90 e0       	ldi	r25, 0x00	; 0
-     83a:	f4 d3       	rcall	.+2024   	; 0x1024 <__mulsi3>
-     83c:	65 d3       	rcall	.+1738   	; 0xf08 <__floatunsisf>
-     83e:	6b 01       	movw	r12, r22
-     840:	7c 01       	movw	r14, r24
-     842:	eb 2d       	mov	r30, r11
-     844:	f0 e0       	ldi	r31, 0x00	; 0
-     846:	ee 0f       	add	r30, r30
-     848:	ff 1f       	adc	r31, r31
-     84a:	ec 0f       	add	r30, r28
-     84c:	fd 1f       	adc	r31, r29
-     84e:	21 81       	ldd	r18, Z+1	; 0x01
-     850:	32 81       	ldd	r19, Z+2	; 0x02
-     852:	88 ee       	ldi	r24, 0xE8	; 232
-     854:	93 e0       	ldi	r25, 0x03	; 3
-     856:	28 9f       	mul	r18, r24
-     858:	b0 01       	movw	r22, r0
-     85a:	29 9f       	mul	r18, r25
-     85c:	70 0d       	add	r23, r0
-     85e:	38 9f       	mul	r19, r24
-     860:	70 0d       	add	r23, r0
-     862:	11 24       	eor	r1, r1
-     864:	80 e0       	ldi	r24, 0x00	; 0
-     866:	90 e0       	ldi	r25, 0x00	; 0
-     868:	4f d3       	rcall	.+1694   	; 0xf08 <__floatunsisf>
-     86a:	9b 01       	movw	r18, r22
-     86c:	ac 01       	movw	r20, r24
-     86e:	c7 01       	movw	r24, r14
-     870:	b6 01       	movw	r22, r12
-     872:	b6 d2       	rcall	.+1388   	; 0xde0 <__divsf3>
-     874:	1d d3       	rcall	.+1594   	; 0xeb0 <__fixunssfsi>
-     876:	71 95       	neg	r23
-     878:	61 95       	neg	r22
-     87a:	71 09       	sbc	r23, r1
-     87c:	70 93 35 01 	sts	0x0135, r23	; 0x800135 <__data_end+0x1>
-     880:	60 93 34 01 	sts	0x0134, r22	; 0x800134 <__data_end>
-     884:	80 91 34 01 	lds	r24, 0x0134	; 0x800134 <__data_end>
-     888:	90 91 35 01 	lds	r25, 0x0135	; 0x800135 <__data_end+0x1>
-     88c:	90 93 89 00 	sts	0x0089, r25	; 0x800089 <__TEXT_REGION_LENGTH__+0x7e0089>
-     890:	80 93 88 00 	sts	0x0088, r24	; 0x800088 <__TEXT_REGION_LENGTH__+0x7e0088>
-     894:	01 15       	cp	r16, r1
-     896:	11 05       	cpc	r17, r1
-     898:	11 f4       	brne	.+4      	; 0x89e <init_Systick_timer+0x2fe>
-     89a:	02 e5       	ldi	r16, 0x52	; 82
-     89c:	12 e0       	ldi	r17, 0x02	; 2
-     89e:	10 93 df 01 	sts	0x01DF, r17	; 0x8001df <tim3irq_user_handler+0x1>
-     8a2:	00 93 de 01 	sts	0x01DE, r16	; 0x8001de <tim3irq_user_handler>
-     8a6:	a3 96       	adiw	r28, 0x23	; 35
-     8a8:	0f b6       	in	r0, 0x3f	; 63
-     8aa:	f8 94       	cli
-     8ac:	de bf       	out	0x3e, r29	; 62
-     8ae:	0f be       	out	0x3f, r0	; 63
-     8b0:	cd bf       	out	0x3d, r28	; 61
-     8b2:	df 91       	pop	r29
-     8b4:	cf 91       	pop	r28
-     8b6:	1f 91       	pop	r17
-     8b8:	0f 91       	pop	r16
-     8ba:	ff 90       	pop	r15
-     8bc:	ef 90       	pop	r14
-     8be:	df 90       	pop	r13
-     8c0:	cf 90       	pop	r12
-     8c2:	bf 90       	pop	r11
-     8c4:	08 95       	ret
+0000059e <init_Systick_timer>:
+     59e:	bf 92       	push	r11
+     5a0:	cf 92       	push	r12
+     5a2:	df 92       	push	r13
+     5a4:	ef 92       	push	r14
+     5a6:	ff 92       	push	r15
+     5a8:	0f 93       	push	r16
+     5aa:	1f 93       	push	r17
+     5ac:	cf 93       	push	r28
+     5ae:	df 93       	push	r29
+     5b0:	cd b7       	in	r28, 0x3d	; 61
+     5b2:	de b7       	in	r29, 0x3e	; 62
+     5b4:	a3 97       	sbiw	r28, 0x23	; 35
+     5b6:	0f b6       	in	r0, 0x3f	; 63
+     5b8:	f8 94       	cli
+     5ba:	de bf       	out	0x3e, r29	; 62
+     5bc:	0f be       	out	0x3f, r0	; 63
+     5be:	cd bf       	out	0x3d, r28	; 61
+     5c0:	2d 8f       	std	Y+29, r18	; 0x1d
+     5c2:	3e 8f       	std	Y+30, r19	; 0x1e
+     5c4:	4f 8f       	std	Y+31, r20	; 0x1f
+     5c6:	58 a3       	std	Y+32, r21	; 0x20
+     5c8:	69 a3       	std	Y+33, r22	; 0x21
+     5ca:	7a a3       	std	Y+34, r23	; 0x22
+     5cc:	8b a3       	std	Y+35, r24	; 0x23
+     5ce:	ce 8c       	ldd	r12, Y+30	; 0x1e
+     5d0:	df 8c       	ldd	r13, Y+31	; 0x1f
+     5d2:	e8 a0       	ldd	r14, Y+32	; 0x20
+     5d4:	f9 a0       	ldd	r15, Y+33	; 0x21
+     5d6:	0a a1       	ldd	r16, Y+34	; 0x22
+     5d8:	1b a1       	ldd	r17, Y+35	; 0x23
+     5da:	8c e0       	ldi	r24, 0x0C	; 12
+     5dc:	e8 e1       	ldi	r30, 0x18	; 24
+     5de:	f1 e0       	ldi	r31, 0x01	; 1
+     5e0:	de 01       	movw	r26, r28
+     5e2:	11 96       	adiw	r26, 0x01	; 1
+     5e4:	01 90       	ld	r0, Z+
+     5e6:	0d 92       	st	X+, r0
+     5e8:	8a 95       	dec	r24
+     5ea:	e1 f7       	brne	.-8      	; 0x5e4 <init_Systick_timer+0x46>
+     5ec:	80 e1       	ldi	r24, 0x10	; 16
+     5ee:	e4 e2       	ldi	r30, 0x24	; 36
+     5f0:	f1 e0       	ldi	r31, 0x01	; 1
+     5f2:	de 01       	movw	r26, r28
+     5f4:	1d 96       	adiw	r26, 0x0d	; 13
+     5f6:	01 90       	ld	r0, Z+
+     5f8:	0d 92       	st	X+, r0
+     5fa:	8a 95       	dec	r24
+     5fc:	e1 f7       	brne	.-8      	; 0x5f6 <init_Systick_timer+0x58>
+     5fe:	8d 8d       	ldd	r24, Y+29	; 0x1d
+     600:	81 30       	cpi	r24, 0x01	; 1
+     602:	09 f4       	brne	.+2      	; 0x606 <init_Systick_timer+0x68>
+     604:	68 c0       	rjmp	.+208    	; 0x6d6 <init_Systick_timer+0x138>
+     606:	38 f0       	brcs	.+14     	; 0x616 <init_Systick_timer+0x78>
+     608:	82 30       	cpi	r24, 0x02	; 2
+     60a:	09 f4       	brne	.+2      	; 0x60e <init_Systick_timer+0x70>
+     60c:	b0 c0       	rjmp	.+352    	; 0x76e <init_Systick_timer+0x1d0>
+     60e:	83 30       	cpi	r24, 0x03	; 3
+     610:	09 f4       	brne	.+2      	; 0x614 <init_Systick_timer+0x76>
+     612:	f7 c0       	rjmp	.+494    	; 0x802 <init_Systick_timer+0x264>
+     614:	47 c1       	rjmp	.+654    	; 0x8a4 <init_Systick_timer+0x306>
+     616:	48 e0       	ldi	r20, 0x08	; 8
+     618:	c7 01       	movw	r24, r14
+     61a:	b6 01       	movw	r22, r12
+     61c:	43 df       	rcall	.-378    	; 0x4a4 <getprescaler>
+     61e:	b8 2e       	mov	r11, r24
+     620:	84 e0       	ldi	r24, 0x04	; 4
+     622:	b8 16       	cp	r11, r24
+     624:	51 f0       	breq	.+20     	; 0x63a <init_Systick_timer+0x9c>
+     626:	85 e0       	ldi	r24, 0x05	; 5
+     628:	b8 16       	cp	r11, r24
+     62a:	61 f0       	breq	.+24     	; 0x644 <init_Systick_timer+0xa6>
+     62c:	83 e0       	ldi	r24, 0x03	; 3
+     62e:	b8 12       	cpse	r11, r24
+     630:	0d c0       	rjmp	.+26     	; 0x64c <init_Systick_timer+0xae>
+     632:	68 94       	set
+     634:	bb 24       	eor	r11, r11
+     636:	b2 f8       	bld	r11, 2
+     638:	09 c0       	rjmp	.+18     	; 0x64c <init_Systick_timer+0xae>
+     63a:	0f 2e       	mov	r0, r31
+     63c:	f6 e0       	ldi	r31, 0x06	; 6
+     63e:	bf 2e       	mov	r11, r31
+     640:	f0 2d       	mov	r31, r0
+     642:	04 c0       	rjmp	.+8      	; 0x64c <init_Systick_timer+0xae>
+     644:	0f 2e       	mov	r0, r31
+     646:	f7 e0       	ldi	r31, 0x07	; 7
+     648:	bf 2e       	mov	r11, r31
+     64a:	f0 2d       	mov	r31, r0
+     64c:	b3 be       	out	0x33, r11	; 51
+     64e:	87 b7       	in	r24, 0x37	; 55
+     650:	81 60       	ori	r24, 0x01	; 1
+     652:	87 bf       	out	0x37, r24	; 55
+     654:	80 91 3c 01 	lds	r24, 0x013C	; 0x80013c <systick_interrupt_flag>
+     658:	81 60       	ori	r24, 0x01	; 1
+     65a:	80 93 3c 01 	sts	0x013C, r24	; 0x80013c <systick_interrupt_flag>
+     65e:	a7 01       	movw	r20, r14
+     660:	96 01       	movw	r18, r12
+     662:	60 e0       	ldi	r22, 0x00	; 0
+     664:	74 e2       	ldi	r23, 0x24	; 36
+     666:	84 ef       	ldi	r24, 0xF4	; 244
+     668:	90 e0       	ldi	r25, 0x00	; 0
+     66a:	ca d4       	rcall	.+2452   	; 0x1000 <__mulsi3>
+     66c:	3b d4       	rcall	.+2166   	; 0xee4 <__floatunsisf>
+     66e:	6b 01       	movw	r12, r22
+     670:	7c 01       	movw	r14, r24
+     672:	eb 2d       	mov	r30, r11
+     674:	f0 e0       	ldi	r31, 0x00	; 0
+     676:	ee 0f       	add	r30, r30
+     678:	ff 1f       	adc	r31, r31
+     67a:	ec 0f       	add	r30, r28
+     67c:	fd 1f       	adc	r31, r29
+     67e:	25 85       	ldd	r18, Z+13	; 0x0d
+     680:	36 85       	ldd	r19, Z+14	; 0x0e
+     682:	88 ee       	ldi	r24, 0xE8	; 232
+     684:	93 e0       	ldi	r25, 0x03	; 3
+     686:	28 9f       	mul	r18, r24
+     688:	b0 01       	movw	r22, r0
+     68a:	29 9f       	mul	r18, r25
+     68c:	70 0d       	add	r23, r0
+     68e:	38 9f       	mul	r19, r24
+     690:	70 0d       	add	r23, r0
+     692:	11 24       	eor	r1, r1
+     694:	80 e0       	ldi	r24, 0x00	; 0
+     696:	90 e0       	ldi	r25, 0x00	; 0
+     698:	25 d4       	rcall	.+2122   	; 0xee4 <__floatunsisf>
+     69a:	9b 01       	movw	r18, r22
+     69c:	ac 01       	movw	r20, r24
+     69e:	c7 01       	movw	r24, r14
+     6a0:	b6 01       	movw	r22, r12
+     6a2:	8c d3       	rcall	.+1816   	; 0xdbc <__divsf3>
+     6a4:	f3 d3       	rcall	.+2022   	; 0xe8c <__fixunssfsi>
+     6a6:	20 e0       	ldi	r18, 0x00	; 0
+     6a8:	31 e0       	ldi	r19, 0x01	; 1
+     6aa:	c9 01       	movw	r24, r18
+     6ac:	86 1b       	sub	r24, r22
+     6ae:	97 0b       	sbc	r25, r23
+     6b0:	90 93 3b 01 	sts	0x013B, r25	; 0x80013b <tcnt0_value+0x1>
+     6b4:	80 93 3a 01 	sts	0x013A, r24	; 0x80013a <tcnt0_value>
+     6b8:	80 91 3a 01 	lds	r24, 0x013A	; 0x80013a <tcnt0_value>
+     6bc:	90 91 3b 01 	lds	r25, 0x013B	; 0x80013b <tcnt0_value+0x1>
+     6c0:	82 bf       	out	0x32, r24	; 50
+     6c2:	01 15       	cp	r16, r1
+     6c4:	11 05       	cpc	r17, r1
+     6c6:	11 f4       	brne	.+4      	; 0x6cc <init_Systick_timer+0x12e>
+     6c8:	01 e5       	ldi	r16, 0x51	; 81
+     6ca:	12 e0       	ldi	r17, 0x02	; 2
+     6cc:	10 93 e5 01 	sts	0x01E5, r17	; 0x8001e5 <tim0irq_user_handler+0x1>
+     6d0:	00 93 e4 01 	sts	0x01E4, r16	; 0x8001e4 <tim0irq_user_handler>
+     6d4:	e7 c0       	rjmp	.+462    	; 0x8a4 <init_Systick_timer+0x306>
+     6d6:	40 e1       	ldi	r20, 0x10	; 16
+     6d8:	c7 01       	movw	r24, r14
+     6da:	b6 01       	movw	r22, r12
+     6dc:	e3 de       	rcall	.-570    	; 0x4a4 <getprescaler>
+     6de:	b8 2e       	mov	r11, r24
+     6e0:	10 92 7a 00 	sts	0x007A, r1	; 0x80007a <__TEXT_REGION_LENGTH__+0x7e007a>
+     6e4:	1f bc       	out	0x2f, r1	; 47
+     6e6:	8e bd       	out	0x2e, r24	; 46
+     6e8:	80 91 3c 01 	lds	r24, 0x013C	; 0x80013c <systick_interrupt_flag>
+     6ec:	82 60       	ori	r24, 0x02	; 2
+     6ee:	80 93 3c 01 	sts	0x013C, r24	; 0x80013c <systick_interrupt_flag>
+     6f2:	87 b7       	in	r24, 0x37	; 55
+     6f4:	84 60       	ori	r24, 0x04	; 4
+     6f6:	87 bf       	out	0x37, r24	; 55
+     6f8:	a7 01       	movw	r20, r14
+     6fa:	96 01       	movw	r18, r12
+     6fc:	60 e0       	ldi	r22, 0x00	; 0
+     6fe:	74 e2       	ldi	r23, 0x24	; 36
+     700:	84 ef       	ldi	r24, 0xF4	; 244
+     702:	90 e0       	ldi	r25, 0x00	; 0
+     704:	7d d4       	rcall	.+2298   	; 0x1000 <__mulsi3>
+     706:	ee d3       	rcall	.+2012   	; 0xee4 <__floatunsisf>
+     708:	6b 01       	movw	r12, r22
+     70a:	7c 01       	movw	r14, r24
+     70c:	eb 2d       	mov	r30, r11
+     70e:	f0 e0       	ldi	r31, 0x00	; 0
+     710:	ee 0f       	add	r30, r30
+     712:	ff 1f       	adc	r31, r31
+     714:	ec 0f       	add	r30, r28
+     716:	fd 1f       	adc	r31, r29
+     718:	21 81       	ldd	r18, Z+1	; 0x01
+     71a:	32 81       	ldd	r19, Z+2	; 0x02
+     71c:	88 ee       	ldi	r24, 0xE8	; 232
+     71e:	93 e0       	ldi	r25, 0x03	; 3
+     720:	28 9f       	mul	r18, r24
+     722:	b0 01       	movw	r22, r0
+     724:	29 9f       	mul	r18, r25
+     726:	70 0d       	add	r23, r0
+     728:	38 9f       	mul	r19, r24
+     72a:	70 0d       	add	r23, r0
+     72c:	11 24       	eor	r1, r1
+     72e:	80 e0       	ldi	r24, 0x00	; 0
+     730:	90 e0       	ldi	r25, 0x00	; 0
+     732:	d8 d3       	rcall	.+1968   	; 0xee4 <__floatunsisf>
+     734:	9b 01       	movw	r18, r22
+     736:	ac 01       	movw	r20, r24
+     738:	c7 01       	movw	r24, r14
+     73a:	b6 01       	movw	r22, r12
+     73c:	3f d3       	rcall	.+1662   	; 0xdbc <__divsf3>
+     73e:	a6 d3       	rcall	.+1868   	; 0xe8c <__fixunssfsi>
+     740:	71 95       	neg	r23
+     742:	61 95       	neg	r22
+     744:	71 09       	sbc	r23, r1
+     746:	70 93 39 01 	sts	0x0139, r23	; 0x800139 <tcnt1_value+0x1>
+     74a:	60 93 38 01 	sts	0x0138, r22	; 0x800138 <tcnt1_value>
+     74e:	80 91 38 01 	lds	r24, 0x0138	; 0x800138 <tcnt1_value>
+     752:	90 91 39 01 	lds	r25, 0x0139	; 0x800139 <tcnt1_value+0x1>
+     756:	9d bd       	out	0x2d, r25	; 45
+     758:	8c bd       	out	0x2c, r24	; 44
+     75a:	01 15       	cp	r16, r1
+     75c:	11 05       	cpc	r17, r1
+     75e:	11 f4       	brne	.+4      	; 0x764 <init_Systick_timer+0x1c6>
+     760:	01 e5       	ldi	r16, 0x51	; 81
+     762:	12 e0       	ldi	r17, 0x02	; 2
+     764:	10 93 e9 01 	sts	0x01E9, r17	; 0x8001e9 <tim1irq_user_handler+0x1>
+     768:	00 93 e8 01 	sts	0x01E8, r16	; 0x8001e8 <tim1irq_user_handler>
+     76c:	9b c0       	rjmp	.+310    	; 0x8a4 <init_Systick_timer+0x306>
+     76e:	48 e0       	ldi	r20, 0x08	; 8
+     770:	c7 01       	movw	r24, r14
+     772:	b6 01       	movw	r22, r12
+     774:	97 de       	rcall	.-722    	; 0x4a4 <getprescaler>
+     776:	b8 2e       	mov	r11, r24
+     778:	85 bd       	out	0x25, r24	; 37
+     77a:	87 b7       	in	r24, 0x37	; 55
+     77c:	80 64       	ori	r24, 0x40	; 64
+     77e:	87 bf       	out	0x37, r24	; 55
+     780:	80 91 3c 01 	lds	r24, 0x013C	; 0x80013c <systick_interrupt_flag>
+     784:	84 60       	ori	r24, 0x04	; 4
+     786:	80 93 3c 01 	sts	0x013C, r24	; 0x80013c <systick_interrupt_flag>
+     78a:	a7 01       	movw	r20, r14
+     78c:	96 01       	movw	r18, r12
+     78e:	60 e0       	ldi	r22, 0x00	; 0
+     790:	74 e2       	ldi	r23, 0x24	; 36
+     792:	84 ef       	ldi	r24, 0xF4	; 244
+     794:	90 e0       	ldi	r25, 0x00	; 0
+     796:	34 d4       	rcall	.+2152   	; 0x1000 <__mulsi3>
+     798:	a5 d3       	rcall	.+1866   	; 0xee4 <__floatunsisf>
+     79a:	6b 01       	movw	r12, r22
+     79c:	7c 01       	movw	r14, r24
+     79e:	eb 2d       	mov	r30, r11
+     7a0:	f0 e0       	ldi	r31, 0x00	; 0
+     7a2:	ee 0f       	add	r30, r30
+     7a4:	ff 1f       	adc	r31, r31
+     7a6:	ec 0f       	add	r30, r28
+     7a8:	fd 1f       	adc	r31, r29
+     7aa:	21 81       	ldd	r18, Z+1	; 0x01
+     7ac:	32 81       	ldd	r19, Z+2	; 0x02
+     7ae:	88 ee       	ldi	r24, 0xE8	; 232
+     7b0:	93 e0       	ldi	r25, 0x03	; 3
+     7b2:	28 9f       	mul	r18, r24
+     7b4:	b0 01       	movw	r22, r0
+     7b6:	29 9f       	mul	r18, r25
+     7b8:	70 0d       	add	r23, r0
+     7ba:	38 9f       	mul	r19, r24
+     7bc:	70 0d       	add	r23, r0
+     7be:	11 24       	eor	r1, r1
+     7c0:	80 e0       	ldi	r24, 0x00	; 0
+     7c2:	90 e0       	ldi	r25, 0x00	; 0
+     7c4:	8f d3       	rcall	.+1822   	; 0xee4 <__floatunsisf>
+     7c6:	9b 01       	movw	r18, r22
+     7c8:	ac 01       	movw	r20, r24
+     7ca:	c7 01       	movw	r24, r14
+     7cc:	b6 01       	movw	r22, r12
+     7ce:	f6 d2       	rcall	.+1516   	; 0xdbc <__divsf3>
+     7d0:	5d d3       	rcall	.+1722   	; 0xe8c <__fixunssfsi>
+     7d2:	20 e0       	ldi	r18, 0x00	; 0
+     7d4:	31 e0       	ldi	r19, 0x01	; 1
+     7d6:	c9 01       	movw	r24, r18
+     7d8:	86 1b       	sub	r24, r22
+     7da:	97 0b       	sbc	r25, r23
+     7dc:	90 93 37 01 	sts	0x0137, r25	; 0x800137 <tcnt2_value+0x1>
+     7e0:	80 93 36 01 	sts	0x0136, r24	; 0x800136 <tcnt2_value>
+     7e4:	80 91 36 01 	lds	r24, 0x0136	; 0x800136 <tcnt2_value>
+     7e8:	90 91 37 01 	lds	r25, 0x0137	; 0x800137 <tcnt2_value+0x1>
+     7ec:	84 bd       	out	0x24, r24	; 36
+     7ee:	01 15       	cp	r16, r1
+     7f0:	11 05       	cpc	r17, r1
+     7f2:	11 f4       	brne	.+4      	; 0x7f8 <init_Systick_timer+0x25a>
+     7f4:	01 e5       	ldi	r16, 0x51	; 81
+     7f6:	12 e0       	ldi	r17, 0x02	; 2
+     7f8:	10 93 cf 01 	sts	0x01CF, r17	; 0x8001cf <tim2irq_user_handler+0x1>
+     7fc:	00 93 ce 01 	sts	0x01CE, r16	; 0x8001ce <tim2irq_user_handler>
+     800:	51 c0       	rjmp	.+162    	; 0x8a4 <init_Systick_timer+0x306>
+     802:	40 e1       	ldi	r20, 0x10	; 16
+     804:	c7 01       	movw	r24, r14
+     806:	b6 01       	movw	r22, r12
+     808:	4d de       	rcall	.-870    	; 0x4a4 <getprescaler>
+     80a:	b8 2e       	mov	r11, r24
+     80c:	10 92 8c 00 	sts	0x008C, r1	; 0x80008c <__TEXT_REGION_LENGTH__+0x7e008c>
+     810:	10 92 8b 00 	sts	0x008B, r1	; 0x80008b <__TEXT_REGION_LENGTH__+0x7e008b>
+     814:	80 93 8a 00 	sts	0x008A, r24	; 0x80008a <__TEXT_REGION_LENGTH__+0x7e008a>
+     818:	80 91 3c 01 	lds	r24, 0x013C	; 0x80013c <systick_interrupt_flag>
+     81c:	88 60       	ori	r24, 0x08	; 8
+     81e:	80 93 3c 01 	sts	0x013C, r24	; 0x80013c <systick_interrupt_flag>
+     822:	ed e7       	ldi	r30, 0x7D	; 125
+     824:	f0 e0       	ldi	r31, 0x00	; 0
+     826:	80 81       	ld	r24, Z
+     828:	84 60       	ori	r24, 0x04	; 4
+     82a:	80 83       	st	Z, r24
+     82c:	a7 01       	movw	r20, r14
+     82e:	96 01       	movw	r18, r12
+     830:	60 e0       	ldi	r22, 0x00	; 0
+     832:	74 e2       	ldi	r23, 0x24	; 36
+     834:	84 ef       	ldi	r24, 0xF4	; 244
+     836:	90 e0       	ldi	r25, 0x00	; 0
+     838:	e3 d3       	rcall	.+1990   	; 0x1000 <__mulsi3>
+     83a:	54 d3       	rcall	.+1704   	; 0xee4 <__floatunsisf>
+     83c:	6b 01       	movw	r12, r22
+     83e:	7c 01       	movw	r14, r24
+     840:	eb 2d       	mov	r30, r11
+     842:	f0 e0       	ldi	r31, 0x00	; 0
+     844:	ee 0f       	add	r30, r30
+     846:	ff 1f       	adc	r31, r31
+     848:	ec 0f       	add	r30, r28
+     84a:	fd 1f       	adc	r31, r29
+     84c:	21 81       	ldd	r18, Z+1	; 0x01
+     84e:	32 81       	ldd	r19, Z+2	; 0x02
+     850:	88 ee       	ldi	r24, 0xE8	; 232
+     852:	93 e0       	ldi	r25, 0x03	; 3
+     854:	28 9f       	mul	r18, r24
+     856:	b0 01       	movw	r22, r0
+     858:	29 9f       	mul	r18, r25
+     85a:	70 0d       	add	r23, r0
+     85c:	38 9f       	mul	r19, r24
+     85e:	70 0d       	add	r23, r0
+     860:	11 24       	eor	r1, r1
+     862:	80 e0       	ldi	r24, 0x00	; 0
+     864:	90 e0       	ldi	r25, 0x00	; 0
+     866:	3e d3       	rcall	.+1660   	; 0xee4 <__floatunsisf>
+     868:	9b 01       	movw	r18, r22
+     86a:	ac 01       	movw	r20, r24
+     86c:	c7 01       	movw	r24, r14
+     86e:	b6 01       	movw	r22, r12
+     870:	a5 d2       	rcall	.+1354   	; 0xdbc <__divsf3>
+     872:	0c d3       	rcall	.+1560   	; 0xe8c <__fixunssfsi>
+     874:	71 95       	neg	r23
+     876:	61 95       	neg	r22
+     878:	71 09       	sbc	r23, r1
+     87a:	70 93 35 01 	sts	0x0135, r23	; 0x800135 <__data_end+0x1>
+     87e:	60 93 34 01 	sts	0x0134, r22	; 0x800134 <__data_end>
+     882:	80 91 34 01 	lds	r24, 0x0134	; 0x800134 <__data_end>
+     886:	90 91 35 01 	lds	r25, 0x0135	; 0x800135 <__data_end+0x1>
+     88a:	90 93 89 00 	sts	0x0089, r25	; 0x800089 <__TEXT_REGION_LENGTH__+0x7e0089>
+     88e:	80 93 88 00 	sts	0x0088, r24	; 0x800088 <__TEXT_REGION_LENGTH__+0x7e0088>
+     892:	01 15       	cp	r16, r1
+     894:	11 05       	cpc	r17, r1
+     896:	11 f4       	brne	.+4      	; 0x89c <init_Systick_timer+0x2fe>
+     898:	01 e5       	ldi	r16, 0x51	; 81
+     89a:	12 e0       	ldi	r17, 0x02	; 2
+     89c:	10 93 df 01 	sts	0x01DF, r17	; 0x8001df <tim3irq_user_handler+0x1>
+     8a0:	00 93 de 01 	sts	0x01DE, r16	; 0x8001de <tim3irq_user_handler>
+     8a4:	a3 96       	adiw	r28, 0x23	; 35
+     8a6:	0f b6       	in	r0, 0x3f	; 63
+     8a8:	f8 94       	cli
+     8aa:	de bf       	out	0x3e, r29	; 62
+     8ac:	0f be       	out	0x3f, r0	; 63
+     8ae:	cd bf       	out	0x3d, r28	; 61
+     8b0:	df 91       	pop	r29
+     8b2:	cf 91       	pop	r28
+     8b4:	1f 91       	pop	r17
+     8b6:	0f 91       	pop	r16
+     8b8:	ff 90       	pop	r15
+     8ba:	ef 90       	pop	r14
+     8bc:	df 90       	pop	r13
+     8be:	cf 90       	pop	r12
+     8c0:	bf 90       	pop	r11
+     8c2:	08 95       	ret
 
-000008c6 <__vector_16>:
+000008c4 <__vector_16>:
 
 // Overflow interrupt Vectors
 
 #if defined_TIM0
 ISR(TIMER0_OVF_vect)
 {
-     8c6:	1f 92       	push	r1
-     8c8:	0f 92       	push	r0
-     8ca:	0f b6       	in	r0, 0x3f	; 63
-     8cc:	0f 92       	push	r0
-     8ce:	11 24       	eor	r1, r1
-     8d0:	0b b6       	in	r0, 0x3b	; 59
-     8d2:	0f 92       	push	r0
-     8d4:	2f 93       	push	r18
-     8d6:	3f 93       	push	r19
-     8d8:	4f 93       	push	r20
-     8da:	5f 93       	push	r21
-     8dc:	6f 93       	push	r22
-     8de:	7f 93       	push	r23
-     8e0:	8f 93       	push	r24
-     8e2:	9f 93       	push	r25
-     8e4:	af 93       	push	r26
-     8e6:	bf 93       	push	r27
-     8e8:	ef 93       	push	r30
-     8ea:	ff 93       	push	r31
+     8c4:	1f 92       	push	r1
+     8c6:	0f 92       	push	r0
+     8c8:	0f b6       	in	r0, 0x3f	; 63
+     8ca:	0f 92       	push	r0
+     8cc:	11 24       	eor	r1, r1
+     8ce:	0b b6       	in	r0, 0x3b	; 59
+     8d0:	0f 92       	push	r0
+     8d2:	2f 93       	push	r18
+     8d4:	3f 93       	push	r19
+     8d6:	4f 93       	push	r20
+     8d8:	5f 93       	push	r21
+     8da:	6f 93       	push	r22
+     8dc:	7f 93       	push	r23
+     8de:	8f 93       	push	r24
+     8e0:	9f 93       	push	r25
+     8e2:	af 93       	push	r26
+     8e4:	bf 93       	push	r27
+     8e6:	ef 93       	push	r30
+     8e8:	ff 93       	push	r31
 	if(Systick_in_Tim0) TCNT0 = tcnt0_value; // if used like systick it reload the value to the timer
-     8ec:	80 91 3c 01 	lds	r24, 0x013C	; 0x80013c <systick_interrupt_flag>
-     8f0:	80 ff       	sbrs	r24, 0
-     8f2:	05 c0       	rjmp	.+10     	; 0x8fe <__vector_16+0x38>
-     8f4:	80 91 3a 01 	lds	r24, 0x013A	; 0x80013a <tcnt0_value>
-     8f8:	90 91 3b 01 	lds	r25, 0x013B	; 0x80013b <tcnt0_value+0x1>
-     8fc:	82 bf       	out	0x32, r24	; 50
+     8ea:	80 91 3c 01 	lds	r24, 0x013C	; 0x80013c <systick_interrupt_flag>
+     8ee:	80 ff       	sbrs	r24, 0
+     8f0:	05 c0       	rjmp	.+10     	; 0x8fc <__vector_16+0x38>
+     8f2:	80 91 3a 01 	lds	r24, 0x013A	; 0x80013a <tcnt0_value>
+     8f6:	90 91 3b 01 	lds	r25, 0x013B	; 0x80013b <tcnt0_value+0x1>
+     8fa:	82 bf       	out	0x32, r24	; 50
 	(*tim0irq_user_handler)();
-     8fe:	e0 91 e4 01 	lds	r30, 0x01E4	; 0x8001e4 <tim0irq_user_handler>
-     902:	f0 91 e5 01 	lds	r31, 0x01E5	; 0x8001e5 <tim0irq_user_handler+0x1>
-     906:	09 95       	icall
+     8fc:	e0 91 e4 01 	lds	r30, 0x01E4	; 0x8001e4 <tim0irq_user_handler>
+     900:	f0 91 e5 01 	lds	r31, 0x01E5	; 0x8001e5 <tim0irq_user_handler+0x1>
+     904:	09 95       	icall
 }
-     908:	ff 91       	pop	r31
-     90a:	ef 91       	pop	r30
-     90c:	bf 91       	pop	r27
-     90e:	af 91       	pop	r26
-     910:	9f 91       	pop	r25
-     912:	8f 91       	pop	r24
-     914:	7f 91       	pop	r23
-     916:	6f 91       	pop	r22
-     918:	5f 91       	pop	r21
-     91a:	4f 91       	pop	r20
-     91c:	3f 91       	pop	r19
-     91e:	2f 91       	pop	r18
-     920:	0f 90       	pop	r0
-     922:	0b be       	out	0x3b, r0	; 59
-     924:	0f 90       	pop	r0
-     926:	0f be       	out	0x3f, r0	; 63
-     928:	0f 90       	pop	r0
-     92a:	1f 90       	pop	r1
-     92c:	18 95       	reti
+     906:	ff 91       	pop	r31
+     908:	ef 91       	pop	r30
+     90a:	bf 91       	pop	r27
+     90c:	af 91       	pop	r26
+     90e:	9f 91       	pop	r25
+     910:	8f 91       	pop	r24
+     912:	7f 91       	pop	r23
+     914:	6f 91       	pop	r22
+     916:	5f 91       	pop	r21
+     918:	4f 91       	pop	r20
+     91a:	3f 91       	pop	r19
+     91c:	2f 91       	pop	r18
+     91e:	0f 90       	pop	r0
+     920:	0b be       	out	0x3b, r0	; 59
+     922:	0f 90       	pop	r0
+     924:	0f be       	out	0x3f, r0	; 63
+     926:	0f 90       	pop	r0
+     928:	1f 90       	pop	r1
+     92a:	18 95       	reti
 
-0000092e <__vector_14>:
+0000092c <__vector_14>:
 #endif
 
 #if defined_TIM1
 ISR(TIMER1_OVF_vect)
 {
-     92e:	1f 92       	push	r1
-     930:	0f 92       	push	r0
-     932:	0f b6       	in	r0, 0x3f	; 63
-     934:	0f 92       	push	r0
-     936:	11 24       	eor	r1, r1
-     938:	0b b6       	in	r0, 0x3b	; 59
-     93a:	0f 92       	push	r0
-     93c:	2f 93       	push	r18
-     93e:	3f 93       	push	r19
-     940:	4f 93       	push	r20
-     942:	5f 93       	push	r21
-     944:	6f 93       	push	r22
-     946:	7f 93       	push	r23
-     948:	8f 93       	push	r24
-     94a:	9f 93       	push	r25
-     94c:	af 93       	push	r26
-     94e:	bf 93       	push	r27
-     950:	ef 93       	push	r30
-     952:	ff 93       	push	r31
+     92c:	1f 92       	push	r1
+     92e:	0f 92       	push	r0
+     930:	0f b6       	in	r0, 0x3f	; 63
+     932:	0f 92       	push	r0
+     934:	11 24       	eor	r1, r1
+     936:	0b b6       	in	r0, 0x3b	; 59
+     938:	0f 92       	push	r0
+     93a:	2f 93       	push	r18
+     93c:	3f 93       	push	r19
+     93e:	4f 93       	push	r20
+     940:	5f 93       	push	r21
+     942:	6f 93       	push	r22
+     944:	7f 93       	push	r23
+     946:	8f 93       	push	r24
+     948:	9f 93       	push	r25
+     94a:	af 93       	push	r26
+     94c:	bf 93       	push	r27
+     94e:	ef 93       	push	r30
+     950:	ff 93       	push	r31
 	if(Systick_in_Tim1) TCNT1 = tcnt1_value; // if used like systick it reload the value to the timer
-     954:	80 91 3c 01 	lds	r24, 0x013C	; 0x80013c <systick_interrupt_flag>
-     958:	81 ff       	sbrs	r24, 1
-     95a:	06 c0       	rjmp	.+12     	; 0x968 <__vector_14+0x3a>
-     95c:	80 91 38 01 	lds	r24, 0x0138	; 0x800138 <tcnt1_value>
-     960:	90 91 39 01 	lds	r25, 0x0139	; 0x800139 <tcnt1_value+0x1>
-     964:	9d bd       	out	0x2d, r25	; 45
-     966:	8c bd       	out	0x2c, r24	; 44
+     952:	80 91 3c 01 	lds	r24, 0x013C	; 0x80013c <systick_interrupt_flag>
+     956:	81 ff       	sbrs	r24, 1
+     958:	06 c0       	rjmp	.+12     	; 0x966 <__vector_14+0x3a>
+     95a:	80 91 38 01 	lds	r24, 0x0138	; 0x800138 <tcnt1_value>
+     95e:	90 91 39 01 	lds	r25, 0x0139	; 0x800139 <tcnt1_value+0x1>
+     962:	9d bd       	out	0x2d, r25	; 45
+     964:	8c bd       	out	0x2c, r24	; 44
 	(*tim1irq_user_handler)();
-     968:	e0 91 e8 01 	lds	r30, 0x01E8	; 0x8001e8 <tim1irq_user_handler>
-     96c:	f0 91 e9 01 	lds	r31, 0x01E9	; 0x8001e9 <tim1irq_user_handler+0x1>
-     970:	09 95       	icall
+     966:	e0 91 e8 01 	lds	r30, 0x01E8	; 0x8001e8 <tim1irq_user_handler>
+     96a:	f0 91 e9 01 	lds	r31, 0x01E9	; 0x8001e9 <tim1irq_user_handler+0x1>
+     96e:	09 95       	icall
 }
-     972:	ff 91       	pop	r31
-     974:	ef 91       	pop	r30
-     976:	bf 91       	pop	r27
-     978:	af 91       	pop	r26
-     97a:	9f 91       	pop	r25
-     97c:	8f 91       	pop	r24
-     97e:	7f 91       	pop	r23
-     980:	6f 91       	pop	r22
-     982:	5f 91       	pop	r21
-     984:	4f 91       	pop	r20
-     986:	3f 91       	pop	r19
-     988:	2f 91       	pop	r18
-     98a:	0f 90       	pop	r0
-     98c:	0b be       	out	0x3b, r0	; 59
-     98e:	0f 90       	pop	r0
-     990:	0f be       	out	0x3f, r0	; 63
-     992:	0f 90       	pop	r0
-     994:	1f 90       	pop	r1
-     996:	18 95       	reti
+     970:	ff 91       	pop	r31
+     972:	ef 91       	pop	r30
+     974:	bf 91       	pop	r27
+     976:	af 91       	pop	r26
+     978:	9f 91       	pop	r25
+     97a:	8f 91       	pop	r24
+     97c:	7f 91       	pop	r23
+     97e:	6f 91       	pop	r22
+     980:	5f 91       	pop	r21
+     982:	4f 91       	pop	r20
+     984:	3f 91       	pop	r19
+     986:	2f 91       	pop	r18
+     988:	0f 90       	pop	r0
+     98a:	0b be       	out	0x3b, r0	; 59
+     98c:	0f 90       	pop	r0
+     98e:	0f be       	out	0x3f, r0	; 63
+     990:	0f 90       	pop	r0
+     992:	1f 90       	pop	r1
+     994:	18 95       	reti
 
-00000998 <__vector_10>:
+00000996 <__vector_10>:
 #endif
 
 
 #if defined_TIM2
 ISR(TIMER2_OVF_vect)
 {
-     998:	1f 92       	push	r1
-     99a:	0f 92       	push	r0
-     99c:	0f b6       	in	r0, 0x3f	; 63
-     99e:	0f 92       	push	r0
-     9a0:	11 24       	eor	r1, r1
-     9a2:	0b b6       	in	r0, 0x3b	; 59
-     9a4:	0f 92       	push	r0
-     9a6:	2f 93       	push	r18
-     9a8:	3f 93       	push	r19
-     9aa:	4f 93       	push	r20
-     9ac:	5f 93       	push	r21
-     9ae:	6f 93       	push	r22
-     9b0:	7f 93       	push	r23
-     9b2:	8f 93       	push	r24
-     9b4:	9f 93       	push	r25
-     9b6:	af 93       	push	r26
-     9b8:	bf 93       	push	r27
-     9ba:	ef 93       	push	r30
-     9bc:	ff 93       	push	r31
+     996:	1f 92       	push	r1
+     998:	0f 92       	push	r0
+     99a:	0f b6       	in	r0, 0x3f	; 63
+     99c:	0f 92       	push	r0
+     99e:	11 24       	eor	r1, r1
+     9a0:	0b b6       	in	r0, 0x3b	; 59
+     9a2:	0f 92       	push	r0
+     9a4:	2f 93       	push	r18
+     9a6:	3f 93       	push	r19
+     9a8:	4f 93       	push	r20
+     9aa:	5f 93       	push	r21
+     9ac:	6f 93       	push	r22
+     9ae:	7f 93       	push	r23
+     9b0:	8f 93       	push	r24
+     9b2:	9f 93       	push	r25
+     9b4:	af 93       	push	r26
+     9b6:	bf 93       	push	r27
+     9b8:	ef 93       	push	r30
+     9ba:	ff 93       	push	r31
 	if(Systick_in_Tim2) TCNT2 = tcnt2_value; // if used like systick it reload the value to the timer
-     9be:	80 91 3c 01 	lds	r24, 0x013C	; 0x80013c <systick_interrupt_flag>
-     9c2:	82 ff       	sbrs	r24, 2
-     9c4:	05 c0       	rjmp	.+10     	; 0x9d0 <__vector_10+0x38>
-     9c6:	80 91 36 01 	lds	r24, 0x0136	; 0x800136 <tcnt2_value>
-     9ca:	90 91 37 01 	lds	r25, 0x0137	; 0x800137 <tcnt2_value+0x1>
-     9ce:	84 bd       	out	0x24, r24	; 36
+     9bc:	80 91 3c 01 	lds	r24, 0x013C	; 0x80013c <systick_interrupt_flag>
+     9c0:	82 ff       	sbrs	r24, 2
+     9c2:	05 c0       	rjmp	.+10     	; 0x9ce <__vector_10+0x38>
+     9c4:	80 91 36 01 	lds	r24, 0x0136	; 0x800136 <tcnt2_value>
+     9c8:	90 91 37 01 	lds	r25, 0x0137	; 0x800137 <tcnt2_value+0x1>
+     9cc:	84 bd       	out	0x24, r24	; 36
 	(*tim2irq_user_handler)();
-     9d0:	e0 91 ce 01 	lds	r30, 0x01CE	; 0x8001ce <tim2irq_user_handler>
-     9d4:	f0 91 cf 01 	lds	r31, 0x01CF	; 0x8001cf <tim2irq_user_handler+0x1>
-     9d8:	09 95       	icall
+     9ce:	e0 91 ce 01 	lds	r30, 0x01CE	; 0x8001ce <tim2irq_user_handler>
+     9d2:	f0 91 cf 01 	lds	r31, 0x01CF	; 0x8001cf <tim2irq_user_handler+0x1>
+     9d6:	09 95       	icall
 }
-     9da:	ff 91       	pop	r31
-     9dc:	ef 91       	pop	r30
-     9de:	bf 91       	pop	r27
-     9e0:	af 91       	pop	r26
-     9e2:	9f 91       	pop	r25
-     9e4:	8f 91       	pop	r24
-     9e6:	7f 91       	pop	r23
-     9e8:	6f 91       	pop	r22
-     9ea:	5f 91       	pop	r21
-     9ec:	4f 91       	pop	r20
-     9ee:	3f 91       	pop	r19
-     9f0:	2f 91       	pop	r18
-     9f2:	0f 90       	pop	r0
-     9f4:	0b be       	out	0x3b, r0	; 59
-     9f6:	0f 90       	pop	r0
-     9f8:	0f be       	out	0x3f, r0	; 63
-     9fa:	0f 90       	pop	r0
-     9fc:	1f 90       	pop	r1
-     9fe:	18 95       	reti
+     9d8:	ff 91       	pop	r31
+     9da:	ef 91       	pop	r30
+     9dc:	bf 91       	pop	r27
+     9de:	af 91       	pop	r26
+     9e0:	9f 91       	pop	r25
+     9e2:	8f 91       	pop	r24
+     9e4:	7f 91       	pop	r23
+     9e6:	6f 91       	pop	r22
+     9e8:	5f 91       	pop	r21
+     9ea:	4f 91       	pop	r20
+     9ec:	3f 91       	pop	r19
+     9ee:	2f 91       	pop	r18
+     9f0:	0f 90       	pop	r0
+     9f2:	0b be       	out	0x3b, r0	; 59
+     9f4:	0f 90       	pop	r0
+     9f6:	0f be       	out	0x3f, r0	; 63
+     9f8:	0f 90       	pop	r0
+     9fa:	1f 90       	pop	r1
+     9fc:	18 95       	reti
 
-00000a00 <__vector_29>:
+000009fe <__vector_29>:
 #endif
 
 
 #if defined_TIM3
 ISR(TIMER3_OVF_vect)
 {
-     a00:	1f 92       	push	r1
-     a02:	0f 92       	push	r0
-     a04:	0f b6       	in	r0, 0x3f	; 63
-     a06:	0f 92       	push	r0
-     a08:	11 24       	eor	r1, r1
-     a0a:	0b b6       	in	r0, 0x3b	; 59
-     a0c:	0f 92       	push	r0
-     a0e:	2f 93       	push	r18
-     a10:	3f 93       	push	r19
-     a12:	4f 93       	push	r20
-     a14:	5f 93       	push	r21
-     a16:	6f 93       	push	r22
-     a18:	7f 93       	push	r23
-     a1a:	8f 93       	push	r24
-     a1c:	9f 93       	push	r25
-     a1e:	af 93       	push	r26
-     a20:	bf 93       	push	r27
-     a22:	ef 93       	push	r30
-     a24:	ff 93       	push	r31
+     9fe:	1f 92       	push	r1
+     a00:	0f 92       	push	r0
+     a02:	0f b6       	in	r0, 0x3f	; 63
+     a04:	0f 92       	push	r0
+     a06:	11 24       	eor	r1, r1
+     a08:	0b b6       	in	r0, 0x3b	; 59
+     a0a:	0f 92       	push	r0
+     a0c:	2f 93       	push	r18
+     a0e:	3f 93       	push	r19
+     a10:	4f 93       	push	r20
+     a12:	5f 93       	push	r21
+     a14:	6f 93       	push	r22
+     a16:	7f 93       	push	r23
+     a18:	8f 93       	push	r24
+     a1a:	9f 93       	push	r25
+     a1c:	af 93       	push	r26
+     a1e:	bf 93       	push	r27
+     a20:	ef 93       	push	r30
+     a22:	ff 93       	push	r31
 	if(Systick_in_Tim3) TCNT3 = tcnt3_value; // if used like systick it reload the value to the timer
-     a26:	80 91 3c 01 	lds	r24, 0x013C	; 0x80013c <systick_interrupt_flag>
-     a2a:	83 ff       	sbrs	r24, 3
-     a2c:	08 c0       	rjmp	.+16     	; 0xa3e <__vector_29+0x3e>
-     a2e:	80 91 34 01 	lds	r24, 0x0134	; 0x800134 <__data_end>
-     a32:	90 91 35 01 	lds	r25, 0x0135	; 0x800135 <__data_end+0x1>
-     a36:	90 93 89 00 	sts	0x0089, r25	; 0x800089 <__TEXT_REGION_LENGTH__+0x7e0089>
-     a3a:	80 93 88 00 	sts	0x0088, r24	; 0x800088 <__TEXT_REGION_LENGTH__+0x7e0088>
+     a24:	80 91 3c 01 	lds	r24, 0x013C	; 0x80013c <systick_interrupt_flag>
+     a28:	83 ff       	sbrs	r24, 3
+     a2a:	08 c0       	rjmp	.+16     	; 0xa3c <__vector_29+0x3e>
+     a2c:	80 91 34 01 	lds	r24, 0x0134	; 0x800134 <__data_end>
+     a30:	90 91 35 01 	lds	r25, 0x0135	; 0x800135 <__data_end+0x1>
+     a34:	90 93 89 00 	sts	0x0089, r25	; 0x800089 <__TEXT_REGION_LENGTH__+0x7e0089>
+     a38:	80 93 88 00 	sts	0x0088, r24	; 0x800088 <__TEXT_REGION_LENGTH__+0x7e0088>
 	(*tim3irq_user_handler)();
-     a3e:	e0 91 de 01 	lds	r30, 0x01DE	; 0x8001de <tim3irq_user_handler>
-     a42:	f0 91 df 01 	lds	r31, 0x01DF	; 0x8001df <tim3irq_user_handler+0x1>
-     a46:	09 95       	icall
+     a3c:	e0 91 de 01 	lds	r30, 0x01DE	; 0x8001de <tim3irq_user_handler>
+     a40:	f0 91 df 01 	lds	r31, 0x01DF	; 0x8001df <tim3irq_user_handler+0x1>
+     a44:	09 95       	icall
 }
-     a48:	ff 91       	pop	r31
-     a4a:	ef 91       	pop	r30
-     a4c:	bf 91       	pop	r27
-     a4e:	af 91       	pop	r26
-     a50:	9f 91       	pop	r25
-     a52:	8f 91       	pop	r24
-     a54:	7f 91       	pop	r23
-     a56:	6f 91       	pop	r22
-     a58:	5f 91       	pop	r21
-     a5a:	4f 91       	pop	r20
-     a5c:	3f 91       	pop	r19
-     a5e:	2f 91       	pop	r18
-     a60:	0f 90       	pop	r0
-     a62:	0b be       	out	0x3b, r0	; 59
-     a64:	0f 90       	pop	r0
-     a66:	0f be       	out	0x3f, r0	; 63
-     a68:	0f 90       	pop	r0
-     a6a:	1f 90       	pop	r1
-     a6c:	18 95       	reti
+     a46:	ff 91       	pop	r31
+     a48:	ef 91       	pop	r30
+     a4a:	bf 91       	pop	r27
+     a4c:	af 91       	pop	r26
+     a4e:	9f 91       	pop	r25
+     a50:	8f 91       	pop	r24
+     a52:	7f 91       	pop	r23
+     a54:	6f 91       	pop	r22
+     a56:	5f 91       	pop	r21
+     a58:	4f 91       	pop	r20
+     a5a:	3f 91       	pop	r19
+     a5c:	2f 91       	pop	r18
+     a5e:	0f 90       	pop	r0
+     a60:	0b be       	out	0x3b, r0	; 59
+     a62:	0f 90       	pop	r0
+     a64:	0f be       	out	0x3f, r0	; 63
+     a66:	0f 90       	pop	r0
+     a68:	1f 90       	pop	r1
+     a6a:	18 95       	reti
 
-00000a6e <__vector_18>:
+00000a6c <__vector_18>:
     register char c;
 
     while ( (c = pgm_read_byte(progmem_s++)) )
       uart_putc(c);
 
 }/* uart_puts_p */
-     a6e:	1f 92       	push	r1
-     a70:	0f 92       	push	r0
-     a72:	0f b6       	in	r0, 0x3f	; 63
-     a74:	0f 92       	push	r0
-     a76:	11 24       	eor	r1, r1
-     a78:	0b b6       	in	r0, 0x3b	; 59
-     a7a:	0f 92       	push	r0
-     a7c:	2f 93       	push	r18
-     a7e:	8f 93       	push	r24
-     a80:	9f 93       	push	r25
-     a82:	ef 93       	push	r30
-     a84:	ff 93       	push	r31
-     a86:	8b b1       	in	r24, 0x0b	; 11
-     a88:	2c b1       	in	r18, 0x0c	; 12
-     a8a:	88 71       	andi	r24, 0x18	; 24
-     a8c:	e0 91 84 01 	lds	r30, 0x0184	; 0x800184 <UART_RxHead>
-     a90:	ef 5f       	subi	r30, 0xFF	; 255
-     a92:	ef 71       	andi	r30, 0x1F	; 31
-     a94:	90 91 83 01 	lds	r25, 0x0183	; 0x800183 <UART_RxTail>
-     a98:	e9 17       	cp	r30, r25
-     a9a:	39 f0       	breq	.+14     	; 0xaaa <__vector_18+0x3c>
-     a9c:	e0 93 84 01 	sts	0x0184, r30	; 0x800184 <UART_RxHead>
-     aa0:	f0 e0       	ldi	r31, 0x00	; 0
-     aa2:	e9 57       	subi	r30, 0x79	; 121
-     aa4:	fe 4f       	sbci	r31, 0xFE	; 254
-     aa6:	20 83       	st	Z, r18
-     aa8:	01 c0       	rjmp	.+2      	; 0xaac <__vector_18+0x3e>
-     aaa:	82 e0       	ldi	r24, 0x02	; 2
-     aac:	90 91 82 01 	lds	r25, 0x0182	; 0x800182 <UART_LastRxError>
-     ab0:	89 2b       	or	r24, r25
-     ab2:	80 93 82 01 	sts	0x0182, r24	; 0x800182 <UART_LastRxError>
-     ab6:	ff 91       	pop	r31
-     ab8:	ef 91       	pop	r30
-     aba:	9f 91       	pop	r25
-     abc:	8f 91       	pop	r24
-     abe:	2f 91       	pop	r18
-     ac0:	0f 90       	pop	r0
-     ac2:	0b be       	out	0x3b, r0	; 59
-     ac4:	0f 90       	pop	r0
-     ac6:	0f be       	out	0x3f, r0	; 63
-     ac8:	0f 90       	pop	r0
-     aca:	1f 90       	pop	r1
-     acc:	18 95       	reti
+     a6c:	1f 92       	push	r1
+     a6e:	0f 92       	push	r0
+     a70:	0f b6       	in	r0, 0x3f	; 63
+     a72:	0f 92       	push	r0
+     a74:	11 24       	eor	r1, r1
+     a76:	0b b6       	in	r0, 0x3b	; 59
+     a78:	0f 92       	push	r0
+     a7a:	2f 93       	push	r18
+     a7c:	8f 93       	push	r24
+     a7e:	9f 93       	push	r25
+     a80:	ef 93       	push	r30
+     a82:	ff 93       	push	r31
+     a84:	8b b1       	in	r24, 0x0b	; 11
+     a86:	2c b1       	in	r18, 0x0c	; 12
+     a88:	88 71       	andi	r24, 0x18	; 24
+     a8a:	e0 91 84 01 	lds	r30, 0x0184	; 0x800184 <UART_RxHead>
+     a8e:	ef 5f       	subi	r30, 0xFF	; 255
+     a90:	ef 71       	andi	r30, 0x1F	; 31
+     a92:	90 91 83 01 	lds	r25, 0x0183	; 0x800183 <UART_RxTail>
+     a96:	e9 17       	cp	r30, r25
+     a98:	39 f0       	breq	.+14     	; 0xaa8 <__vector_18+0x3c>
+     a9a:	e0 93 84 01 	sts	0x0184, r30	; 0x800184 <UART_RxHead>
+     a9e:	f0 e0       	ldi	r31, 0x00	; 0
+     aa0:	e9 57       	subi	r30, 0x79	; 121
+     aa2:	fe 4f       	sbci	r31, 0xFE	; 254
+     aa4:	20 83       	st	Z, r18
+     aa6:	01 c0       	rjmp	.+2      	; 0xaaa <__vector_18+0x3e>
+     aa8:	82 e0       	ldi	r24, 0x02	; 2
+     aaa:	90 91 82 01 	lds	r25, 0x0182	; 0x800182 <UART_LastRxError>
+     aae:	89 2b       	or	r24, r25
+     ab0:	80 93 82 01 	sts	0x0182, r24	; 0x800182 <UART_LastRxError>
+     ab4:	ff 91       	pop	r31
+     ab6:	ef 91       	pop	r30
+     ab8:	9f 91       	pop	r25
+     aba:	8f 91       	pop	r24
+     abc:	2f 91       	pop	r18
+     abe:	0f 90       	pop	r0
+     ac0:	0b be       	out	0x3b, r0	; 59
+     ac2:	0f 90       	pop	r0
+     ac4:	0f be       	out	0x3f, r0	; 63
+     ac6:	0f 90       	pop	r0
+     ac8:	1f 90       	pop	r1
+     aca:	18 95       	reti
 
-00000ace <__vector_19>:
-     ace:	1f 92       	push	r1
-     ad0:	0f 92       	push	r0
-     ad2:	0f b6       	in	r0, 0x3f	; 63
-     ad4:	0f 92       	push	r0
-     ad6:	11 24       	eor	r1, r1
-     ad8:	0b b6       	in	r0, 0x3b	; 59
-     ada:	0f 92       	push	r0
-     adc:	8f 93       	push	r24
-     ade:	9f 93       	push	r25
-     ae0:	ef 93       	push	r30
-     ae2:	ff 93       	push	r31
-     ae4:	90 91 86 01 	lds	r25, 0x0186	; 0x800186 <UART_TxHead>
-     ae8:	80 91 85 01 	lds	r24, 0x0185	; 0x800185 <UART_TxTail>
-     aec:	98 17       	cp	r25, r24
-     aee:	61 f0       	breq	.+24     	; 0xb08 <__vector_19+0x3a>
-     af0:	e0 91 85 01 	lds	r30, 0x0185	; 0x800185 <UART_TxTail>
-     af4:	ef 5f       	subi	r30, 0xFF	; 255
-     af6:	ef 71       	andi	r30, 0x1F	; 31
-     af8:	e0 93 85 01 	sts	0x0185, r30	; 0x800185 <UART_TxTail>
-     afc:	f0 e0       	ldi	r31, 0x00	; 0
-     afe:	e9 55       	subi	r30, 0x59	; 89
-     b00:	fe 4f       	sbci	r31, 0xFE	; 254
-     b02:	80 81       	ld	r24, Z
-     b04:	8c b9       	out	0x0c, r24	; 12
-     b06:	01 c0       	rjmp	.+2      	; 0xb0a <__vector_19+0x3c>
-     b08:	55 98       	cbi	0x0a, 5	; 10
-     b0a:	ff 91       	pop	r31
-     b0c:	ef 91       	pop	r30
-     b0e:	9f 91       	pop	r25
-     b10:	8f 91       	pop	r24
-     b12:	0f 90       	pop	r0
-     b14:	0b be       	out	0x3b, r0	; 59
-     b16:	0f 90       	pop	r0
-     b18:	0f be       	out	0x3f, r0	; 63
-     b1a:	0f 90       	pop	r0
-     b1c:	1f 90       	pop	r1
-     b1e:	18 95       	reti
+00000acc <__vector_19>:
+     acc:	1f 92       	push	r1
+     ace:	0f 92       	push	r0
+     ad0:	0f b6       	in	r0, 0x3f	; 63
+     ad2:	0f 92       	push	r0
+     ad4:	11 24       	eor	r1, r1
+     ad6:	0b b6       	in	r0, 0x3b	; 59
+     ad8:	0f 92       	push	r0
+     ada:	8f 93       	push	r24
+     adc:	9f 93       	push	r25
+     ade:	ef 93       	push	r30
+     ae0:	ff 93       	push	r31
+     ae2:	90 91 86 01 	lds	r25, 0x0186	; 0x800186 <UART_TxHead>
+     ae6:	80 91 85 01 	lds	r24, 0x0185	; 0x800185 <UART_TxTail>
+     aea:	98 17       	cp	r25, r24
+     aec:	61 f0       	breq	.+24     	; 0xb06 <__vector_19+0x3a>
+     aee:	e0 91 85 01 	lds	r30, 0x0185	; 0x800185 <UART_TxTail>
+     af2:	ef 5f       	subi	r30, 0xFF	; 255
+     af4:	ef 71       	andi	r30, 0x1F	; 31
+     af6:	e0 93 85 01 	sts	0x0185, r30	; 0x800185 <UART_TxTail>
+     afa:	f0 e0       	ldi	r31, 0x00	; 0
+     afc:	e9 55       	subi	r30, 0x59	; 89
+     afe:	fe 4f       	sbci	r31, 0xFE	; 254
+     b00:	80 81       	ld	r24, Z
+     b02:	8c b9       	out	0x0c, r24	; 12
+     b04:	01 c0       	rjmp	.+2      	; 0xb08 <__vector_19+0x3c>
+     b06:	55 98       	cbi	0x0a, 5	; 10
+     b08:	ff 91       	pop	r31
+     b0a:	ef 91       	pop	r30
+     b0c:	9f 91       	pop	r25
+     b0e:	8f 91       	pop	r24
+     b10:	0f 90       	pop	r0
+     b12:	0b be       	out	0x3b, r0	; 59
+     b14:	0f 90       	pop	r0
+     b16:	0f be       	out	0x3f, r0	; 63
+     b18:	0f 90       	pop	r0
+     b1a:	1f 90       	pop	r1
+     b1c:	18 95       	reti
 
-00000b20 <__vector_30>:
+00000b1e <__vector_30>:
 ISR(UART1_RECEIVE_INTERRUPT)
 /*************************************************************************
 Function: UART1 Receive Complete interrupt
 Purpose:  called when the UART1 has received a character
 **************************************************************************/
 {
-     b20:	1f 92       	push	r1
-     b22:	0f 92       	push	r0
-     b24:	0f b6       	in	r0, 0x3f	; 63
-     b26:	0f 92       	push	r0
-     b28:	11 24       	eor	r1, r1
-     b2a:	0b b6       	in	r0, 0x3b	; 59
-     b2c:	0f 92       	push	r0
-     b2e:	2f 93       	push	r18
-     b30:	8f 93       	push	r24
-     b32:	9f 93       	push	r25
-     b34:	ef 93       	push	r30
-     b36:	ff 93       	push	r31
+     b1e:	1f 92       	push	r1
+     b20:	0f 92       	push	r0
+     b22:	0f b6       	in	r0, 0x3f	; 63
+     b24:	0f 92       	push	r0
+     b26:	11 24       	eor	r1, r1
+     b28:	0b b6       	in	r0, 0x3b	; 59
+     b2a:	0f 92       	push	r0
+     b2c:	2f 93       	push	r18
+     b2e:	8f 93       	push	r24
+     b30:	9f 93       	push	r25
+     b32:	ef 93       	push	r30
+     b34:	ff 93       	push	r31
     unsigned char usr;
     unsigned char lastRxError;
 
 
     /* read UART status register and UART data register */
     usr  = UART1_STATUS;
-     b38:	80 91 9b 00 	lds	r24, 0x009B	; 0x80009b <__TEXT_REGION_LENGTH__+0x7e009b>
+     b36:	80 91 9b 00 	lds	r24, 0x009B	; 0x80009b <__TEXT_REGION_LENGTH__+0x7e009b>
     data = UART1_DATA;
-     b3c:	20 91 9c 00 	lds	r18, 0x009C	; 0x80009c <__TEXT_REGION_LENGTH__+0x7e009c>
+     b3a:	20 91 9c 00 	lds	r18, 0x009C	; 0x80009c <__TEXT_REGION_LENGTH__+0x7e009c>
 
     /* */
     lastRxError = (usr & (_BV(FE1)|_BV(DOR1)) );
-     b40:	88 71       	andi	r24, 0x18	; 24
+     b3e:	88 71       	andi	r24, 0x18	; 24
 
     /* calculate buffer index */
     tmphead = ( UART1_RxHead + 1) & UART_RX_BUFFER_MASK;
-     b42:	e0 91 3f 01 	lds	r30, 0x013F	; 0x80013f <UART1_RxHead>
-     b46:	ef 5f       	subi	r30, 0xFF	; 255
-     b48:	ef 71       	andi	r30, 0x1F	; 31
+     b40:	e0 91 3f 01 	lds	r30, 0x013F	; 0x80013f <UART1_RxHead>
+     b44:	ef 5f       	subi	r30, 0xFF	; 255
+     b46:	ef 71       	andi	r30, 0x1F	; 31
 
     if ( tmphead == UART1_RxTail ) {
-     b4a:	90 91 3e 01 	lds	r25, 0x013E	; 0x80013e <UART1_RxTail>
-     b4e:	e9 17       	cp	r30, r25
-     b50:	39 f0       	breq	.+14     	; 0xb60 <__vector_30+0x40>
+     b48:	90 91 3e 01 	lds	r25, 0x013E	; 0x80013e <UART1_RxTail>
+     b4c:	e9 17       	cp	r30, r25
+     b4e:	39 f0       	breq	.+14     	; 0xb5e <__vector_30+0x40>
         /* error: receive buffer overflow */
         lastRxError = UART_BUFFER_OVERFLOW >> 8;
     }else{
         /* store new index */
         UART1_RxHead = tmphead;
-     b52:	e0 93 3f 01 	sts	0x013F, r30	; 0x80013f <UART1_RxHead>
+     b50:	e0 93 3f 01 	sts	0x013F, r30	; 0x80013f <UART1_RxHead>
         /* store received data in buffer */
         UART1_RxBuf[tmphead] = data;
-     b56:	f0 e0       	ldi	r31, 0x00	; 0
-     b58:	ee 5b       	subi	r30, 0xBE	; 190
-     b5a:	fe 4f       	sbci	r31, 0xFE	; 254
-     b5c:	20 83       	st	Z, r18
-     b5e:	01 c0       	rjmp	.+2      	; 0xb62 <__vector_30+0x42>
+     b54:	f0 e0       	ldi	r31, 0x00	; 0
+     b56:	ee 5b       	subi	r30, 0xBE	; 190
+     b58:	fe 4f       	sbci	r31, 0xFE	; 254
+     b5a:	20 83       	st	Z, r18
+     b5c:	01 c0       	rjmp	.+2      	; 0xb60 <__vector_30+0x42>
     /* calculate buffer index */
     tmphead = ( UART1_RxHead + 1) & UART_RX_BUFFER_MASK;
 
     if ( tmphead == UART1_RxTail ) {
         /* error: receive buffer overflow */
         lastRxError = UART_BUFFER_OVERFLOW >> 8;
-     b60:	82 e0       	ldi	r24, 0x02	; 2
+     b5e:	82 e0       	ldi	r24, 0x02	; 2
         /* store new index */
         UART1_RxHead = tmphead;
         /* store received data in buffer */
         UART1_RxBuf[tmphead] = data;
     }
     UART1_LastRxError |= lastRxError;
-     b62:	90 91 3d 01 	lds	r25, 0x013D	; 0x80013d <UART1_LastRxError>
-     b66:	89 2b       	or	r24, r25
-     b68:	80 93 3d 01 	sts	0x013D, r24	; 0x80013d <UART1_LastRxError>
+     b60:	90 91 3d 01 	lds	r25, 0x013D	; 0x80013d <UART1_LastRxError>
+     b64:	89 2b       	or	r24, r25
+     b66:	80 93 3d 01 	sts	0x013D, r24	; 0x80013d <UART1_LastRxError>
 }
-     b6c:	ff 91       	pop	r31
-     b6e:	ef 91       	pop	r30
-     b70:	9f 91       	pop	r25
-     b72:	8f 91       	pop	r24
-     b74:	2f 91       	pop	r18
-     b76:	0f 90       	pop	r0
-     b78:	0b be       	out	0x3b, r0	; 59
-     b7a:	0f 90       	pop	r0
-     b7c:	0f be       	out	0x3f, r0	; 63
-     b7e:	0f 90       	pop	r0
-     b80:	1f 90       	pop	r1
-     b82:	18 95       	reti
+     b6a:	ff 91       	pop	r31
+     b6c:	ef 91       	pop	r30
+     b6e:	9f 91       	pop	r25
+     b70:	8f 91       	pop	r24
+     b72:	2f 91       	pop	r18
+     b74:	0f 90       	pop	r0
+     b76:	0b be       	out	0x3b, r0	; 59
+     b78:	0f 90       	pop	r0
+     b7a:	0f be       	out	0x3f, r0	; 63
+     b7c:	0f 90       	pop	r0
+     b7e:	1f 90       	pop	r1
+     b80:	18 95       	reti
 
-00000b84 <__vector_31>:
+00000b82 <__vector_31>:
 ISR(UART1_TRANSMIT_INTERRUPT)
 /*************************************************************************
 Function: UART1 Data Register Empty interrupt
 Purpose:  called when the UART1 is ready to transmit the next byte
 **************************************************************************/
 {
-     b84:	1f 92       	push	r1
-     b86:	0f 92       	push	r0
-     b88:	0f b6       	in	r0, 0x3f	; 63
-     b8a:	0f 92       	push	r0
-     b8c:	11 24       	eor	r1, r1
-     b8e:	0b b6       	in	r0, 0x3b	; 59
-     b90:	0f 92       	push	r0
-     b92:	8f 93       	push	r24
-     b94:	9f 93       	push	r25
-     b96:	ef 93       	push	r30
-     b98:	ff 93       	push	r31
+     b82:	1f 92       	push	r1
+     b84:	0f 92       	push	r0
+     b86:	0f b6       	in	r0, 0x3f	; 63
+     b88:	0f 92       	push	r0
+     b8a:	11 24       	eor	r1, r1
+     b8c:	0b b6       	in	r0, 0x3b	; 59
+     b8e:	0f 92       	push	r0
+     b90:	8f 93       	push	r24
+     b92:	9f 93       	push	r25
+     b94:	ef 93       	push	r30
+     b96:	ff 93       	push	r31
     unsigned char tmptail;
 
 
     if ( UART1_TxHead != UART1_TxTail) {
-     b9a:	90 91 41 01 	lds	r25, 0x0141	; 0x800141 <UART1_TxHead>
-     b9e:	80 91 40 01 	lds	r24, 0x0140	; 0x800140 <UART1_TxTail>
-     ba2:	98 17       	cp	r25, r24
-     ba4:	69 f0       	breq	.+26     	; 0xbc0 <__vector_31+0x3c>
+     b98:	90 91 41 01 	lds	r25, 0x0141	; 0x800141 <UART1_TxHead>
+     b9c:	80 91 40 01 	lds	r24, 0x0140	; 0x800140 <UART1_TxTail>
+     ba0:	98 17       	cp	r25, r24
+     ba2:	69 f0       	breq	.+26     	; 0xbbe <__vector_31+0x3c>
         /* calculate and store new buffer index */
         tmptail = (UART1_TxTail + 1) & UART_TX_BUFFER_MASK;
-     ba6:	e0 91 40 01 	lds	r30, 0x0140	; 0x800140 <UART1_TxTail>
-     baa:	ef 5f       	subi	r30, 0xFF	; 255
-     bac:	ef 71       	andi	r30, 0x1F	; 31
+     ba4:	e0 91 40 01 	lds	r30, 0x0140	; 0x800140 <UART1_TxTail>
+     ba8:	ef 5f       	subi	r30, 0xFF	; 255
+     baa:	ef 71       	andi	r30, 0x1F	; 31
         UART1_TxTail = tmptail;
-     bae:	e0 93 40 01 	sts	0x0140, r30	; 0x800140 <UART1_TxTail>
+     bac:	e0 93 40 01 	sts	0x0140, r30	; 0x800140 <UART1_TxTail>
         /* get one byte from buffer and write it to UART */
         UART1_DATA = UART1_TxBuf[tmptail];  /* start transmission */
-     bb2:	f0 e0       	ldi	r31, 0x00	; 0
-     bb4:	ee 59       	subi	r30, 0x9E	; 158
-     bb6:	fe 4f       	sbci	r31, 0xFE	; 254
-     bb8:	80 81       	ld	r24, Z
-     bba:	80 93 9c 00 	sts	0x009C, r24	; 0x80009c <__TEXT_REGION_LENGTH__+0x7e009c>
-     bbe:	05 c0       	rjmp	.+10     	; 0xbca <__vector_31+0x46>
+     bb0:	f0 e0       	ldi	r31, 0x00	; 0
+     bb2:	ee 59       	subi	r30, 0x9E	; 158
+     bb4:	fe 4f       	sbci	r31, 0xFE	; 254
+     bb6:	80 81       	ld	r24, Z
+     bb8:	80 93 9c 00 	sts	0x009C, r24	; 0x80009c <__TEXT_REGION_LENGTH__+0x7e009c>
+     bbc:	05 c0       	rjmp	.+10     	; 0xbc8 <__vector_31+0x46>
     }else{
         /* tx buffer empty, disable UDRE interrupt */
         UART1_CONTROL &= ~_BV(UART1_UDRIE);
-     bc0:	ea e9       	ldi	r30, 0x9A	; 154
-     bc2:	f0 e0       	ldi	r31, 0x00	; 0
-     bc4:	80 81       	ld	r24, Z
-     bc6:	8f 7d       	andi	r24, 0xDF	; 223
-     bc8:	80 83       	st	Z, r24
+     bbe:	ea e9       	ldi	r30, 0x9A	; 154
+     bc0:	f0 e0       	ldi	r31, 0x00	; 0
+     bc2:	80 81       	ld	r24, Z
+     bc4:	8f 7d       	andi	r24, 0xDF	; 223
+     bc6:	80 83       	st	Z, r24
     }
 }
-     bca:	ff 91       	pop	r31
-     bcc:	ef 91       	pop	r30
-     bce:	9f 91       	pop	r25
-     bd0:	8f 91       	pop	r24
-     bd2:	0f 90       	pop	r0
-     bd4:	0b be       	out	0x3b, r0	; 59
-     bd6:	0f 90       	pop	r0
-     bd8:	0f be       	out	0x3f, r0	; 63
-     bda:	0f 90       	pop	r0
-     bdc:	1f 90       	pop	r1
-     bde:	18 95       	reti
+     bc8:	ff 91       	pop	r31
+     bca:	ef 91       	pop	r30
+     bcc:	9f 91       	pop	r25
+     bce:	8f 91       	pop	r24
+     bd0:	0f 90       	pop	r0
+     bd2:	0b be       	out	0x3b, r0	; 59
+     bd4:	0f 90       	pop	r0
+     bd6:	0f be       	out	0x3f, r0	; 63
+     bd8:	0f 90       	pop	r0
+     bda:	1f 90       	pop	r1
+     bdc:	18 95       	reti
 
-00000be0 <mySystick>:
+00000bde <mySystick>:
 	eeprom_write_byte(&eepromc, memo);
 	return;
 }
 
  void mySystick(void){
  	 tiempo += 1;
-     be0:	80 91 c7 01 	lds	r24, 0x01C7	; 0x8001c7 <tiempo>
-     be4:	8f 5f       	subi	r24, 0xFF	; 255
-     be6:	80 93 c7 01 	sts	0x01C7, r24	; 0x8001c7 <tiempo>
-     bea:	08 95       	ret
+     bde:	80 91 c7 01 	lds	r24, 0x01C7	; 0x8001c7 <tiempo>
+     be2:	8f 5f       	subi	r24, 0xFF	; 255
+     be4:	80 93 c7 01 	sts	0x01C7, r24	; 0x8001c7 <tiempo>
+     be8:	08 95       	ret
 
-00000bec <init_mcu>:
+00000bea <init_mcu>:
 #include "lib.h"
 
 void init_mcu(void){
-     bec:	cf 93       	push	r28
-     bee:	df 93       	push	r29
-     bf0:	cd b7       	in	r28, 0x3d	; 61
-     bf2:	de b7       	in	r29, 0x3e	; 62
-     bf4:	27 97       	sbiw	r28, 0x07	; 7
-     bf6:	0f b6       	in	r0, 0x3f	; 63
-     bf8:	f8 94       	cli
-     bfa:	de bf       	out	0x3e, r29	; 62
-     bfc:	0f be       	out	0x3f, r0	; 63
-     bfe:	cd bf       	out	0x3d, r28	; 61
+     bea:	cf 93       	push	r28
+     bec:	df 93       	push	r29
+     bee:	cd b7       	in	r28, 0x3d	; 61
+     bf0:	de b7       	in	r29, 0x3e	; 62
+     bf2:	27 97       	sbiw	r28, 0x07	; 7
+     bf4:	0f b6       	in	r0, 0x3f	; 63
+     bf6:	f8 94       	cli
+     bf8:	de bf       	out	0x3e, r29	; 62
+     bfa:	0f be       	out	0x3f, r0	; 63
+     bfc:	cd bf       	out	0x3d, r28	; 61
 	GpioInitStructure_AVR puerto;
 	
 	puerto.port = PORT_A;
 	puerto.modo = avr_GPIO_mode_Output;
-	puerto.pines = RELAY | avr_GPIO_PIN_3;
+	puerto.pines = RELAY;
 	init_gpio(puerto);
-     c00:	60 e0       	ldi	r22, 0x00	; 0
-     c02:	71 e0       	ldi	r23, 0x01	; 1
-     c04:	89 e0       	ldi	r24, 0x09	; 9
-     c06:	f2 db       	rcall	.-2076   	; 0x3ec <init_gpio>
+     bfe:	60 e0       	ldi	r22, 0x00	; 0
+     c00:	71 e0       	ldi	r23, 0x01	; 1
+     c02:	81 e0       	ldi	r24, 0x01	; 1
+     c04:	f2 db       	rcall	.-2076   	; 0x3ea <init_gpio>
 	
 	puerto.port = PORT_A;
 	puerto.modo = avr_GPIO_mode_Input;
 	puerto.pines = PUERTA | BOTON;
 	init_gpio(puerto);
-     c08:	60 e0       	ldi	r22, 0x00	; 0
-     c0a:	70 e0       	ldi	r23, 0x00	; 0
-     c0c:	86 e0       	ldi	r24, 0x06	; 6
-     c0e:	ee db       	rcall	.-2084   	; 0x3ec <init_gpio>
+     c06:	60 e0       	ldi	r22, 0x00	; 0
+     c08:	70 e0       	ldi	r23, 0x00	; 0
+     c0a:	86 e0       	ldi	r24, 0x06	; 6
+     c0c:	ee db       	rcall	.-2084   	; 0x3ea <init_gpio>
 	
 	SystickInitStructure_AVR base;
 	base.time_ms = 1000;	//intervalos de 1 seg
-     c10:	88 ee       	ldi	r24, 0xE8	; 232
-     c12:	38 2f       	mov	r19, r24
-     c14:	8a 83       	std	Y+2, r24	; 0x02
-     c16:	83 e0       	ldi	r24, 0x03	; 3
-     c18:	8b 83       	std	Y+3, r24	; 0x03
-     c1a:	1c 82       	std	Y+4, r1	; 0x04
-     c1c:	1d 82       	std	Y+5, r1	; 0x05
+     c0e:	88 ee       	ldi	r24, 0xE8	; 232
+     c10:	38 2f       	mov	r19, r24
+     c12:	8a 83       	std	Y+2, r24	; 0x02
+     c14:	83 e0       	ldi	r24, 0x03	; 3
+     c16:	8b 83       	std	Y+3, r24	; 0x03
+     c18:	1c 82       	std	Y+4, r1	; 0x04
+     c1a:	1d 82       	std	Y+5, r1	; 0x05
 	base.timernumber = avr_TIM1;
-     c1e:	81 e0       	ldi	r24, 0x01	; 1
-     c20:	89 83       	std	Y+1, r24	; 0x01
+     c1c:	81 e0       	ldi	r24, 0x01	; 1
+     c1e:	89 83       	std	Y+1, r24	; 0x01
 	base.avr_systick_handler = mySystick;
-     c22:	80 ef       	ldi	r24, 0xF0	; 240
-     c24:	95 e0       	ldi	r25, 0x05	; 5
-     c26:	78 2f       	mov	r23, r24
-     c28:	9f 83       	std	Y+7, r25	; 0x07
-     c2a:	8e 83       	std	Y+6, r24	; 0x06
+     c20:	8f ee       	ldi	r24, 0xEF	; 239
+     c22:	95 e0       	ldi	r25, 0x05	; 5
+     c24:	78 2f       	mov	r23, r24
+     c26:	9f 83       	std	Y+7, r25	; 0x07
+     c28:	8e 83       	std	Y+6, r24	; 0x06
 	init_Systick_timer(base);
-     c2c:	21 e0       	ldi	r18, 0x01	; 1
-     c2e:	43 e0       	ldi	r20, 0x03	; 3
-     c30:	50 e0       	ldi	r21, 0x00	; 0
-     c32:	60 e0       	ldi	r22, 0x00	; 0
-     c34:	8f 81       	ldd	r24, Y+7	; 0x07
-     c36:	b4 dc       	rcall	.-1688   	; 0x5a0 <init_Systick_timer>
+     c2a:	21 e0       	ldi	r18, 0x01	; 1
+     c2c:	43 e0       	ldi	r20, 0x03	; 3
+     c2e:	50 e0       	ldi	r21, 0x00	; 0
+     c30:	60 e0       	ldi	r22, 0x00	; 0
+     c32:	8f 81       	ldd	r24, Y+7	; 0x07
+     c34:	b4 dc       	rcall	.-1688   	; 0x59e <init_Systick_timer>
 
 	sei();
-     c38:	78 94       	sei
+     c36:	78 94       	sei
 }
-     c3a:	27 96       	adiw	r28, 0x07	; 7
-     c3c:	0f b6       	in	r0, 0x3f	; 63
-     c3e:	f8 94       	cli
-     c40:	de bf       	out	0x3e, r29	; 62
-     c42:	0f be       	out	0x3f, r0	; 63
-     c44:	cd bf       	out	0x3d, r28	; 61
-     c46:	df 91       	pop	r29
-     c48:	cf 91       	pop	r28
-     c4a:	08 95       	ret
+     c38:	27 96       	adiw	r28, 0x07	; 7
+     c3a:	0f b6       	in	r0, 0x3f	; 63
+     c3c:	f8 94       	cli
+     c3e:	de bf       	out	0x3e, r29	; 62
+     c40:	0f be       	out	0x3f, r0	; 63
+     c42:	cd bf       	out	0x3d, r28	; 61
+     c44:	df 91       	pop	r29
+     c46:	cf 91       	pop	r28
+     c48:	08 95       	ret
 
-00000c4c <inicio>:
+00000c4a <inicio>:
 
 alarma_t inicio(void){
-     c4c:	cf 93       	push	r28
-     c4e:	df 93       	push	r29
-     c50:	00 d0       	rcall	.+0      	; 0xc52 <inicio+0x6>
-     c52:	00 d0       	rcall	.+0      	; 0xc54 <inicio+0x8>
-     c54:	00 d0       	rcall	.+0      	; 0xc56 <inicio+0xa>
-     c56:	cd b7       	in	r28, 0x3d	; 61
-     c58:	de b7       	in	r29, 0x3e	; 62
-	//alarma.memoria = 1;
+     c4a:	cf 93       	push	r28
+     c4c:	df 93       	push	r29
+     c4e:	00 d0       	rcall	.+0      	; 0xc50 <inicio+0x6>
+     c50:	00 d0       	rcall	.+0      	; 0xc52 <inicio+0x8>
+     c52:	00 d0       	rcall	.+0      	; 0xc54 <inicio+0xa>
+     c54:	cd b7       	in	r28, 0x3d	; 61
+     c56:	de b7       	in	r29, 0x3e	; 62
+	alarma.estado = 0;
 	alarma.puerta = 0;
 	alarma.relay = 0;
 	alarma.timer=0;
 
 	return alarma;
-     c5a:	3a 81       	ldd	r19, Y+2	; 0x02
+     c58:	3a 81       	ldd	r19, Y+2	; 0x02
 }
-     c5c:	20 e0       	ldi	r18, 0x00	; 0
-     c5e:	40 e0       	ldi	r20, 0x00	; 0
-     c60:	50 e0       	ldi	r21, 0x00	; 0
-     c62:	60 e0       	ldi	r22, 0x00	; 0
-     c64:	70 e0       	ldi	r23, 0x00	; 0
-     c66:	80 e0       	ldi	r24, 0x00	; 0
-     c68:	90 e0       	ldi	r25, 0x00	; 0
-     c6a:	26 96       	adiw	r28, 0x06	; 6
-     c6c:	0f b6       	in	r0, 0x3f	; 63
-     c6e:	f8 94       	cli
-     c70:	de bf       	out	0x3e, r29	; 62
-     c72:	0f be       	out	0x3f, r0	; 63
-     c74:	cd bf       	out	0x3d, r28	; 61
-     c76:	df 91       	pop	r29
-     c78:	cf 91       	pop	r28
-     c7a:	08 95       	ret
+     c5a:	20 e0       	ldi	r18, 0x00	; 0
+     c5c:	40 e0       	ldi	r20, 0x00	; 0
+     c5e:	50 e0       	ldi	r21, 0x00	; 0
+     c60:	60 e0       	ldi	r22, 0x00	; 0
+     c62:	70 e0       	ldi	r23, 0x00	; 0
+     c64:	80 e0       	ldi	r24, 0x00	; 0
+     c66:	90 e0       	ldi	r25, 0x00	; 0
+     c68:	26 96       	adiw	r28, 0x06	; 6
+     c6a:	0f b6       	in	r0, 0x3f	; 63
+     c6c:	f8 94       	cli
+     c6e:	de bf       	out	0x3e, r29	; 62
+     c70:	0f be       	out	0x3f, r0	; 63
+     c72:	cd bf       	out	0x3d, r28	; 61
+     c74:	df 91       	pop	r29
+     c76:	cf 91       	pop	r28
+     c78:	08 95       	ret
 
-00000c7c <f_memoria>:
+00000c7a <f_memoria>:
 
 char f_memoria(void){
 	uint8_t memo = 1;
 	memo = eeprom_read_byte(&eepromc);
-     c7c:	80 e0       	ldi	r24, 0x00	; 0
-     c7e:	90 e0       	ldi	r25, 0x00	; 0
-     c80:	24 c2       	rjmp	.+1096   	; 0x10ca <eeprom_read_byte>
+     c7a:	80 e0       	ldi	r24, 0x00	; 0
+     c7c:	90 e0       	ldi	r25, 0x00	; 0
+     c7e:	13 c2       	rjmp	.+1062   	; 0x10a6 <eeprom_read_byte>
 	return memo;
 }
-     c82:	08 95       	ret
+     c80:	08 95       	ret
 
-00000c84 <f_bloqueo>:
+00000c82 <f_bloqueo>:
+
 char f_bloqueo(void){
-	//alarma.relay = 1;
-	//alarma.memoria = 1;
 	char boton;
-	//set_pin(avr_GPIO_A, RELAY);
-	avr_GPIOA_OUT_0 = 1;	//relay == 1
-     c84:	d8 9a       	sbi	0x1b, 0	; 27
+	//set_pin(avr_GPIO_A, RELAY); esta macro me daba errores asi que la cambié
+	avr_GPIOA_OUT_0 = 1;	//relay = 1
+     c82:	d8 9a       	sbi	0x1b, 0	; 27
 	char memo=1;
 	eeprom_write_byte(&eepromc, memo);
-     c86:	61 e0       	ldi	r22, 0x01	; 1
-     c88:	80 e0       	ldi	r24, 0x00	; 0
-     c8a:	90 e0       	ldi	r25, 0x00	; 0
-     c8c:	26 d2       	rcall	.+1100   	; 0x10da <eeprom_write_byte>
+     c84:	61 e0       	ldi	r22, 0x01	; 1
+     c86:	80 e0       	ldi	r24, 0x00	; 0
+     c88:	90 e0       	ldi	r25, 0x00	; 0
+     c8a:	15 d2       	rcall	.+1066   	; 0x10b6 <eeprom_write_byte>
 	boton = BOTON_INPUT;
-     c8e:	89 b3       	in	r24, 0x19	; 25
+     c8c:	89 b3       	in	r24, 0x19	; 25
 	return boton;
 }
-     c90:	82 fb       	bst	r24, 2
-     c92:	88 27       	eor	r24, r24
-     c94:	80 f9       	bld	r24, 0
-     c96:	08 95       	ret
+     c8e:	82 fb       	bst	r24, 2
+     c90:	88 27       	eor	r24, r24
+     c92:	80 f9       	bld	r24, 0
+     c94:	08 95       	ret
 
-00000c98 <f_habilitado>:
-	//alarma.memoria = 0;
-	//alarma.tiempo = 0;
+00000c96 <f_habilitado>:
+
+char f_habilitado(){
 	char puerta;
 	char memo=0;
-	//clear_pin(PORT_A, RELAY);
-	avr_GPIOA_OUT_0 = 0;
-     c98:	d8 98       	cbi	0x1b, 0	; 27
+	//clear_pin(PORT_A, RELAY); esta también
+	avr_GPIOA_OUT_0 = 0;	//relay = 0
+     c96:	d8 98       	cbi	0x1b, 0	; 27
 	eeprom_write_byte(&eepromc, memo);
-     c9a:	60 e0       	ldi	r22, 0x00	; 0
-     c9c:	80 e0       	ldi	r24, 0x00	; 0
-     c9e:	90 e0       	ldi	r25, 0x00	; 0
-     ca0:	1c d2       	rcall	.+1080   	; 0x10da <eeprom_write_byte>
+     c98:	60 e0       	ldi	r22, 0x00	; 0
+     c9a:	80 e0       	ldi	r24, 0x00	; 0
+     c9c:	90 e0       	ldi	r25, 0x00	; 0
+     c9e:	0b d2       	rcall	.+1046   	; 0x10b6 <eeprom_write_byte>
 	puerta = PUERTA_INPUT;
-     ca2:	89 b3       	in	r24, 0x19	; 25
+     ca0:	89 b3       	in	r24, 0x19	; 25
 	return puerta;
 }
-     ca4:	86 95       	lsr	r24
-     ca6:	81 70       	andi	r24, 0x01	; 1
-     ca8:	08 95       	ret
+     ca2:	86 95       	lsr	r24
+     ca4:	81 70       	andi	r24, 0x01	; 1
+     ca6:	08 95       	ret
 
-00000caa <f_contador>:
+00000ca8 <f_contador>:
 
 void f_contador(){
-	//alarma.memoria=1;
-	//Inicializa timer con t_set
 	tiempo=0;
-     caa:	10 92 c7 01 	sts	0x01C7, r1	; 0x8001c7 <tiempo>
+     ca8:	10 92 c7 01 	sts	0x01C7, r1	; 0x8001c7 <tiempo>
 	char memo;
 	
 	memo=1;
 	eeprom_write_byte(&eepromc, memo);
-     cae:	61 e0       	ldi	r22, 0x01	; 1
-     cb0:	80 e0       	ldi	r24, 0x00	; 0
-     cb2:	90 e0       	ldi	r25, 0x00	; 0
-     cb4:	12 c2       	rjmp	.+1060   	; 0x10da <eeprom_write_byte>
-     cb6:	08 95       	ret
+     cac:	61 e0       	ldi	r22, 0x01	; 1
+     cae:	80 e0       	ldi	r24, 0x00	; 0
+     cb0:	90 e0       	ldi	r25, 0x00	; 0
+     cb2:	01 c2       	rjmp	.+1026   	; 0x10b6 <eeprom_write_byte>
+     cb4:	08 95       	ret
 
-00000cb8 <f_est_memoria>:
+00000cb6 <f_est_memoria>:
 #include "lib.h"
 
 estados_t f_est_memoria(alarma_t alarma){
-     cb8:	cf 93       	push	r28
-     cba:	df 93       	push	r29
-     cbc:	00 d0       	rcall	.+0      	; 0xcbe <f_est_memoria+0x6>
-     cbe:	00 d0       	rcall	.+0      	; 0xcc0 <f_est_memoria+0x8>
-     cc0:	00 d0       	rcall	.+0      	; 0xcc2 <f_est_memoria+0xa>
-     cc2:	cd b7       	in	r28, 0x3d	; 61
-     cc4:	de b7       	in	r29, 0x3e	; 62
+     cb6:	cf 93       	push	r28
+     cb8:	df 93       	push	r29
+     cba:	00 d0       	rcall	.+0      	; 0xcbc <f_est_memoria+0x6>
+     cbc:	00 d0       	rcall	.+0      	; 0xcbe <f_est_memoria+0x8>
+     cbe:	00 d0       	rcall	.+0      	; 0xcc0 <f_est_memoria+0xa>
+     cc0:	cd b7       	in	r28, 0x3d	; 61
+     cc2:	de b7       	in	r29, 0x3e	; 62
 
 	alarma.mem = f_memoria();
-     cc6:	da df       	rcall	.-76     	; 0xc7c <f_memoria>
+     cc4:	da df       	rcall	.-76     	; 0xc7a <f_memoria>
 	
 	if(alarma.mem == 0){
-     cc8:	81 11       	cpse	r24, r1
+     cc6:	81 11       	cpse	r24, r1
 		f_contador();
-     cca:	03 c0       	rjmp	.+6      	; 0xcd2 <f_est_memoria+0x1a>
-     ccc:	ee df       	rcall	.-36     	; 0xcaa <f_contador>
+     cc8:	03 c0       	rjmp	.+6      	; 0xcd0 <f_est_memoria+0x1a>
+     cca:	ee df       	rcall	.-36     	; 0xca8 <f_contador>
 		return contador;
-     cce:	83 e0       	ldi	r24, 0x03	; 3
+     ccc:	83 e0       	ldi	r24, 0x03	; 3
 		} else {
 		f_bloqueo();
-     cd0:	02 c0       	rjmp	.+4      	; 0xcd6 <f_est_memoria+0x1e>
-     cd2:	d8 df       	rcall	.-80     	; 0xc84 <f_bloqueo>
+     cce:	02 c0       	rjmp	.+4      	; 0xcd4 <f_est_memoria+0x1e>
+     cd0:	d8 df       	rcall	.-80     	; 0xc82 <f_bloqueo>
 		return bloqueo;
-     cd4:	81 e0       	ldi	r24, 0x01	; 1
+     cd2:	81 e0       	ldi	r24, 0x01	; 1
 	}
 };
-     cd6:	26 96       	adiw	r28, 0x06	; 6
-     cd8:	0f b6       	in	r0, 0x3f	; 63
-     cda:	f8 94       	cli
-     cdc:	de bf       	out	0x3e, r29	; 62
-     cde:	0f be       	out	0x3f, r0	; 63
-     ce0:	cd bf       	out	0x3d, r28	; 61
-     ce2:	df 91       	pop	r29
-     ce4:	cf 91       	pop	r28
-     ce6:	08 95       	ret
+     cd4:	26 96       	adiw	r28, 0x06	; 6
+     cd6:	0f b6       	in	r0, 0x3f	; 63
+     cd8:	f8 94       	cli
+     cda:	de bf       	out	0x3e, r29	; 62
+     cdc:	0f be       	out	0x3f, r0	; 63
+     cde:	cd bf       	out	0x3d, r28	; 61
+     ce0:	df 91       	pop	r29
+     ce2:	cf 91       	pop	r28
+     ce4:	08 95       	ret
 
-00000ce8 <f_est_bloqueo>:
+00000ce6 <f_est_bloqueo>:
 
 estados_t f_est_bloqueo(alarma_t alarma){
-     ce8:	cf 93       	push	r28
-     cea:	df 93       	push	r29
-     cec:	00 d0       	rcall	.+0      	; 0xcee <f_est_bloqueo+0x6>
-     cee:	00 d0       	rcall	.+0      	; 0xcf0 <f_est_bloqueo+0x8>
-     cf0:	00 d0       	rcall	.+0      	; 0xcf2 <f_est_bloqueo+0xa>
-     cf2:	cd b7       	in	r28, 0x3d	; 61
-     cf4:	de b7       	in	r29, 0x3e	; 62
+     ce6:	cf 93       	push	r28
+     ce8:	df 93       	push	r29
+     cea:	00 d0       	rcall	.+0      	; 0xcec <f_est_bloqueo+0x6>
+     cec:	00 d0       	rcall	.+0      	; 0xcee <f_est_bloqueo+0x8>
+     cee:	00 d0       	rcall	.+0      	; 0xcf0 <f_est_bloqueo+0xa>
+     cf0:	cd b7       	in	r28, 0x3d	; 61
+     cf2:	de b7       	in	r29, 0x3e	; 62
 
 	alarma.relay=1;
 	alarma.mem=1;
 	alarma.boton = f_bloqueo();
-     cf6:	c6 df       	rcall	.-116    	; 0xc84 <f_bloqueo>
+     cf4:	c6 df       	rcall	.-116    	; 0xc82 <f_bloqueo>
 	
 	if(alarma.boton == 0){
-     cf8:	88 23       	and	r24, r24
-     cfa:	11 f0       	breq	.+4      	; 0xd00 <f_est_bloqueo+0x18>
+     cf6:	88 23       	and	r24, r24
+     cf8:	11 f0       	breq	.+4      	; 0xcfe <f_est_bloqueo+0x18>
 		return bloqueo;
 		} else {
 		return habilitado;
-     cfc:	82 e0       	ldi	r24, 0x02	; 2
-     cfe:	01 c0       	rjmp	.+2      	; 0xd02 <f_est_bloqueo+0x1a>
+     cfa:	82 e0       	ldi	r24, 0x02	; 2
+     cfc:	01 c0       	rjmp	.+2      	; 0xd00 <f_est_bloqueo+0x1a>
 	alarma.relay=1;
 	alarma.mem=1;
 	alarma.boton = f_bloqueo();
 	
 	if(alarma.boton == 0){
 		return bloqueo;
-     d00:	81 e0       	ldi	r24, 0x01	; 1
+     cfe:	81 e0       	ldi	r24, 0x01	; 1
 		} else {
 		return habilitado;
 	}
 };
-     d02:	26 96       	adiw	r28, 0x06	; 6
-     d04:	0f b6       	in	r0, 0x3f	; 63
-     d06:	f8 94       	cli
-     d08:	de bf       	out	0x3e, r29	; 62
-     d0a:	0f be       	out	0x3f, r0	; 63
-     d0c:	cd bf       	out	0x3d, r28	; 61
-     d0e:	df 91       	pop	r29
-     d10:	cf 91       	pop	r28
-     d12:	08 95       	ret
+     d00:	26 96       	adiw	r28, 0x06	; 6
+     d02:	0f b6       	in	r0, 0x3f	; 63
+     d04:	f8 94       	cli
+     d06:	de bf       	out	0x3e, r29	; 62
+     d08:	0f be       	out	0x3f, r0	; 63
+     d0a:	cd bf       	out	0x3d, r28	; 61
+     d0c:	df 91       	pop	r29
+     d0e:	cf 91       	pop	r28
+     d10:	08 95       	ret
 
-00000d14 <f_est_habilitado>:
+00000d12 <f_est_habilitado>:
 
 estados_t f_est_habilitado(alarma_t alarma){
-     d14:	cf 93       	push	r28
-     d16:	df 93       	push	r29
-     d18:	00 d0       	rcall	.+0      	; 0xd1a <f_est_habilitado+0x6>
-     d1a:	00 d0       	rcall	.+0      	; 0xd1c <f_est_habilitado+0x8>
-     d1c:	00 d0       	rcall	.+0      	; 0xd1e <f_est_habilitado+0xa>
-     d1e:	cd b7       	in	r28, 0x3d	; 61
-     d20:	de b7       	in	r29, 0x3e	; 62
+     d12:	cf 93       	push	r28
+     d14:	df 93       	push	r29
+     d16:	00 d0       	rcall	.+0      	; 0xd18 <f_est_habilitado+0x6>
+     d18:	00 d0       	rcall	.+0      	; 0xd1a <f_est_habilitado+0x8>
+     d1a:	00 d0       	rcall	.+0      	; 0xd1c <f_est_habilitado+0xa>
+     d1c:	cd b7       	in	r28, 0x3d	; 61
+     d1e:	de b7       	in	r29, 0x3e	; 62
 	
 	alarma.puerta = f_habilitado();
-     d22:	ba df       	rcall	.-140    	; 0xc98 <f_habilitado>
+     d20:	ba df       	rcall	.-140    	; 0xc96 <f_habilitado>
 
 	if(alarma.puerta == 0){
-     d24:	81 11       	cpse	r24, r1
+     d22:	81 11       	cpse	r24, r1
 			f_contador();
-     d26:	03 c0       	rjmp	.+6      	; 0xd2e <f_est_habilitado+0x1a>
-     d28:	c0 df       	rcall	.-128    	; 0xcaa <f_contador>
+     d24:	03 c0       	rjmp	.+6      	; 0xd2c <f_est_habilitado+0x1a>
+     d26:	c0 df       	rcall	.-128    	; 0xca8 <f_contador>
 			return contador;
-     d2a:	83 e0       	ldi	r24, 0x03	; 3
-     d2c:	01 c0       	rjmp	.+2      	; 0xd30 <f_est_habilitado+0x1c>
+     d28:	83 e0       	ldi	r24, 0x03	; 3
+     d2a:	01 c0       	rjmp	.+2      	; 0xd2e <f_est_habilitado+0x1c>
 		} else {
 			return habilitado;
-     d2e:	82 e0       	ldi	r24, 0x02	; 2
+     d2c:	82 e0       	ldi	r24, 0x02	; 2
 	}
 };
-     d30:	26 96       	adiw	r28, 0x06	; 6
-     d32:	0f b6       	in	r0, 0x3f	; 63
-     d34:	f8 94       	cli
-     d36:	de bf       	out	0x3e, r29	; 62
-     d38:	0f be       	out	0x3f, r0	; 63
-     d3a:	cd bf       	out	0x3d, r28	; 61
-     d3c:	df 91       	pop	r29
-     d3e:	cf 91       	pop	r28
-     d40:	08 95       	ret
+     d2e:	26 96       	adiw	r28, 0x06	; 6
+     d30:	0f b6       	in	r0, 0x3f	; 63
+     d32:	f8 94       	cli
+     d34:	de bf       	out	0x3e, r29	; 62
+     d36:	0f be       	out	0x3f, r0	; 63
+     d38:	cd bf       	out	0x3d, r28	; 61
+     d3a:	df 91       	pop	r29
+     d3c:	cf 91       	pop	r28
+     d3e:	08 95       	ret
 
-00000d42 <f_est_contador>:
+00000d40 <f_est_contador>:
  
 estados_t f_est_contador(alarma_t alarma){
-     d42:	cf 93       	push	r28
-     d44:	df 93       	push	r29
-     d46:	00 d0       	rcall	.+0      	; 0xd48 <f_est_contador+0x6>
-     d48:	00 d0       	rcall	.+0      	; 0xd4a <f_est_contador+0x8>
-     d4a:	00 d0       	rcall	.+0      	; 0xd4c <f_est_contador+0xa>
-     d4c:	cd b7       	in	r28, 0x3d	; 61
-     d4e:	de b7       	in	r29, 0x3e	; 62
+     d40:	cf 93       	push	r28
+     d42:	df 93       	push	r29
+     d44:	00 d0       	rcall	.+0      	; 0xd46 <f_est_contador+0x6>
+     d46:	00 d0       	rcall	.+0      	; 0xd48 <f_est_contador+0x8>
+     d48:	00 d0       	rcall	.+0      	; 0xd4a <f_est_contador+0xa>
+     d4a:	cd b7       	in	r28, 0x3d	; 61
+     d4c:	de b7       	in	r29, 0x3e	; 62
 	alarma.timer = tiempo;
 	if(alarma.timer >= T_SET){
-     d50:	80 91 c7 01 	lds	r24, 0x01C7	; 0x8001c7 <tiempo>
-     d54:	85 30       	cpi	r24, 0x05	; 5
-     d56:	10 f4       	brcc	.+4      	; 0xd5c <f_est_contador+0x1a>
+     d4e:	80 91 c7 01 	lds	r24, 0x01C7	; 0x8001c7 <tiempo>
+     d52:	8e 31       	cpi	r24, 0x1E	; 30
+     d54:	10 f4       	brcc	.+4      	; 0xd5a <f_est_contador+0x1a>
 		return bloqueo;
 		} else {
 		return contador;
-     d58:	83 e0       	ldi	r24, 0x03	; 3
-     d5a:	01 c0       	rjmp	.+2      	; 0xd5e <f_est_contador+0x1c>
+     d56:	83 e0       	ldi	r24, 0x03	; 3
+     d58:	01 c0       	rjmp	.+2      	; 0xd5c <f_est_contador+0x1c>
 };
  
 estados_t f_est_contador(alarma_t alarma){
 	alarma.timer = tiempo;
 	if(alarma.timer >= T_SET){
 		return bloqueo;
-     d5c:	81 e0       	ldi	r24, 0x01	; 1
+     d5a:	81 e0       	ldi	r24, 0x01	; 1
 		} else {
 		return contador;
 	}
 
-     d5e:	26 96       	adiw	r28, 0x06	; 6
-     d60:	0f b6       	in	r0, 0x3f	; 63
-     d62:	f8 94       	cli
-     d64:	de bf       	out	0x3e, r29	; 62
-     d66:	0f be       	out	0x3f, r0	; 63
-     d68:	cd bf       	out	0x3d, r28	; 61
-     d6a:	df 91       	pop	r29
-     d6c:	cf 91       	pop	r28
-     d6e:	08 95       	ret
+     d5c:	26 96       	adiw	r28, 0x06	; 6
+     d5e:	0f b6       	in	r0, 0x3f	; 63
+     d60:	f8 94       	cli
+     d62:	de bf       	out	0x3e, r29	; 62
+     d64:	0f be       	out	0x3f, r0	; 63
+     d66:	cd bf       	out	0x3d, r28	; 61
+     d68:	df 91       	pop	r29
+     d6a:	cf 91       	pop	r28
+     d6c:	08 95       	ret
 
-00000d70 <main>:
+00000d6e <main>:
 #include "lib.h"
 
 char EEMEM eepromc;
 char tiempo=0;
 
 int main(){
-     d70:	cf 93       	push	r28
-     d72:	df 93       	push	r29
-     d74:	00 d0       	rcall	.+0      	; 0xd76 <main+0x6>
-     d76:	00 d0       	rcall	.+0      	; 0xd78 <main+0x8>
-     d78:	00 d0       	rcall	.+0      	; 0xd7a <main+0xa>
-     d7a:	cd b7       	in	r28, 0x3d	; 61
-     d7c:	de b7       	in	r29, 0x3e	; 62
+     d6e:	cf 93       	push	r28
+     d70:	df 93       	push	r29
+     d72:	00 d0       	rcall	.+0      	; 0xd74 <main+0x6>
+     d74:	00 d0       	rcall	.+0      	; 0xd76 <main+0x8>
+     d76:	00 d0       	rcall	.+0      	; 0xd78 <main+0xa>
+     d78:	cd b7       	in	r28, 0x3d	; 61
+     d7a:	de b7       	in	r29, 0x3e	; 62
 	alarma_t alarma;
 	estados_t estado = memoria;
 	alarma = inicio();
-     d7e:	66 df       	rcall	.-308    	; 0xc4c <inicio>
-     d80:	29 83       	std	Y+1, r18	; 0x01
-     d82:	3a 83       	std	Y+2, r19	; 0x02
-     d84:	4b 83       	std	Y+3, r20	; 0x03
-     d86:	5c 83       	std	Y+4, r21	; 0x04
-     d88:	6d 83       	std	Y+5, r22	; 0x05
-     d8a:	7e 83       	std	Y+6, r23	; 0x06
+     d7c:	66 df       	rcall	.-308    	; 0xc4a <inicio>
+	f_estado[0] = f_est_memoria;
+     d7e:	ea ee       	ldi	r30, 0xEA	; 234
+     d80:	f1 e0       	ldi	r31, 0x01	; 1
+     d82:	8b e5       	ldi	r24, 0x5B	; 91
+     d84:	96 e0       	ldi	r25, 0x06	; 6
+     d86:	91 83       	std	Z+1, r25	; 0x01
+     d88:	80 83       	st	Z, r24
+	f_estado[1] = f_est_bloqueo;
+     d8a:	83 e7       	ldi	r24, 0x73	; 115
+     d8c:	96 e0       	ldi	r25, 0x06	; 6
+     d8e:	93 83       	std	Z+3, r25	; 0x03
+     d90:	82 83       	std	Z+2, r24	; 0x02
+	f_estado[2] = f_est_habilitado;
+     d92:	89 e8       	ldi	r24, 0x89	; 137
+     d94:	96 e0       	ldi	r25, 0x06	; 6
+     d96:	95 83       	std	Z+5, r25	; 0x05
+     d98:	84 83       	std	Z+4, r24	; 0x04
+	f_estado[3] = f_est_contador;
+     d9a:	80 ea       	ldi	r24, 0xA0	; 160
+     d9c:	96 e0       	ldi	r25, 0x06	; 6
+     d9e:	97 83       	std	Z+7, r25	; 0x07
 	init_mcu();
-     d8c:	2f df       	rcall	.-418    	; 0xbec <init_mcu>
-     d8e:	80 e0       	ldi	r24, 0x00	; 0
+     da0:	86 83       	std	Z+6, r24	; 0x06
+     da2:	23 df       	rcall	.-442    	; 0xbea <init_mcu>
 char EEMEM eepromc;
 char tiempo=0;
 
 int main(){
 	alarma_t alarma;
 	estados_t estado = memoria;
-     d90:	81 30       	cpi	r24, 0x01	; 1
-	alarma = inicio();
+     da4:	80 e0       	ldi	r24, 0x00	; 0
+	f_estado[2] = f_est_habilitado;
+	f_estado[3] = f_est_contador;
 	init_mcu();
 
 	while(1){
-		switch(estado){
-     d92:	71 f0       	breq	.+28     	; 0xdb0 <main+0x40>
-     d94:	28 f0       	brcs	.+10     	; 0xda0 <main+0x30>
-     d96:	82 30       	cpi	r24, 0x02	; 2
-     d98:	99 f0       	breq	.+38     	; 0xdc0 <main+0x50>
-     d9a:	83 30       	cpi	r24, 0x03	; 3
-     d9c:	c9 f0       	breq	.+50     	; 0xdd0 <main+0x60>
-     d9e:	f8 cf       	rjmp	.-16     	; 0xd90 <main+0x20>
-     da0:	49 81       	ldd	r20, Y+1	; 0x01
-			case memoria: estado = f_est_memoria(alarma);
-     da2:	5a 81       	ldd	r21, Y+2	; 0x02
-     da4:	6b 81       	ldd	r22, Y+3	; 0x03
-     da6:	7c 81       	ldd	r23, Y+4	; 0x04
-     da8:	8d 81       	ldd	r24, Y+5	; 0x05
-     daa:	9e 81       	ldd	r25, Y+6	; 0x06
-     dac:	85 df       	rcall	.-246    	; 0xcb8 <f_est_memoria>
-     dae:	f0 cf       	rjmp	.-32     	; 0xd90 <main+0x20>
-			break;
-     db0:	49 81       	ldd	r20, Y+1	; 0x01
-			case bloqueo: estado = f_est_bloqueo(alarma);
-     db2:	5a 81       	ldd	r21, Y+2	; 0x02
-     db4:	6b 81       	ldd	r22, Y+3	; 0x03
-     db6:	7c 81       	ldd	r23, Y+4	; 0x04
-     db8:	8d 81       	ldd	r24, Y+5	; 0x05
-     dba:	9e 81       	ldd	r25, Y+6	; 0x06
-     dbc:	95 df       	rcall	.-214    	; 0xce8 <f_est_bloqueo>
-     dbe:	e8 cf       	rjmp	.-48     	; 0xd90 <main+0x20>
-			break;
-     dc0:	49 81       	ldd	r20, Y+1	; 0x01
-			case habilitado: estado = f_est_habilitado(alarma);
-     dc2:	5a 81       	ldd	r21, Y+2	; 0x02
-     dc4:	6b 81       	ldd	r22, Y+3	; 0x03
-     dc6:	7c 81       	ldd	r23, Y+4	; 0x04
-     dc8:	8d 81       	ldd	r24, Y+5	; 0x05
-     dca:	9e 81       	ldd	r25, Y+6	; 0x06
-     dcc:	a3 df       	rcall	.-186    	; 0xd14 <f_est_habilitado>
-     dce:	e0 cf       	rjmp	.-64     	; 0xd90 <main+0x20>
-			break;
-     dd0:	49 81       	ldd	r20, Y+1	; 0x01
-			case contador: estado = f_est_contador(alarma);
-     dd2:	5a 81       	ldd	r21, Y+2	; 0x02
-     dd4:	6b 81       	ldd	r22, Y+3	; 0x03
-     dd6:	7c 81       	ldd	r23, Y+4	; 0x04
-     dd8:	8d 81       	ldd	r24, Y+5	; 0x05
-     dda:	9e 81       	ldd	r25, Y+6	; 0x06
-     ddc:	b2 df       	rcall	.-156    	; 0xd42 <f_est_contador>
-     dde:	d8 cf       	rjmp	.-80     	; 0xd90 <main+0x20>
+		estado = f_estado[estado]();
+     da6:	e8 2f       	mov	r30, r24
+     da8:	f0 e0       	ldi	r31, 0x00	; 0
+     daa:	ee 0f       	add	r30, r30
+     dac:	ff 1f       	adc	r31, r31
+     dae:	e6 51       	subi	r30, 0x16	; 22
+     db0:	fe 4f       	sbci	r31, 0xFE	; 254
+     db2:	01 90       	ld	r0, Z+
+     db4:	f0 81       	ld	r31, Z
+     db6:	e0 2d       	mov	r30, r0
+     db8:	09 95       	icall
+     dba:	f5 cf       	rjmp	.-22     	; 0xda6 <main+0x38>
 
-00000de0 <__divsf3>:
-			break;
-     de0:	0c d0       	rcall	.+24     	; 0xdfa <__divsf3x>
-     de2:	e6 c0       	rjmp	.+460    	; 0xfb0 <__fp_round>
-     de4:	de d0       	rcall	.+444    	; 0xfa2 <__fp_pscB>
-     de6:	40 f0       	brcs	.+16     	; 0xdf8 <__divsf3+0x18>
-     de8:	d5 d0       	rcall	.+426    	; 0xf94 <__fp_pscA>
-     dea:	30 f0       	brcs	.+12     	; 0xdf8 <__divsf3+0x18>
-     dec:	21 f4       	brne	.+8      	; 0xdf6 <__divsf3+0x16>
-     dee:	5f 3f       	cpi	r21, 0xFF	; 255
-     df0:	19 f0       	breq	.+6      	; 0xdf8 <__divsf3+0x18>
-     df2:	c7 c0       	rjmp	.+398    	; 0xf82 <__fp_inf>
-     df4:	51 11       	cpse	r21, r1
-     df6:	10 c1       	rjmp	.+544    	; 0x1018 <__fp_szero>
-     df8:	ca c0       	rjmp	.+404    	; 0xf8e <__fp_nan>
+00000dbc <__divsf3>:
+     dbc:	0c d0       	rcall	.+24     	; 0xdd6 <__divsf3x>
+     dbe:	e6 c0       	rjmp	.+460    	; 0xf8c <__fp_round>
+     dc0:	de d0       	rcall	.+444    	; 0xf7e <__fp_pscB>
+     dc2:	40 f0       	brcs	.+16     	; 0xdd4 <__divsf3+0x18>
+     dc4:	d5 d0       	rcall	.+426    	; 0xf70 <__fp_pscA>
+     dc6:	30 f0       	brcs	.+12     	; 0xdd4 <__divsf3+0x18>
+     dc8:	21 f4       	brne	.+8      	; 0xdd2 <__divsf3+0x16>
+     dca:	5f 3f       	cpi	r21, 0xFF	; 255
+     dcc:	19 f0       	breq	.+6      	; 0xdd4 <__divsf3+0x18>
+     dce:	c7 c0       	rjmp	.+398    	; 0xf5e <__fp_inf>
+     dd0:	51 11       	cpse	r21, r1
+     dd2:	10 c1       	rjmp	.+544    	; 0xff4 <__fp_szero>
+     dd4:	ca c0       	rjmp	.+404    	; 0xf6a <__fp_nan>
 
-00000dfa <__divsf3x>:
-     dfa:	eb d0       	rcall	.+470    	; 0xfd2 <__fp_split3>
-     dfc:	98 f3       	brcs	.-26     	; 0xde4 <__divsf3+0x4>
+00000dd6 <__divsf3x>:
+     dd6:	eb d0       	rcall	.+470    	; 0xfae <__fp_split3>
+     dd8:	98 f3       	brcs	.-26     	; 0xdc0 <__divsf3+0x4>
 
-00000dfe <__divsf3_pse>:
-     dfe:	99 23       	and	r25, r25
-     e00:	c9 f3       	breq	.-14     	; 0xdf4 <__divsf3+0x14>
-     e02:	55 23       	and	r21, r21
-     e04:	b1 f3       	breq	.-20     	; 0xdf2 <__divsf3+0x12>
-     e06:	95 1b       	sub	r25, r21
-     e08:	55 0b       	sbc	r21, r21
-     e0a:	bb 27       	eor	r27, r27
-     e0c:	aa 27       	eor	r26, r26
-     e0e:	62 17       	cp	r22, r18
-     e10:	73 07       	cpc	r23, r19
-     e12:	84 07       	cpc	r24, r20
-     e14:	38 f0       	brcs	.+14     	; 0xe24 <__divsf3_pse+0x26>
-     e16:	9f 5f       	subi	r25, 0xFF	; 255
-     e18:	5f 4f       	sbci	r21, 0xFF	; 255
-     e1a:	22 0f       	add	r18, r18
-     e1c:	33 1f       	adc	r19, r19
-     e1e:	44 1f       	adc	r20, r20
-     e20:	aa 1f       	adc	r26, r26
-     e22:	a9 f3       	breq	.-22     	; 0xe0e <__divsf3_pse+0x10>
-     e24:	33 d0       	rcall	.+102    	; 0xe8c <__divsf3_pse+0x8e>
-     e26:	0e 2e       	mov	r0, r30
-     e28:	3a f0       	brmi	.+14     	; 0xe38 <__divsf3_pse+0x3a>
-     e2a:	e0 e8       	ldi	r30, 0x80	; 128
-     e2c:	30 d0       	rcall	.+96     	; 0xe8e <__divsf3_pse+0x90>
-     e2e:	91 50       	subi	r25, 0x01	; 1
-     e30:	50 40       	sbci	r21, 0x00	; 0
-     e32:	e6 95       	lsr	r30
-     e34:	00 1c       	adc	r0, r0
-     e36:	ca f7       	brpl	.-14     	; 0xe2a <__divsf3_pse+0x2c>
-     e38:	29 d0       	rcall	.+82     	; 0xe8c <__divsf3_pse+0x8e>
-     e3a:	fe 2f       	mov	r31, r30
-     e3c:	27 d0       	rcall	.+78     	; 0xe8c <__divsf3_pse+0x8e>
-     e3e:	66 0f       	add	r22, r22
-     e40:	77 1f       	adc	r23, r23
-     e42:	88 1f       	adc	r24, r24
-     e44:	bb 1f       	adc	r27, r27
-     e46:	26 17       	cp	r18, r22
-     e48:	37 07       	cpc	r19, r23
-     e4a:	48 07       	cpc	r20, r24
-     e4c:	ab 07       	cpc	r26, r27
-     e4e:	b0 e8       	ldi	r27, 0x80	; 128
-     e50:	09 f0       	breq	.+2      	; 0xe54 <__divsf3_pse+0x56>
-     e52:	bb 0b       	sbc	r27, r27
-     e54:	80 2d       	mov	r24, r0
-     e56:	bf 01       	movw	r22, r30
-     e58:	ff 27       	eor	r31, r31
-     e5a:	93 58       	subi	r25, 0x83	; 131
-     e5c:	5f 4f       	sbci	r21, 0xFF	; 255
-     e5e:	2a f0       	brmi	.+10     	; 0xe6a <__divsf3_pse+0x6c>
-     e60:	9e 3f       	cpi	r25, 0xFE	; 254
-     e62:	51 05       	cpc	r21, r1
-     e64:	68 f0       	brcs	.+26     	; 0xe80 <__divsf3_pse+0x82>
-     e66:	8d c0       	rjmp	.+282    	; 0xf82 <__fp_inf>
-     e68:	d7 c0       	rjmp	.+430    	; 0x1018 <__fp_szero>
-     e6a:	5f 3f       	cpi	r21, 0xFF	; 255
-     e6c:	ec f3       	brlt	.-6      	; 0xe68 <__divsf3_pse+0x6a>
-     e6e:	98 3e       	cpi	r25, 0xE8	; 232
-     e70:	dc f3       	brlt	.-10     	; 0xe68 <__divsf3_pse+0x6a>
-     e72:	86 95       	lsr	r24
-     e74:	77 95       	ror	r23
-     e76:	67 95       	ror	r22
-     e78:	b7 95       	ror	r27
-     e7a:	f7 95       	ror	r31
-     e7c:	9f 5f       	subi	r25, 0xFF	; 255
-     e7e:	c9 f7       	brne	.-14     	; 0xe72 <__divsf3_pse+0x74>
-     e80:	88 0f       	add	r24, r24
-     e82:	91 1d       	adc	r25, r1
-     e84:	96 95       	lsr	r25
-     e86:	87 95       	ror	r24
-     e88:	97 f9       	bld	r25, 7
+00000dda <__divsf3_pse>:
+     dda:	99 23       	and	r25, r25
+     ddc:	c9 f3       	breq	.-14     	; 0xdd0 <__divsf3+0x14>
+     dde:	55 23       	and	r21, r21
+     de0:	b1 f3       	breq	.-20     	; 0xdce <__divsf3+0x12>
+     de2:	95 1b       	sub	r25, r21
+     de4:	55 0b       	sbc	r21, r21
+     de6:	bb 27       	eor	r27, r27
+     de8:	aa 27       	eor	r26, r26
+     dea:	62 17       	cp	r22, r18
+     dec:	73 07       	cpc	r23, r19
+     dee:	84 07       	cpc	r24, r20
+     df0:	38 f0       	brcs	.+14     	; 0xe00 <__divsf3_pse+0x26>
+     df2:	9f 5f       	subi	r25, 0xFF	; 255
+     df4:	5f 4f       	sbci	r21, 0xFF	; 255
+     df6:	22 0f       	add	r18, r18
+     df8:	33 1f       	adc	r19, r19
+     dfa:	44 1f       	adc	r20, r20
+     dfc:	aa 1f       	adc	r26, r26
+     dfe:	a9 f3       	breq	.-22     	; 0xdea <__divsf3_pse+0x10>
+     e00:	33 d0       	rcall	.+102    	; 0xe68 <__divsf3_pse+0x8e>
+     e02:	0e 2e       	mov	r0, r30
+     e04:	3a f0       	brmi	.+14     	; 0xe14 <__divsf3_pse+0x3a>
+     e06:	e0 e8       	ldi	r30, 0x80	; 128
+     e08:	30 d0       	rcall	.+96     	; 0xe6a <__divsf3_pse+0x90>
+     e0a:	91 50       	subi	r25, 0x01	; 1
+     e0c:	50 40       	sbci	r21, 0x00	; 0
+     e0e:	e6 95       	lsr	r30
+     e10:	00 1c       	adc	r0, r0
+     e12:	ca f7       	brpl	.-14     	; 0xe06 <__divsf3_pse+0x2c>
+     e14:	29 d0       	rcall	.+82     	; 0xe68 <__divsf3_pse+0x8e>
+     e16:	fe 2f       	mov	r31, r30
+     e18:	27 d0       	rcall	.+78     	; 0xe68 <__divsf3_pse+0x8e>
+     e1a:	66 0f       	add	r22, r22
+     e1c:	77 1f       	adc	r23, r23
+     e1e:	88 1f       	adc	r24, r24
+     e20:	bb 1f       	adc	r27, r27
+     e22:	26 17       	cp	r18, r22
+     e24:	37 07       	cpc	r19, r23
+     e26:	48 07       	cpc	r20, r24
+     e28:	ab 07       	cpc	r26, r27
+     e2a:	b0 e8       	ldi	r27, 0x80	; 128
+     e2c:	09 f0       	breq	.+2      	; 0xe30 <__divsf3_pse+0x56>
+     e2e:	bb 0b       	sbc	r27, r27
+     e30:	80 2d       	mov	r24, r0
+     e32:	bf 01       	movw	r22, r30
+     e34:	ff 27       	eor	r31, r31
+     e36:	93 58       	subi	r25, 0x83	; 131
+     e38:	5f 4f       	sbci	r21, 0xFF	; 255
+     e3a:	2a f0       	brmi	.+10     	; 0xe46 <__divsf3_pse+0x6c>
+     e3c:	9e 3f       	cpi	r25, 0xFE	; 254
+     e3e:	51 05       	cpc	r21, r1
+     e40:	68 f0       	brcs	.+26     	; 0xe5c <__divsf3_pse+0x82>
+     e42:	8d c0       	rjmp	.+282    	; 0xf5e <__fp_inf>
+     e44:	d7 c0       	rjmp	.+430    	; 0xff4 <__fp_szero>
+     e46:	5f 3f       	cpi	r21, 0xFF	; 255
+     e48:	ec f3       	brlt	.-6      	; 0xe44 <__divsf3_pse+0x6a>
+     e4a:	98 3e       	cpi	r25, 0xE8	; 232
+     e4c:	dc f3       	brlt	.-10     	; 0xe44 <__divsf3_pse+0x6a>
+     e4e:	86 95       	lsr	r24
+     e50:	77 95       	ror	r23
+     e52:	67 95       	ror	r22
+     e54:	b7 95       	ror	r27
+     e56:	f7 95       	ror	r31
+     e58:	9f 5f       	subi	r25, 0xFF	; 255
+     e5a:	c9 f7       	brne	.-14     	; 0xe4e <__divsf3_pse+0x74>
+     e5c:	88 0f       	add	r24, r24
+     e5e:	91 1d       	adc	r25, r1
+     e60:	96 95       	lsr	r25
+     e62:	87 95       	ror	r24
+     e64:	97 f9       	bld	r25, 7
+     e66:	08 95       	ret
+     e68:	e1 e0       	ldi	r30, 0x01	; 1
+     e6a:	66 0f       	add	r22, r22
+     e6c:	77 1f       	adc	r23, r23
+     e6e:	88 1f       	adc	r24, r24
+     e70:	bb 1f       	adc	r27, r27
+     e72:	62 17       	cp	r22, r18
+     e74:	73 07       	cpc	r23, r19
+     e76:	84 07       	cpc	r24, r20
+     e78:	ba 07       	cpc	r27, r26
+     e7a:	20 f0       	brcs	.+8      	; 0xe84 <__divsf3_pse+0xaa>
+     e7c:	62 1b       	sub	r22, r18
+     e7e:	73 0b       	sbc	r23, r19
+     e80:	84 0b       	sbc	r24, r20
+     e82:	ba 0b       	sbc	r27, r26
+     e84:	ee 1f       	adc	r30, r30
+     e86:	88 f7       	brcc	.-30     	; 0xe6a <__divsf3_pse+0x90>
+     e88:	e0 95       	com	r30
      e8a:	08 95       	ret
-     e8c:	e1 e0       	ldi	r30, 0x01	; 1
-     e8e:	66 0f       	add	r22, r22
-     e90:	77 1f       	adc	r23, r23
-     e92:	88 1f       	adc	r24, r24
-     e94:	bb 1f       	adc	r27, r27
-     e96:	62 17       	cp	r22, r18
-     e98:	73 07       	cpc	r23, r19
-     e9a:	84 07       	cpc	r24, r20
-     e9c:	ba 07       	cpc	r27, r26
-     e9e:	20 f0       	brcs	.+8      	; 0xea8 <__divsf3_pse+0xaa>
-     ea0:	62 1b       	sub	r22, r18
-     ea2:	73 0b       	sbc	r23, r19
-     ea4:	84 0b       	sbc	r24, r20
-     ea6:	ba 0b       	sbc	r27, r26
-     ea8:	ee 1f       	adc	r30, r30
-     eaa:	88 f7       	brcc	.-30     	; 0xe8e <__divsf3_pse+0x90>
-     eac:	e0 95       	com	r30
-     eae:	08 95       	ret
 
-00000eb0 <__fixunssfsi>:
-     eb0:	98 d0       	rcall	.+304    	; 0xfe2 <__fp_splitA>
-     eb2:	88 f0       	brcs	.+34     	; 0xed6 <__fixunssfsi+0x26>
-     eb4:	9f 57       	subi	r25, 0x7F	; 127
-     eb6:	90 f0       	brcs	.+36     	; 0xedc <__fixunssfsi+0x2c>
-     eb8:	b9 2f       	mov	r27, r25
-     eba:	99 27       	eor	r25, r25
-     ebc:	b7 51       	subi	r27, 0x17	; 23
-     ebe:	a0 f0       	brcs	.+40     	; 0xee8 <__fixunssfsi+0x38>
-     ec0:	d1 f0       	breq	.+52     	; 0xef6 <__fixunssfsi+0x46>
-     ec2:	66 0f       	add	r22, r22
-     ec4:	77 1f       	adc	r23, r23
-     ec6:	88 1f       	adc	r24, r24
-     ec8:	99 1f       	adc	r25, r25
-     eca:	1a f0       	brmi	.+6      	; 0xed2 <__fixunssfsi+0x22>
-     ecc:	ba 95       	dec	r27
-     ece:	c9 f7       	brne	.-14     	; 0xec2 <__fixunssfsi+0x12>
-     ed0:	12 c0       	rjmp	.+36     	; 0xef6 <__fixunssfsi+0x46>
-     ed2:	b1 30       	cpi	r27, 0x01	; 1
-     ed4:	81 f0       	breq	.+32     	; 0xef6 <__fixunssfsi+0x46>
-     ed6:	9f d0       	rcall	.+318    	; 0x1016 <__fp_zero>
-     ed8:	b1 e0       	ldi	r27, 0x01	; 1
-     eda:	08 95       	ret
-     edc:	9c c0       	rjmp	.+312    	; 0x1016 <__fp_zero>
-     ede:	67 2f       	mov	r22, r23
-     ee0:	78 2f       	mov	r23, r24
-     ee2:	88 27       	eor	r24, r24
-     ee4:	b8 5f       	subi	r27, 0xF8	; 248
-     ee6:	39 f0       	breq	.+14     	; 0xef6 <__fixunssfsi+0x46>
-     ee8:	b9 3f       	cpi	r27, 0xF9	; 249
-     eea:	cc f3       	brlt	.-14     	; 0xede <__fixunssfsi+0x2e>
-     eec:	86 95       	lsr	r24
-     eee:	77 95       	ror	r23
-     ef0:	67 95       	ror	r22
-     ef2:	b3 95       	inc	r27
-     ef4:	d9 f7       	brne	.-10     	; 0xeec <__fixunssfsi+0x3c>
-     ef6:	3e f4       	brtc	.+14     	; 0xf06 <__fixunssfsi+0x56>
-     ef8:	90 95       	com	r25
-     efa:	80 95       	com	r24
-     efc:	70 95       	com	r23
-     efe:	61 95       	neg	r22
-     f00:	7f 4f       	sbci	r23, 0xFF	; 255
-     f02:	8f 4f       	sbci	r24, 0xFF	; 255
-     f04:	9f 4f       	sbci	r25, 0xFF	; 255
-     f06:	08 95       	ret
+00000e8c <__fixunssfsi>:
+     e8c:	98 d0       	rcall	.+304    	; 0xfbe <__fp_splitA>
+     e8e:	88 f0       	brcs	.+34     	; 0xeb2 <__fixunssfsi+0x26>
+     e90:	9f 57       	subi	r25, 0x7F	; 127
+     e92:	90 f0       	brcs	.+36     	; 0xeb8 <__fixunssfsi+0x2c>
+     e94:	b9 2f       	mov	r27, r25
+     e96:	99 27       	eor	r25, r25
+     e98:	b7 51       	subi	r27, 0x17	; 23
+     e9a:	a0 f0       	brcs	.+40     	; 0xec4 <__fixunssfsi+0x38>
+     e9c:	d1 f0       	breq	.+52     	; 0xed2 <__fixunssfsi+0x46>
+     e9e:	66 0f       	add	r22, r22
+     ea0:	77 1f       	adc	r23, r23
+     ea2:	88 1f       	adc	r24, r24
+     ea4:	99 1f       	adc	r25, r25
+     ea6:	1a f0       	brmi	.+6      	; 0xeae <__fixunssfsi+0x22>
+     ea8:	ba 95       	dec	r27
+     eaa:	c9 f7       	brne	.-14     	; 0xe9e <__fixunssfsi+0x12>
+     eac:	12 c0       	rjmp	.+36     	; 0xed2 <__fixunssfsi+0x46>
+     eae:	b1 30       	cpi	r27, 0x01	; 1
+     eb0:	81 f0       	breq	.+32     	; 0xed2 <__fixunssfsi+0x46>
+     eb2:	9f d0       	rcall	.+318    	; 0xff2 <__fp_zero>
+     eb4:	b1 e0       	ldi	r27, 0x01	; 1
+     eb6:	08 95       	ret
+     eb8:	9c c0       	rjmp	.+312    	; 0xff2 <__fp_zero>
+     eba:	67 2f       	mov	r22, r23
+     ebc:	78 2f       	mov	r23, r24
+     ebe:	88 27       	eor	r24, r24
+     ec0:	b8 5f       	subi	r27, 0xF8	; 248
+     ec2:	39 f0       	breq	.+14     	; 0xed2 <__fixunssfsi+0x46>
+     ec4:	b9 3f       	cpi	r27, 0xF9	; 249
+     ec6:	cc f3       	brlt	.-14     	; 0xeba <__fixunssfsi+0x2e>
+     ec8:	86 95       	lsr	r24
+     eca:	77 95       	ror	r23
+     ecc:	67 95       	ror	r22
+     ece:	b3 95       	inc	r27
+     ed0:	d9 f7       	brne	.-10     	; 0xec8 <__fixunssfsi+0x3c>
+     ed2:	3e f4       	brtc	.+14     	; 0xee2 <__fixunssfsi+0x56>
+     ed4:	90 95       	com	r25
+     ed6:	80 95       	com	r24
+     ed8:	70 95       	com	r23
+     eda:	61 95       	neg	r22
+     edc:	7f 4f       	sbci	r23, 0xFF	; 255
+     ede:	8f 4f       	sbci	r24, 0xFF	; 255
+     ee0:	9f 4f       	sbci	r25, 0xFF	; 255
+     ee2:	08 95       	ret
 
-00000f08 <__floatunsisf>:
-     f08:	e8 94       	clt
-     f0a:	09 c0       	rjmp	.+18     	; 0xf1e <__floatsisf+0x12>
+00000ee4 <__floatunsisf>:
+     ee4:	e8 94       	clt
+     ee6:	09 c0       	rjmp	.+18     	; 0xefa <__floatsisf+0x12>
 
-00000f0c <__floatsisf>:
-     f0c:	97 fb       	bst	r25, 7
-     f0e:	3e f4       	brtc	.+14     	; 0xf1e <__floatsisf+0x12>
-     f10:	90 95       	com	r25
-     f12:	80 95       	com	r24
-     f14:	70 95       	com	r23
-     f16:	61 95       	neg	r22
-     f18:	7f 4f       	sbci	r23, 0xFF	; 255
-     f1a:	8f 4f       	sbci	r24, 0xFF	; 255
-     f1c:	9f 4f       	sbci	r25, 0xFF	; 255
-     f1e:	99 23       	and	r25, r25
-     f20:	a9 f0       	breq	.+42     	; 0xf4c <__floatsisf+0x40>
-     f22:	f9 2f       	mov	r31, r25
-     f24:	96 e9       	ldi	r25, 0x96	; 150
-     f26:	bb 27       	eor	r27, r27
-     f28:	93 95       	inc	r25
-     f2a:	f6 95       	lsr	r31
-     f2c:	87 95       	ror	r24
-     f2e:	77 95       	ror	r23
-     f30:	67 95       	ror	r22
-     f32:	b7 95       	ror	r27
-     f34:	f1 11       	cpse	r31, r1
-     f36:	f8 cf       	rjmp	.-16     	; 0xf28 <__floatsisf+0x1c>
-     f38:	fa f4       	brpl	.+62     	; 0xf78 <__floatsisf+0x6c>
-     f3a:	bb 0f       	add	r27, r27
-     f3c:	11 f4       	brne	.+4      	; 0xf42 <__floatsisf+0x36>
-     f3e:	60 ff       	sbrs	r22, 0
-     f40:	1b c0       	rjmp	.+54     	; 0xf78 <__floatsisf+0x6c>
-     f42:	6f 5f       	subi	r22, 0xFF	; 255
-     f44:	7f 4f       	sbci	r23, 0xFF	; 255
-     f46:	8f 4f       	sbci	r24, 0xFF	; 255
-     f48:	9f 4f       	sbci	r25, 0xFF	; 255
-     f4a:	16 c0       	rjmp	.+44     	; 0xf78 <__floatsisf+0x6c>
-     f4c:	88 23       	and	r24, r24
-     f4e:	11 f0       	breq	.+4      	; 0xf54 <__floatsisf+0x48>
-     f50:	96 e9       	ldi	r25, 0x96	; 150
-     f52:	11 c0       	rjmp	.+34     	; 0xf76 <__floatsisf+0x6a>
-     f54:	77 23       	and	r23, r23
-     f56:	21 f0       	breq	.+8      	; 0xf60 <__floatsisf+0x54>
-     f58:	9e e8       	ldi	r25, 0x8E	; 142
-     f5a:	87 2f       	mov	r24, r23
-     f5c:	76 2f       	mov	r23, r22
-     f5e:	05 c0       	rjmp	.+10     	; 0xf6a <__floatsisf+0x5e>
-     f60:	66 23       	and	r22, r22
-     f62:	71 f0       	breq	.+28     	; 0xf80 <__floatsisf+0x74>
-     f64:	96 e8       	ldi	r25, 0x86	; 134
-     f66:	86 2f       	mov	r24, r22
-     f68:	70 e0       	ldi	r23, 0x00	; 0
-     f6a:	60 e0       	ldi	r22, 0x00	; 0
-     f6c:	2a f0       	brmi	.+10     	; 0xf78 <__floatsisf+0x6c>
-     f6e:	9a 95       	dec	r25
-     f70:	66 0f       	add	r22, r22
-     f72:	77 1f       	adc	r23, r23
-     f74:	88 1f       	adc	r24, r24
-     f76:	da f7       	brpl	.-10     	; 0xf6e <__floatsisf+0x62>
-     f78:	88 0f       	add	r24, r24
-     f7a:	96 95       	lsr	r25
-     f7c:	87 95       	ror	r24
-     f7e:	97 f9       	bld	r25, 7
-     f80:	08 95       	ret
+00000ee8 <__floatsisf>:
+     ee8:	97 fb       	bst	r25, 7
+     eea:	3e f4       	brtc	.+14     	; 0xefa <__floatsisf+0x12>
+     eec:	90 95       	com	r25
+     eee:	80 95       	com	r24
+     ef0:	70 95       	com	r23
+     ef2:	61 95       	neg	r22
+     ef4:	7f 4f       	sbci	r23, 0xFF	; 255
+     ef6:	8f 4f       	sbci	r24, 0xFF	; 255
+     ef8:	9f 4f       	sbci	r25, 0xFF	; 255
+     efa:	99 23       	and	r25, r25
+     efc:	a9 f0       	breq	.+42     	; 0xf28 <__floatsisf+0x40>
+     efe:	f9 2f       	mov	r31, r25
+     f00:	96 e9       	ldi	r25, 0x96	; 150
+     f02:	bb 27       	eor	r27, r27
+     f04:	93 95       	inc	r25
+     f06:	f6 95       	lsr	r31
+     f08:	87 95       	ror	r24
+     f0a:	77 95       	ror	r23
+     f0c:	67 95       	ror	r22
+     f0e:	b7 95       	ror	r27
+     f10:	f1 11       	cpse	r31, r1
+     f12:	f8 cf       	rjmp	.-16     	; 0xf04 <__floatsisf+0x1c>
+     f14:	fa f4       	brpl	.+62     	; 0xf54 <__floatsisf+0x6c>
+     f16:	bb 0f       	add	r27, r27
+     f18:	11 f4       	brne	.+4      	; 0xf1e <__floatsisf+0x36>
+     f1a:	60 ff       	sbrs	r22, 0
+     f1c:	1b c0       	rjmp	.+54     	; 0xf54 <__floatsisf+0x6c>
+     f1e:	6f 5f       	subi	r22, 0xFF	; 255
+     f20:	7f 4f       	sbci	r23, 0xFF	; 255
+     f22:	8f 4f       	sbci	r24, 0xFF	; 255
+     f24:	9f 4f       	sbci	r25, 0xFF	; 255
+     f26:	16 c0       	rjmp	.+44     	; 0xf54 <__floatsisf+0x6c>
+     f28:	88 23       	and	r24, r24
+     f2a:	11 f0       	breq	.+4      	; 0xf30 <__floatsisf+0x48>
+     f2c:	96 e9       	ldi	r25, 0x96	; 150
+     f2e:	11 c0       	rjmp	.+34     	; 0xf52 <__floatsisf+0x6a>
+     f30:	77 23       	and	r23, r23
+     f32:	21 f0       	breq	.+8      	; 0xf3c <__floatsisf+0x54>
+     f34:	9e e8       	ldi	r25, 0x8E	; 142
+     f36:	87 2f       	mov	r24, r23
+     f38:	76 2f       	mov	r23, r22
+     f3a:	05 c0       	rjmp	.+10     	; 0xf46 <__floatsisf+0x5e>
+     f3c:	66 23       	and	r22, r22
+     f3e:	71 f0       	breq	.+28     	; 0xf5c <__floatsisf+0x74>
+     f40:	96 e8       	ldi	r25, 0x86	; 134
+     f42:	86 2f       	mov	r24, r22
+     f44:	70 e0       	ldi	r23, 0x00	; 0
+     f46:	60 e0       	ldi	r22, 0x00	; 0
+     f48:	2a f0       	brmi	.+10     	; 0xf54 <__floatsisf+0x6c>
+     f4a:	9a 95       	dec	r25
+     f4c:	66 0f       	add	r22, r22
+     f4e:	77 1f       	adc	r23, r23
+     f50:	88 1f       	adc	r24, r24
+     f52:	da f7       	brpl	.-10     	; 0xf4a <__floatsisf+0x62>
+     f54:	88 0f       	add	r24, r24
+     f56:	96 95       	lsr	r25
+     f58:	87 95       	ror	r24
+     f5a:	97 f9       	bld	r25, 7
+     f5c:	08 95       	ret
 
-00000f82 <__fp_inf>:
-     f82:	97 f9       	bld	r25, 7
-     f84:	9f 67       	ori	r25, 0x7F	; 127
-     f86:	80 e8       	ldi	r24, 0x80	; 128
-     f88:	70 e0       	ldi	r23, 0x00	; 0
-     f8a:	60 e0       	ldi	r22, 0x00	; 0
-     f8c:	08 95       	ret
+00000f5e <__fp_inf>:
+     f5e:	97 f9       	bld	r25, 7
+     f60:	9f 67       	ori	r25, 0x7F	; 127
+     f62:	80 e8       	ldi	r24, 0x80	; 128
+     f64:	70 e0       	ldi	r23, 0x00	; 0
+     f66:	60 e0       	ldi	r22, 0x00	; 0
+     f68:	08 95       	ret
 
-00000f8e <__fp_nan>:
-     f8e:	9f ef       	ldi	r25, 0xFF	; 255
-     f90:	80 ec       	ldi	r24, 0xC0	; 192
-     f92:	08 95       	ret
+00000f6a <__fp_nan>:
+     f6a:	9f ef       	ldi	r25, 0xFF	; 255
+     f6c:	80 ec       	ldi	r24, 0xC0	; 192
+     f6e:	08 95       	ret
 
-00000f94 <__fp_pscA>:
-     f94:	00 24       	eor	r0, r0
-     f96:	0a 94       	dec	r0
-     f98:	16 16       	cp	r1, r22
-     f9a:	17 06       	cpc	r1, r23
-     f9c:	18 06       	cpc	r1, r24
-     f9e:	09 06       	cpc	r0, r25
-     fa0:	08 95       	ret
+00000f70 <__fp_pscA>:
+     f70:	00 24       	eor	r0, r0
+     f72:	0a 94       	dec	r0
+     f74:	16 16       	cp	r1, r22
+     f76:	17 06       	cpc	r1, r23
+     f78:	18 06       	cpc	r1, r24
+     f7a:	09 06       	cpc	r0, r25
+     f7c:	08 95       	ret
 
-00000fa2 <__fp_pscB>:
-     fa2:	00 24       	eor	r0, r0
-     fa4:	0a 94       	dec	r0
-     fa6:	12 16       	cp	r1, r18
-     fa8:	13 06       	cpc	r1, r19
-     faa:	14 06       	cpc	r1, r20
-     fac:	05 06       	cpc	r0, r21
-     fae:	08 95       	ret
+00000f7e <__fp_pscB>:
+     f7e:	00 24       	eor	r0, r0
+     f80:	0a 94       	dec	r0
+     f82:	12 16       	cp	r1, r18
+     f84:	13 06       	cpc	r1, r19
+     f86:	14 06       	cpc	r1, r20
+     f88:	05 06       	cpc	r0, r21
+     f8a:	08 95       	ret
 
-00000fb0 <__fp_round>:
-     fb0:	09 2e       	mov	r0, r25
-     fb2:	03 94       	inc	r0
-     fb4:	00 0c       	add	r0, r0
-     fb6:	11 f4       	brne	.+4      	; 0xfbc <__fp_round+0xc>
-     fb8:	88 23       	and	r24, r24
-     fba:	52 f0       	brmi	.+20     	; 0xfd0 <__fp_round+0x20>
-     fbc:	bb 0f       	add	r27, r27
-     fbe:	40 f4       	brcc	.+16     	; 0xfd0 <__fp_round+0x20>
-     fc0:	bf 2b       	or	r27, r31
-     fc2:	11 f4       	brne	.+4      	; 0xfc8 <__fp_round+0x18>
-     fc4:	60 ff       	sbrs	r22, 0
-     fc6:	04 c0       	rjmp	.+8      	; 0xfd0 <__fp_round+0x20>
-     fc8:	6f 5f       	subi	r22, 0xFF	; 255
-     fca:	7f 4f       	sbci	r23, 0xFF	; 255
-     fcc:	8f 4f       	sbci	r24, 0xFF	; 255
-     fce:	9f 4f       	sbci	r25, 0xFF	; 255
-     fd0:	08 95       	ret
+00000f8c <__fp_round>:
+     f8c:	09 2e       	mov	r0, r25
+     f8e:	03 94       	inc	r0
+     f90:	00 0c       	add	r0, r0
+     f92:	11 f4       	brne	.+4      	; 0xf98 <__fp_round+0xc>
+     f94:	88 23       	and	r24, r24
+     f96:	52 f0       	brmi	.+20     	; 0xfac <__fp_round+0x20>
+     f98:	bb 0f       	add	r27, r27
+     f9a:	40 f4       	brcc	.+16     	; 0xfac <__fp_round+0x20>
+     f9c:	bf 2b       	or	r27, r31
+     f9e:	11 f4       	brne	.+4      	; 0xfa4 <__fp_round+0x18>
+     fa0:	60 ff       	sbrs	r22, 0
+     fa2:	04 c0       	rjmp	.+8      	; 0xfac <__fp_round+0x20>
+     fa4:	6f 5f       	subi	r22, 0xFF	; 255
+     fa6:	7f 4f       	sbci	r23, 0xFF	; 255
+     fa8:	8f 4f       	sbci	r24, 0xFF	; 255
+     faa:	9f 4f       	sbci	r25, 0xFF	; 255
+     fac:	08 95       	ret
 
-00000fd2 <__fp_split3>:
-     fd2:	57 fd       	sbrc	r21, 7
-     fd4:	90 58       	subi	r25, 0x80	; 128
-     fd6:	44 0f       	add	r20, r20
-     fd8:	55 1f       	adc	r21, r21
-     fda:	59 f0       	breq	.+22     	; 0xff2 <__fp_splitA+0x10>
-     fdc:	5f 3f       	cpi	r21, 0xFF	; 255
-     fde:	71 f0       	breq	.+28     	; 0xffc <__fp_splitA+0x1a>
-     fe0:	47 95       	ror	r20
+00000fae <__fp_split3>:
+     fae:	57 fd       	sbrc	r21, 7
+     fb0:	90 58       	subi	r25, 0x80	; 128
+     fb2:	44 0f       	add	r20, r20
+     fb4:	55 1f       	adc	r21, r21
+     fb6:	59 f0       	breq	.+22     	; 0xfce <__fp_splitA+0x10>
+     fb8:	5f 3f       	cpi	r21, 0xFF	; 255
+     fba:	71 f0       	breq	.+28     	; 0xfd8 <__fp_splitA+0x1a>
+     fbc:	47 95       	ror	r20
 
-00000fe2 <__fp_splitA>:
-     fe2:	88 0f       	add	r24, r24
-     fe4:	97 fb       	bst	r25, 7
-     fe6:	99 1f       	adc	r25, r25
-     fe8:	61 f0       	breq	.+24     	; 0x1002 <__fp_splitA+0x20>
-     fea:	9f 3f       	cpi	r25, 0xFF	; 255
-     fec:	79 f0       	breq	.+30     	; 0x100c <__fp_splitA+0x2a>
-     fee:	87 95       	ror	r24
+00000fbe <__fp_splitA>:
+     fbe:	88 0f       	add	r24, r24
+     fc0:	97 fb       	bst	r25, 7
+     fc2:	99 1f       	adc	r25, r25
+     fc4:	61 f0       	breq	.+24     	; 0xfde <__fp_splitA+0x20>
+     fc6:	9f 3f       	cpi	r25, 0xFF	; 255
+     fc8:	79 f0       	breq	.+30     	; 0xfe8 <__fp_splitA+0x2a>
+     fca:	87 95       	ror	r24
+     fcc:	08 95       	ret
+     fce:	12 16       	cp	r1, r18
+     fd0:	13 06       	cpc	r1, r19
+     fd2:	14 06       	cpc	r1, r20
+     fd4:	55 1f       	adc	r21, r21
+     fd6:	f2 cf       	rjmp	.-28     	; 0xfbc <__fp_split3+0xe>
+     fd8:	46 95       	lsr	r20
+     fda:	f1 df       	rcall	.-30     	; 0xfbe <__fp_splitA>
+     fdc:	08 c0       	rjmp	.+16     	; 0xfee <__fp_splitA+0x30>
+     fde:	16 16       	cp	r1, r22
+     fe0:	17 06       	cpc	r1, r23
+     fe2:	18 06       	cpc	r1, r24
+     fe4:	99 1f       	adc	r25, r25
+     fe6:	f1 cf       	rjmp	.-30     	; 0xfca <__fp_splitA+0xc>
+     fe8:	86 95       	lsr	r24
+     fea:	71 05       	cpc	r23, r1
+     fec:	61 05       	cpc	r22, r1
+     fee:	08 94       	sec
      ff0:	08 95       	ret
-     ff2:	12 16       	cp	r1, r18
-     ff4:	13 06       	cpc	r1, r19
-     ff6:	14 06       	cpc	r1, r20
-     ff8:	55 1f       	adc	r21, r21
-     ffa:	f2 cf       	rjmp	.-28     	; 0xfe0 <__fp_split3+0xe>
-     ffc:	46 95       	lsr	r20
-     ffe:	f1 df       	rcall	.-30     	; 0xfe2 <__fp_splitA>
-    1000:	08 c0       	rjmp	.+16     	; 0x1012 <__fp_splitA+0x30>
-    1002:	16 16       	cp	r1, r22
-    1004:	17 06       	cpc	r1, r23
-    1006:	18 06       	cpc	r1, r24
-    1008:	99 1f       	adc	r25, r25
-    100a:	f1 cf       	rjmp	.-30     	; 0xfee <__fp_splitA+0xc>
-    100c:	86 95       	lsr	r24
-    100e:	71 05       	cpc	r23, r1
-    1010:	61 05       	cpc	r22, r1
-    1012:	08 94       	sec
-    1014:	08 95       	ret
 
-00001016 <__fp_zero>:
-    1016:	e8 94       	clt
+00000ff2 <__fp_zero>:
+     ff2:	e8 94       	clt
 
-00001018 <__fp_szero>:
-    1018:	bb 27       	eor	r27, r27
-    101a:	66 27       	eor	r22, r22
-    101c:	77 27       	eor	r23, r23
-    101e:	cb 01       	movw	r24, r22
-    1020:	97 f9       	bld	r25, 7
-    1022:	08 95       	ret
+00000ff4 <__fp_szero>:
+     ff4:	bb 27       	eor	r27, r27
+     ff6:	66 27       	eor	r22, r22
+     ff8:	77 27       	eor	r23, r23
+     ffa:	cb 01       	movw	r24, r22
+     ffc:	97 f9       	bld	r25, 7
+     ffe:	08 95       	ret
 
-00001024 <__mulsi3>:
-    1024:	db 01       	movw	r26, r22
-    1026:	8f 93       	push	r24
-    1028:	9f 93       	push	r25
-    102a:	36 d0       	rcall	.+108    	; 0x1098 <__muluhisi3>
-    102c:	bf 91       	pop	r27
-    102e:	af 91       	pop	r26
-    1030:	a2 9f       	mul	r26, r18
-    1032:	80 0d       	add	r24, r0
-    1034:	91 1d       	adc	r25, r1
-    1036:	a3 9f       	mul	r26, r19
-    1038:	90 0d       	add	r25, r0
-    103a:	b2 9f       	mul	r27, r18
-    103c:	90 0d       	add	r25, r0
-    103e:	11 24       	eor	r1, r1
-    1040:	08 95       	ret
+00001000 <__mulsi3>:
+    1000:	db 01       	movw	r26, r22
+    1002:	8f 93       	push	r24
+    1004:	9f 93       	push	r25
+    1006:	36 d0       	rcall	.+108    	; 0x1074 <__muluhisi3>
+    1008:	bf 91       	pop	r27
+    100a:	af 91       	pop	r26
+    100c:	a2 9f       	mul	r26, r18
+    100e:	80 0d       	add	r24, r0
+    1010:	91 1d       	adc	r25, r1
+    1012:	a3 9f       	mul	r26, r19
+    1014:	90 0d       	add	r25, r0
+    1016:	b2 9f       	mul	r27, r18
+    1018:	90 0d       	add	r25, r0
+    101a:	11 24       	eor	r1, r1
+    101c:	08 95       	ret
 
-00001042 <__udivmodsi4>:
-    1042:	a1 e2       	ldi	r26, 0x21	; 33
-    1044:	1a 2e       	mov	r1, r26
-    1046:	aa 1b       	sub	r26, r26
-    1048:	bb 1b       	sub	r27, r27
-    104a:	fd 01       	movw	r30, r26
-    104c:	0d c0       	rjmp	.+26     	; 0x1068 <__udivmodsi4_ep>
+0000101e <__udivmodsi4>:
+    101e:	a1 e2       	ldi	r26, 0x21	; 33
+    1020:	1a 2e       	mov	r1, r26
+    1022:	aa 1b       	sub	r26, r26
+    1024:	bb 1b       	sub	r27, r27
+    1026:	fd 01       	movw	r30, r26
+    1028:	0d c0       	rjmp	.+26     	; 0x1044 <__udivmodsi4_ep>
 
-0000104e <__udivmodsi4_loop>:
-    104e:	aa 1f       	adc	r26, r26
-    1050:	bb 1f       	adc	r27, r27
-    1052:	ee 1f       	adc	r30, r30
-    1054:	ff 1f       	adc	r31, r31
-    1056:	a2 17       	cp	r26, r18
-    1058:	b3 07       	cpc	r27, r19
-    105a:	e4 07       	cpc	r30, r20
-    105c:	f5 07       	cpc	r31, r21
-    105e:	20 f0       	brcs	.+8      	; 0x1068 <__udivmodsi4_ep>
-    1060:	a2 1b       	sub	r26, r18
-    1062:	b3 0b       	sbc	r27, r19
-    1064:	e4 0b       	sbc	r30, r20
-    1066:	f5 0b       	sbc	r31, r21
+0000102a <__udivmodsi4_loop>:
+    102a:	aa 1f       	adc	r26, r26
+    102c:	bb 1f       	adc	r27, r27
+    102e:	ee 1f       	adc	r30, r30
+    1030:	ff 1f       	adc	r31, r31
+    1032:	a2 17       	cp	r26, r18
+    1034:	b3 07       	cpc	r27, r19
+    1036:	e4 07       	cpc	r30, r20
+    1038:	f5 07       	cpc	r31, r21
+    103a:	20 f0       	brcs	.+8      	; 0x1044 <__udivmodsi4_ep>
+    103c:	a2 1b       	sub	r26, r18
+    103e:	b3 0b       	sbc	r27, r19
+    1040:	e4 0b       	sbc	r30, r20
+    1042:	f5 0b       	sbc	r31, r21
 
-00001068 <__udivmodsi4_ep>:
-    1068:	66 1f       	adc	r22, r22
-    106a:	77 1f       	adc	r23, r23
-    106c:	88 1f       	adc	r24, r24
-    106e:	99 1f       	adc	r25, r25
-    1070:	1a 94       	dec	r1
-    1072:	69 f7       	brne	.-38     	; 0x104e <__udivmodsi4_loop>
-    1074:	60 95       	com	r22
-    1076:	70 95       	com	r23
-    1078:	80 95       	com	r24
-    107a:	90 95       	com	r25
-    107c:	9b 01       	movw	r18, r22
-    107e:	ac 01       	movw	r20, r24
-    1080:	bd 01       	movw	r22, r26
-    1082:	cf 01       	movw	r24, r30
-    1084:	08 95       	ret
+00001044 <__udivmodsi4_ep>:
+    1044:	66 1f       	adc	r22, r22
+    1046:	77 1f       	adc	r23, r23
+    1048:	88 1f       	adc	r24, r24
+    104a:	99 1f       	adc	r25, r25
+    104c:	1a 94       	dec	r1
+    104e:	69 f7       	brne	.-38     	; 0x102a <__udivmodsi4_loop>
+    1050:	60 95       	com	r22
+    1052:	70 95       	com	r23
+    1054:	80 95       	com	r24
+    1056:	90 95       	com	r25
+    1058:	9b 01       	movw	r18, r22
+    105a:	ac 01       	movw	r20, r24
+    105c:	bd 01       	movw	r22, r26
+    105e:	cf 01       	movw	r24, r30
+    1060:	08 95       	ret
 
-00001086 <__tablejump2__>:
-    1086:	ee 0f       	add	r30, r30
-    1088:	ff 1f       	adc	r31, r31
-    108a:	00 24       	eor	r0, r0
-    108c:	00 1c       	adc	r0, r0
-    108e:	0b be       	out	0x3b, r0	; 59
-    1090:	07 90       	elpm	r0, Z+
-    1092:	f6 91       	elpm	r31, Z
-    1094:	e0 2d       	mov	r30, r0
-    1096:	09 94       	ijmp
+00001062 <__tablejump2__>:
+    1062:	ee 0f       	add	r30, r30
+    1064:	ff 1f       	adc	r31, r31
+    1066:	00 24       	eor	r0, r0
+    1068:	00 1c       	adc	r0, r0
+    106a:	0b be       	out	0x3b, r0	; 59
+    106c:	07 90       	elpm	r0, Z+
+    106e:	f6 91       	elpm	r31, Z
+    1070:	e0 2d       	mov	r30, r0
+    1072:	09 94       	ijmp
 
-00001098 <__muluhisi3>:
-    1098:	09 d0       	rcall	.+18     	; 0x10ac <__umulhisi3>
-    109a:	a5 9f       	mul	r26, r21
-    109c:	90 0d       	add	r25, r0
-    109e:	b4 9f       	mul	r27, r20
-    10a0:	90 0d       	add	r25, r0
-    10a2:	a4 9f       	mul	r26, r20
-    10a4:	80 0d       	add	r24, r0
-    10a6:	91 1d       	adc	r25, r1
-    10a8:	11 24       	eor	r1, r1
-    10aa:	08 95       	ret
+00001074 <__muluhisi3>:
+    1074:	09 d0       	rcall	.+18     	; 0x1088 <__umulhisi3>
+    1076:	a5 9f       	mul	r26, r21
+    1078:	90 0d       	add	r25, r0
+    107a:	b4 9f       	mul	r27, r20
+    107c:	90 0d       	add	r25, r0
+    107e:	a4 9f       	mul	r26, r20
+    1080:	80 0d       	add	r24, r0
+    1082:	91 1d       	adc	r25, r1
+    1084:	11 24       	eor	r1, r1
+    1086:	08 95       	ret
 
-000010ac <__umulhisi3>:
-    10ac:	a2 9f       	mul	r26, r18
-    10ae:	b0 01       	movw	r22, r0
-    10b0:	b3 9f       	mul	r27, r19
-    10b2:	c0 01       	movw	r24, r0
-    10b4:	a3 9f       	mul	r26, r19
-    10b6:	70 0d       	add	r23, r0
-    10b8:	81 1d       	adc	r24, r1
-    10ba:	11 24       	eor	r1, r1
-    10bc:	91 1d       	adc	r25, r1
-    10be:	b2 9f       	mul	r27, r18
-    10c0:	70 0d       	add	r23, r0
-    10c2:	81 1d       	adc	r24, r1
-    10c4:	11 24       	eor	r1, r1
-    10c6:	91 1d       	adc	r25, r1
-    10c8:	08 95       	ret
+00001088 <__umulhisi3>:
+    1088:	a2 9f       	mul	r26, r18
+    108a:	b0 01       	movw	r22, r0
+    108c:	b3 9f       	mul	r27, r19
+    108e:	c0 01       	movw	r24, r0
+    1090:	a3 9f       	mul	r26, r19
+    1092:	70 0d       	add	r23, r0
+    1094:	81 1d       	adc	r24, r1
+    1096:	11 24       	eor	r1, r1
+    1098:	91 1d       	adc	r25, r1
+    109a:	b2 9f       	mul	r27, r18
+    109c:	70 0d       	add	r23, r0
+    109e:	81 1d       	adc	r24, r1
+    10a0:	11 24       	eor	r1, r1
+    10a2:	91 1d       	adc	r25, r1
+    10a4:	08 95       	ret
 
-000010ca <eeprom_read_byte>:
-    10ca:	e1 99       	sbic	0x1c, 1	; 28
-    10cc:	fe cf       	rjmp	.-4      	; 0x10ca <eeprom_read_byte>
-    10ce:	9f bb       	out	0x1f, r25	; 31
-    10d0:	8e bb       	out	0x1e, r24	; 30
-    10d2:	e0 9a       	sbi	0x1c, 0	; 28
-    10d4:	99 27       	eor	r25, r25
-    10d6:	8d b3       	in	r24, 0x1d	; 29
-    10d8:	08 95       	ret
+000010a6 <eeprom_read_byte>:
+    10a6:	e1 99       	sbic	0x1c, 1	; 28
+    10a8:	fe cf       	rjmp	.-4      	; 0x10a6 <eeprom_read_byte>
+    10aa:	9f bb       	out	0x1f, r25	; 31
+    10ac:	8e bb       	out	0x1e, r24	; 30
+    10ae:	e0 9a       	sbi	0x1c, 0	; 28
+    10b0:	99 27       	eor	r25, r25
+    10b2:	8d b3       	in	r24, 0x1d	; 29
+    10b4:	08 95       	ret
 
-000010da <eeprom_write_byte>:
-    10da:	26 2f       	mov	r18, r22
+000010b6 <eeprom_write_byte>:
+    10b6:	26 2f       	mov	r18, r22
 
-000010dc <eeprom_write_r18>:
-    10dc:	e1 99       	sbic	0x1c, 1	; 28
-    10de:	fe cf       	rjmp	.-4      	; 0x10dc <eeprom_write_r18>
-    10e0:	9f bb       	out	0x1f, r25	; 31
-    10e2:	8e bb       	out	0x1e, r24	; 30
-    10e4:	2d bb       	out	0x1d, r18	; 29
-    10e6:	0f b6       	in	r0, 0x3f	; 63
-    10e8:	f8 94       	cli
-    10ea:	e2 9a       	sbi	0x1c, 2	; 28
-    10ec:	e1 9a       	sbi	0x1c, 1	; 28
-    10ee:	0f be       	out	0x3f, r0	; 63
-    10f0:	01 96       	adiw	r24, 0x01	; 1
-    10f2:	08 95       	ret
+000010b8 <eeprom_write_r18>:
+    10b8:	e1 99       	sbic	0x1c, 1	; 28
+    10ba:	fe cf       	rjmp	.-4      	; 0x10b8 <eeprom_write_r18>
+    10bc:	9f bb       	out	0x1f, r25	; 31
+    10be:	8e bb       	out	0x1e, r24	; 30
+    10c0:	2d bb       	out	0x1d, r18	; 29
+    10c2:	0f b6       	in	r0, 0x3f	; 63
+    10c4:	f8 94       	cli
+    10c6:	e2 9a       	sbi	0x1c, 2	; 28
+    10c8:	e1 9a       	sbi	0x1c, 1	; 28
+    10ca:	0f be       	out	0x3f, r0	; 63
+    10cc:	01 96       	adiw	r24, 0x01	; 1
+    10ce:	08 95       	ret
 
-000010f4 <_exit>:
-    10f4:	f8 94       	cli
+000010d0 <_exit>:
+    10d0:	f8 94       	cli
 
-000010f6 <__stop_program>:
-    10f6:	ff cf       	rjmp	.-2      	; 0x10f6 <__stop_program>
+000010d2 <__stop_program>:
+    10d2:	ff cf       	rjmp	.-2      	; 0x10d2 <__stop_program>
